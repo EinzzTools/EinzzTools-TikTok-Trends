@@ -22,16 +22,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
  
-      - name: Scrape & organize data
+      - name: Scrape Trending Data
         run: |
           set -euo pipefail
- 
+
           TIMESTAMP=$(date -u +"%Y-%m-%d_%H-%M-%S")
           BASE="https://einzzcookie.org/v1/other/trending"
- 
+
           mkdir -p data/video data/creator data/topic
- 
-          # Remove any field that contains a URL
+
           strip_urls() {
             jq '
               walk(
@@ -47,73 +46,49 @@ jobs:
               )
             '
           }
- 
+
           fetch_and_save() {
             local type="$1"
             local folder="$2"
- 
+
             echo "→ Fetching $type ..."
- 
+
             local response
             response=$(curl -s --max-time 90 \
-              -H "X-Email: $API_USER" \
-              -H "X-API-Key: $API_KEY" \
+              -H "X-Email: ${API_USER}" \
+              -H "X-API-Key: ${API_KEY}" \
               -H "X-Save-History: false" \
-              "\( {BASE}?type= \){type}&region=ALL_WORKING&vertical=All&pageSize=12")
- 
+              "${BASE}?type=${type}&region=ALL_WORKING&vertical=All&pageSize=12")
+
             if ! echo "$response" | jq -e '.success == true' > /dev/null 2>&1; then
               echo "❌ Failed to fetch $type"
               echo "$response" | head -c 500
               echo ""
               return 1
             fi
- 
+
             echo "$response" | jq -c '.data | to_entries[]' | while read -r entry; do
               local country
               country=$(echo "$entry" | jq -r '.key')
- 
+
               local country_data
               country_data=$(echo "$entry" | jq '.value')
- 
+
               local cleaned
               cleaned=$(echo "$country_data" | strip_urls)
- 
-              # Create folders
-              mkdir -p "data/\( {folder}/ \){country}/history"
- 
-              # Save historical version
-              echo "\( cleaned" | jq '.' > "data/ \){folder}/\( {country}/history/ \){TIMESTAMP}.json"
- 
-              # Also save/overwrite latest.json
-              echo "\( cleaned" | jq '.' > "data/ \){folder}/${country}/latest.json"
- 
-              echo "  ✓ \( {folder}/ \){country} → latest.json + history/${TIMESTAMP}.json"
+
+              mkdir -p "data/${folder}/${country}/history"
+
+              echo "$cleaned" | jq '.' > "data/${folder}/${country}/history/${TIMESTAMP}.json"
+              echo "$cleaned" | jq '.' > "data/${folder}/${country}/latest.json"
+
+              echo "  ✓ ${folder}/${country} → latest.json + history/${TIMESTAMP}.json"
             done
           }
- 
+
           fetch_and_save "video"   "video"
           fetch_and_save "creator" "creator"
           fetch_and_save "topic"   "topic"
- 
+
           echo ""
-          echo "✅ All data scraped and organized into clean structure."
- 
-      - name: Commit to GitHub
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
- 
-          git add data/
-          git diff --staged --quiet || git commit -m "Update trending data $(date -u +%Y-%m-%d %H:%M UTC)"
-          git push
- 
-      - name: Upload to Hugging Face Dataset
-        run: |
-          pip install -U "huggingface_hub[cli]"
- 
-          hf upload \( {{ env.HF_USERNAME }}/ \){{ env.HF_DATASET }} \
-            ./data \
-            data \
-            --repo-type dataset \
-            --commit-message "Update TikTok trends $(date -u +%Y-%m-%d_%H-%M)" \
-            --token $HF_TOKEN
+          echo "✅ All data scraped and organized."
