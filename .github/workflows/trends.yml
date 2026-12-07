@@ -1,27 +1,27 @@
-name: Trending Scraper + HF Dataset
- 
+name: Trending Scraper
+
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
+    - cron: "0 */6 * * *"
   workflow_dispatch:
- 
+
 permissions:
   contents: write
- 
+
 jobs:
-  scrape-and-publish:
+  scrape-trending:
     runs-on: ubuntu-latest
     env:
       API_USER: ${{ secrets.API_USER }}
       API_KEY: ${{ secrets.API_KEY }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      HF_USERNAME: EinzzCookie
-      HF_DATASET: TikTok-Trends
- 
+      HF_USERNAME: ${{ secrets.HF_USERNAME }}
+      HF_DATASET: ${{ secrets.HF_DATASET }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
- 
+
       - name: Scrape Trending Data
         run: |
           set -euo pipefail
@@ -92,3 +92,44 @@ jobs:
 
           echo ""
           echo "✅ All data scraped and organized."
+
+      - name: Commit & Push to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update trending data $(date -u +%Y-%m-%d)"
+            git push
+            echo "✅ Pushed to GitHub"
+          fi
+
+      - name: Upload to Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          pip install -q huggingface_hub
+
+          python - <<'EOF'
+          import os
+          from huggingface_hub import HfApi, create_repo
+
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo_id = f"{os.environ['HF_USERNAME']}/{os.environ['HF_DATASET']}"
+
+          try:
+              create_repo(repo_id, repo_type="dataset", exist_ok=True, token=os.environ["HF_TOKEN"])
+          except Exception as e:
+              print("Repo create:", e)
+
+          api.upload_folder(
+              folder_path="data",
+              repo_id=repo_id,
+              repo_type="dataset",
+              path_in_repo="data",
+              commit_message=f"Update trending data {os.popen('date -u +%Y-%m-%d').read().strip()}"
+          )
+          print(f"✅ Uploaded to https://huggingface.co/datasets/{repo_id}")
+          EOF
