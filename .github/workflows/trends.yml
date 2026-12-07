@@ -2,7 +2,7 @@ name: Trending Scraper
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours (adjust if you want)
+    - cron: "0 */6 * * *"   # every 6 hours
   workflow_dispatch:
 
 permissions:
@@ -24,34 +24,12 @@ jobs:
           set -euo pipefail
 
           TIMESTAMP=$(date -u +"%Y-%m-%d_%H-%M-%S")
-          BASE="https://einzzcookie.org/v1/api/other/trending"
+          BASE="https://einzzcookie.org/v1/other/trending"
 
           mkdir -p Creator Video Topic
 
-          # Function to remove any key whose value contains a URL
+          # Remove any field that contains a URL (http/https)
           strip_urls() {
-            # Uses jq to recursively delete any object/array that contains http/https
-            jq '
-              def clean:
-                if type == "object" then
-                  with_entries(
-                    select(
-                      (.value | type == "string" and test("https?://") | not)
-                      and (.value | type != "array" or (map(type == "string" and test("https?://")) | any | not))
-                    )
-                    | .value |= clean
-                  )
-                elif type == "array" then
-                  map(clean) | map(select(. != null))
-                else
-                  .
-                end;
-              clean
-            '
-          }
-
-          # Alternative stronger cleaner (recommended)
-          strip_urls_v2() {
             jq '
               walk(
                 if type == "object" then
@@ -80,16 +58,15 @@ jobs:
               -H "X-Save-History: false" \
               "${BASE}?type=${type}&region=ALL_WORKING&vertical=All&pageSize=12")
 
-            # Basic check
+            # Basic success check
             if ! echo "$response" | jq -e '.success == true' > /dev/null 2>&1; then
               echo "❌ Failed to fetch $type"
-              echo "$response" | head -c 300
+              echo "$response" | head -c 400
+              echo ""
               return 1
             fi
 
-            # The response structure is: { success: true, data: { "DE": {...}, "US": {...}, ... } }
-            # We split by country
-
+            # Response structure: { success: true, data: { "DE": {...}, "US": {...}, ... } }
             echo "$response" | jq -c '.data | to_entries[]' | while read -r entry; do
               local country
               country=$(echo "$entry" | jq -r '.key')
@@ -99,7 +76,7 @@ jobs:
 
               # Clean URLs
               local cleaned
-              cleaned=$(echo "$country_data" | strip_urls_v2)
+              cleaned=$(echo "$country_data" | strip_urls)
 
               # Create country folder
               mkdir -p "${folder}/${country}"
