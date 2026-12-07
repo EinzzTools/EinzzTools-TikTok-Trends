@@ -1,0 +1,570 @@
+{
+  "Cursor": 15,
+  "HasMore": true,
+  "Total": 15,
+  "TrendingTopics": [
+    {
+      "Desc": "",
+      "Id": "a0ecfcce83be56e7a48986da207635ec",
+      "Play": "21286593",
+      "Rank": 0,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988863",
+          "Value": "11907277"
+        },
+        {
+          "Timestamp": "1794990670",
+          "Value": "11964080"
+        },
+        {
+          "Timestamp": "1794992473",
+          "Value": "11978821"
+        },
+        {
+          "Timestamp": "1794994277",
+          "Value": "12111349"
+        },
+        {
+          "Timestamp": "1794996080",
+          "Value": "12117953"
+        },
+        {
+          "Timestamp": "1794997884",
+          "Value": "12147357"
+        },
+        {
+          "Timestamp": "1794999686",
+          "Value": "12183483"
+        }
+      ],
+      "Title": "Kamyla Maria Relata Hytalo Santos"
+    },
+    {
+      "Desc": "",
+      "Id": "38a462325b9958ac87d6a12a6c038c53",
+      "Play": "15058574",
+      "Rank": 1,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988859",
+          "Value": "10587152"
+        },
+        {
+          "Timestamp": "1794990666",
+          "Value": "10686985"
+        },
+        {
+          "Timestamp": "1794992471",
+          "Value": "10721568"
+        },
+        {
+          "Timestamp": "1794994275",
+          "Value": "10879403"
+        },
+        {
+          "Timestamp": "1794996079",
+          "Value": "10883109"
+        },
+        {
+          "Timestamp": "1794997882",
+          "Value": "10892995"
+        },
+        {
+          "Timestamp": "1794999685",
+          "Value": "10926920"
+        }
+      ],
+      "Title": "Brasil enfrenta Singapura com sete mudanças"
+    },
+    {
+      "Desc": "",
+      "Id": "31fe399c19865efeaf7b1634e50f65aa",
+      "Play": "12118978",
+      "Rank": 2,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988961",
+          "Value": "9678711"
+        },
+        {
+          "Timestamp": "1794990769",
+          "Value": "9726694"
+        },
+        {
+          "Timestamp": "1794992792",
+          "Value": "9754500"
+        },
+        {
+          "Timestamp": "1794994596",
+          "Value": "9826566"
+        },
+        {
+          "Timestamp": "1794996397",
+          "Value": "9830966"
+        },
+        {
+          "Timestamp": "1794998198",
+          "Value": "9843951"
+        },
+        {
+          "Timestamp": "1795000021",
+          "Value": "10020655"
+        }
+      ],
+      "Title": "Vinícius marca hat-trick contra Singapura"
+    },
+    {
+      "Desc": "",
+      "Id": "621dbf767ae557f082cffdda64b0677a",
+      "Play": "8228685",
+      "Rank": 3,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794989015",
+          "Value": "4178855"
+        },
+        {
+          "Timestamp": "1794990822",
+          "Value": "4179893"
+        },
+        {
+          "Timestamp": "1794992626",
+          "Value": "4179804"
+        },
+        {
+          "Timestamp": "1794994429",
+          "Value": "4540334"
+        },
+        {
+          "Timestamp": "1794996233",
+          "Value": "4540352"
+        },
+        {
+          "Timestamp": "1794998035",
+          "Value": "4540392"
+        },
+        {
+          "Timestamp": "1794999848",
+          "Value": "4543251"
+        }
+      ],
+      "Title": "Quinn Launches the Haunting of Pendle Creek"
+    },
+    {
+      "Desc": "",
+      "Id": "161edcb9141a5918b293d0bef9f60aad",
+      "Play": "7805880",
+      "Rank": 4,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988871",
+          "Value": "4543159"
+        },
+        {
+          "Timestamp": "1794990676",
+          "Value": "4658931"
+        },
+        {
+          "Timestamp": "1794992480",
+          "Value": "4665642"
+        },
+        {
+          "Timestamp": "1794994284",
+          "Value": "4841864"
+        },
+        {
+          "Timestamp": "1794996088",
+          "Value": "4844537"
+        },
+        {
+          "Timestamp": "1794997892",
+          "Value": "4845354"
+        },
+        {
+          "Timestamp": "1794999694",
+          "Value": "4859142"
+        }
+      ],
+      "Title": "Endrick marca gol contra Singapura"
+    },
+    {
+      "Desc": "",
+      "Id": "23cb037bc319511fb05aa38c8513f7ec",
+      "Play": "5172453",
+      "Rank": 5,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988871",
+          "Value": "3339954"
+        },
+        {
+          "Timestamp": "1794990851",
+          "Value": "3367112"
+        },
+        {
+          "Timestamp": "1794992656",
+          "Value": "3367289"
+        },
+        {
+          "Timestamp": "1794994460",
+          "Value": "3473917"
+        },
+        {
+          "Timestamp": "1794996263",
+          "Value": "3473964"
+        },
+        {
+          "Timestamp": "1794998066",
+          "Value": "3474107"
+        }
+      ],
+      "Title": "Rayan marca gol do Brasil contra Singapura"
+    },
+    {
+      "Desc": "",
+      "Id": "7d70b3e0ff4d587789141cf02e9f7b60",
+      "Play": "4524557",
+      "Rank": 6,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794989034",
+          "Value": "7940"
+        },
+        {
+          "Timestamp": "1794990839",
+          "Value": "7952"
+        },
+        {
+          "Timestamp": "1794992643",
+          "Value": "7966"
+        },
+        {
+          "Timestamp": "1794994446",
+          "Value": "7978"
+        },
+        {
+          "Timestamp": "1794996248",
+          "Value": "7978"
+        },
+        {
+          "Timestamp": "1794998049",
+          "Value": "7987"
+        },
+        {
+          "Timestamp": "1794999870",
+          "Value": "7987"
+        }
+      ],
+      "Title": "Agente de proteção animal confronta suspeito"
+    },
+    {
+      "Desc": "",
+      "Id": "909b1e6163385ef59a150e37c749c380",
+      "Play": "4449585",
+      "Rank": 7,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794989025",
+          "Value": "3671375"
+        },
+        {
+          "Timestamp": "1794990829",
+          "Value": "3680492"
+        },
+        {
+          "Timestamp": "1794992633",
+          "Value": "3683655"
+        },
+        {
+          "Timestamp": "1794994436",
+          "Value": "3687219"
+        },
+        {
+          "Timestamp": "1794996239",
+          "Value": "3694195"
+        },
+        {
+          "Timestamp": "1794998045",
+          "Value": "3711764"
+        },
+        {
+          "Timestamp": "1794999862",
+          "Value": "3717083"
+        }
+      ],
+      "Title": "Rogério Fróes morre aos 92 no Rio"
+    },
+    {
+      "Desc": "",
+      "Id": "1e794837ed735f83988b93556dd04067",
+      "Play": "4347872",
+      "Rank": 8,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988974",
+          "Value": "2165582"
+        },
+        {
+          "Timestamp": "1794990780",
+          "Value": "3067446"
+        },
+        {
+          "Timestamp": "1794992585",
+          "Value": "3070090"
+        },
+        {
+          "Timestamp": "1794994388",
+          "Value": "3071773"
+        },
+        {
+          "Timestamp": "1794996191",
+          "Value": "3071804"
+        },
+        {
+          "Timestamp": "1794997996",
+          "Value": "3080615"
+        },
+        {
+          "Timestamp": "1794999803",
+          "Value": "3083045"
+        }
+      ],
+      "Title": "Dolores Aveiro acusa Seleção de enganar"
+    },
+    {
+      "Desc": "",
+      "Id": "f5fc12c736cd580a99c5d10d13878fcf",
+      "Play": "3976705",
+      "Rank": 9,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988965",
+          "Value": "1530207"
+        },
+        {
+          "Timestamp": "1794990772",
+          "Value": "1566432"
+        },
+        {
+          "Timestamp": "1794992576",
+          "Value": "1569207"
+        },
+        {
+          "Timestamp": "1794994382",
+          "Value": "1635618"
+        },
+        {
+          "Timestamp": "1794996196",
+          "Value": "1640357"
+        },
+        {
+          "Timestamp": "1794998003",
+          "Value": "1643947"
+        },
+        {
+          "Timestamp": "1794999816",
+          "Value": "1649628"
+        }
+      ],
+      "Title": "Teoria da conspiração aponta apagão em nov."
+    },
+    {
+      "Desc": "",
+      "Id": "5172f354eed35a03b5152fdc3b8f0c56",
+      "Play": "3195209",
+      "Rank": 10,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988966",
+          "Value": "840948"
+        },
+        {
+          "Timestamp": "1794990769",
+          "Value": "850854"
+        },
+        {
+          "Timestamp": "1794992573",
+          "Value": "852339"
+        },
+        {
+          "Timestamp": "1794994378",
+          "Value": "871404"
+        },
+        {
+          "Timestamp": "1794996358",
+          "Value": "863480"
+        },
+        {
+          "Timestamp": "1794998159",
+          "Value": "864890"
+        },
+        {
+          "Timestamp": "1794999991",
+          "Value": "869465"
+        }
+      ],
+      "Title": "Tina confronta Ana Bruna e Lucas Bissoli"
+    },
+    {
+      "Desc": "",
+      "Id": "d2ec74eb21ce575597876c0e610ff536",
+      "Play": "2921087",
+      "Rank": 11,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794989025",
+          "Value": "156990"
+        },
+        {
+          "Timestamp": "1794990831",
+          "Value": "160094"
+        },
+        {
+          "Timestamp": "1794992636",
+          "Value": "160196"
+        },
+        {
+          "Timestamp": "1794994442",
+          "Value": "164865"
+        },
+        {
+          "Timestamp": "1794996248",
+          "Value": "165190"
+        },
+        {
+          "Timestamp": "1794998052",
+          "Value": "165394"
+        },
+        {
+          "Timestamp": "1794999858",
+          "Value": "166408"
+        }
+      ],
+      "Title": "Prévia 7 e 8 imperatriz que se casou viraliza"
+    },
+    {
+      "Desc": "",
+      "Id": "8133df532c3f50179c757e5183cb0c9f",
+      "Play": "2539728",
+      "Rank": 12,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988851",
+          "Value": "653232"
+        },
+        {
+          "Timestamp": "1794990657",
+          "Value": "659638"
+        },
+        {
+          "Timestamp": "1794992461",
+          "Value": "660277"
+        },
+        {
+          "Timestamp": "1794994264",
+          "Value": "671651"
+        },
+        {
+          "Timestamp": "1794996068",
+          "Value": "671668"
+        },
+        {
+          "Timestamp": "1794997872",
+          "Value": "672834"
+        },
+        {
+          "Timestamp": "1794999673",
+          "Value": "674936"
+        }
+      ],
+      "Title": "Ui Do Nada Felipe Amorim Virginia trend"
+    },
+    {
+      "Desc": "",
+      "Id": "5b80eb24eb4459dc912513bb2bfa0798",
+      "Play": "2383123",
+      "Rank": 13,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988910",
+          "Value": "144211"
+        },
+        {
+          "Timestamp": "1794990715",
+          "Value": "146042"
+        },
+        {
+          "Timestamp": "1794992526",
+          "Value": "149040"
+        },
+        {
+          "Timestamp": "1794994332",
+          "Value": "154093"
+        },
+        {
+          "Timestamp": "1794996138",
+          "Value": "159043"
+        },
+        {
+          "Timestamp": "1794997945",
+          "Value": "159092"
+        },
+        {
+          "Timestamp": "1794999747",
+          "Value": "163984"
+        }
+      ],
+      "Title": "Prefiro ter uma filha igual a Suzane viraliza"
+    },
+    {
+      "Desc": "",
+      "Id": "4ad504a9758053519fc2b7af70ee28ec",
+      "Play": "1619100",
+      "Rank": 14,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794988975",
+          "Value": "888908"
+        },
+        {
+          "Timestamp": "1794990780",
+          "Value": "898369"
+        },
+        {
+          "Timestamp": "1794992585",
+          "Value": "900534"
+        },
+        {
+          "Timestamp": "1794994390",
+          "Value": "906042"
+        },
+        {
+          "Timestamp": "1794996195",
+          "Value": "907813"
+        },
+        {
+          "Timestamp": "1794998005",
+          "Value": "913075"
+        },
+        {
+          "Timestamp": "1794999815",
+          "Value": "916208"
+        }
+      ],
+      "Title": "Rumor: Jisoo comprou direitos do BLACKPINK"
+    }
+  ],
+  "UpdatedAt": "1796659826",
+  "Version": "1796659826",
+  "extra": {
+    "fatal_item_ids": [],
+    "logid": "20261207161026C038E83B2978189061F9",
+    "now": 1796659826000
+  },
+  "log_pb": {
+    "impr_id": "20261207161026C038E83B2978189061F9"
+  },
+  "status_code": 0,
+  "status_msg": ""
+}
