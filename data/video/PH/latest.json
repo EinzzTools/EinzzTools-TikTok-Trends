@@ -1,18 +1,18 @@
 {
   "HasMore": true,
   "InflowVidList": [
-    "7714630321026649366",
+    "7715804271622573318",
     "7715653287764102431",
-    "7714131935035002126",
+    "7715948056604052742",
+    "7714630321026649366",
+    "7715934818709622047",
     "7714392424071630094",
+    "7714131935035002126",
     "7715287800010018100",
     "7714929737356938509",
-    "7714893094268833054",
-    "7714989482654649620",
-    "7714998424122313992",
-    "7715403781118266642",
-    "7713832792768990495",
-    "7715386287846411538"
+    "7715855754909044001",
+    "7715386287846411538",
+    "7714893094268833054"
   ],
   "PageNum": 0,
   "PageSize": 12,
@@ -20,21 +20,21 @@
   "TrendingVideos": [
     {
       "Author": {
-        "NickName": "Alan Walker",
-        "SecUid": "MS4wLjABAAAAhS4j-WG_Zq5WJfdV35QEqorNPzc_kkFVNPQmGM6mQIWEg6FOgjS-Dl9eISlYvPDc",
-        "UniqueId": "alanwalkermusic",
-        "UserId": "84453035275386880"
+        "NickName": "GMA News",
+        "SecUid": "MS4wLjABAAAAY78xdzIu5pAZquuWSbpOo6YEEyXIzGMs9JrLj2LRhDMu5221Y7qMm-lFmuhoWVod",
+        "UniqueId": "gmanews",
+        "UserId": "6906324049870947329"
       },
       "IsCollected": false,
-      "ItemId": "7714630321026649366",
-      "ItemName": "I was just trying to beefriendly and share something important from my new song with @Khalid ",
+      "ItemId": "7715804271622573318",
+      "ItemName": "Rider sa Vietnam na sumemplang sa riles, nasagip bago mahagip ng tren",
       "ItemType": 0,
-      "LikeCount": 271265,
-      "NickName": "Alan Walker",
-      "PlayCount": 16703826,
-      "SecUid": "MS4wLjABAAAAhS4j-WG_Zq5WJfdV35QEqorNPzc_kkFVNPQmGM6mQIWEg6FOgjS-Dl9eISlYvPDc",
-      "UniqueId": "alanwalkermusic",
-      "UserId": "84453035275386880"
+      "LikeCount": 548216,
+      "NickName": "GMA News",
+      "PlayCount": 6775778,
+      "SecUid": "MS4wLjABAAAAY78xdzIu5pAZquuWSbpOo6YEEyXIzGMs9JrLj2LRhDMu5221Y7qMm-lFmuhoWVod",
+      "UniqueId": "gmanews",
+      "UserId": "6906324049870947329"
     },
     {
       "Author": {
@@ -47,30 +47,66 @@
       "ItemId": "7715653287764102431",
       "ItemName": "#ishowspeed @Balun ",
       "ItemType": 0,
-      "LikeCount": 12452869,
+      "LikeCount": 12599684,
       "NickName": "IShowSpeed",
-      "PlayCount": 70637915,
+      "PlayCount": 71878074,
       "SecUid": "MS4wLjABAAAArREIpxVDUxcCb_z17qYtmcVzhiWFQFNFkUrHCXjE2LskUSbeIgGqjoas0nPViJYD",
       "UniqueId": "ishowspeed",
       "UserId": "6865486669187171334"
     },
     {
       "Author": {
-        "NickName": "Charlie Puth",
-        "SecUid": "MS4wLjABAAAAaZwkCSJnX_WXoLizRHUEE8vfchPAzFZvsNr7wQrWryNUwlRelCZjl4HR5DMLcxQR",
-        "UniqueId": "charlieputh",
-        "UserId": "66553161548611584"
+        "NickName": "RJ",
+        "SecUid": "MS4wLjABAAAALu0j4hsQ3SCm75eqnEKwLG0FBv9SSzJnrFSWzgEznmJCH0PbFaW6PiYRScT2_F4B",
+        "UniqueId": "rynjiawei",
+        "UserId": "7352147191005873153"
       },
       "IsCollected": false,
-      "ItemId": "7714131935035002126",
-      "ItemName": "My wife can’t wait to read all the comments lol ",
+      "ItemId": "7715948056604052742",
+      "ItemName": "mga anak ni baron 😭😂  #nathangarcia #danielastranner #pbbcollab #pbbcollab3point0 ",
+      "ItemType": 55,
+      "LikeCount": 466028,
+      "NickName": "RJ",
+      "PlayCount": 3093001,
+      "SecUid": "MS4wLjABAAAALu0j4hsQ3SCm75eqnEKwLG0FBv9SSzJnrFSWzgEznmJCH0PbFaW6PiYRScT2_F4B",
+      "UniqueId": "rynjiawei",
+      "UserId": "7352147191005873153"
+    },
+    {
+      "Author": {
+        "NickName": "Alan Walker",
+        "SecUid": "MS4wLjABAAAAhS4j-WG_Zq5WJfdV35QEqorNPzc_kkFVNPQmGM6mQIWEg6FOgjS-Dl9eISlYvPDc",
+        "UniqueId": "alanwalkermusic",
+        "UserId": "84453035275386880"
+      },
+      "IsCollected": false,
+      "ItemId": "7714630321026649366",
+      "ItemName": "I was just trying to beefriendly and share something important from my new song with @Khalid ",
       "ItemType": 0,
-      "LikeCount": 1861718,
-      "NickName": "Charlie Puth",
-      "PlayCount": 9267357,
-      "SecUid": "MS4wLjABAAAAaZwkCSJnX_WXoLizRHUEE8vfchPAzFZvsNr7wQrWryNUwlRelCZjl4HR5DMLcxQR",
-      "UniqueId": "charlieputh",
-      "UserId": "66553161548611584"
+      "LikeCount": 271967,
+      "NickName": "Alan Walker",
+      "PlayCount": 16723167,
+      "SecUid": "MS4wLjABAAAAhS4j-WG_Zq5WJfdV35QEqorNPzc_kkFVNPQmGM6mQIWEg6FOgjS-Dl9eISlYvPDc",
+      "UniqueId": "alanwalkermusic",
+      "UserId": "84453035275386880"
+    },
+    {
+      "Author": {
+        "NickName": "Brandon Robert",
+        "SecUid": "MS4wLjABAAAAmx_8szgKpXDN8fLRFHqoNGYtgGEyZZrYVedmWE1cix8",
+        "UniqueId": "thebrandonrobert",
+        "UserId": "11248239"
+      },
+      "IsCollected": false,
+      "ItemId": "7715934818709622047",
+      "ItemName": "Ethel our ghost of course making me look bad per usual😩👻",
+      "ItemType": 0,
+      "LikeCount": 2547340,
+      "NickName": "Brandon Robert",
+      "PlayCount": 17717386,
+      "SecUid": "MS4wLjABAAAAmx_8szgKpXDN8fLRFHqoNGYtgGEyZZrYVedmWE1cix8",
+      "UniqueId": "thebrandonrobert",
+      "UserId": "11248239"
     },
     {
       "Author": {
@@ -83,12 +119,30 @@
       "ItemId": "7714392424071630094",
       "ItemName": "The future looks bright #learnfromkhaby #comedy ",
       "ItemType": 0,
-      "LikeCount": 5505607,
+      "LikeCount": 5527169,
       "NickName": "Khabane lame",
-      "PlayCount": 89065984,
+      "PlayCount": 89390775,
       "SecUid": "MS4wLjABAAAAwAg0rSzO65WQfz4RzQgGv2Xdv108BgPXhRrrmNVIHQZ9PO8-flwwRtEppYTS0OjA",
       "UniqueId": "khaby.lame",
       "UserId": "127905465618821121"
+    },
+    {
+      "Author": {
+        "NickName": "Charlie Puth",
+        "SecUid": "MS4wLjABAAAAaZwkCSJnX_WXoLizRHUEE8vfchPAzFZvsNr7wQrWryNUwlRelCZjl4HR5DMLcxQR",
+        "UniqueId": "charlieputh",
+        "UserId": "66553161548611584"
+      },
+      "IsCollected": false,
+      "ItemId": "7714131935035002126",
+      "ItemName": "My wife can’t wait to read all the comments lol ",
+      "ItemType": 0,
+      "LikeCount": 1865198,
+      "NickName": "Charlie Puth",
+      "PlayCount": 9294244,
+      "SecUid": "MS4wLjABAAAAaZwkCSJnX_WXoLizRHUEE8vfchPAzFZvsNr7wQrWryNUwlRelCZjl4HR5DMLcxQR",
+      "UniqueId": "charlieputh",
+      "UserId": "66553161548611584"
     },
     {
       "Author": {
@@ -101,9 +155,9 @@
       "ItemId": "7715287800010018100",
       "ItemName": "‎── dark horses!>3  #pbb3point0 #jeoong #anthony #victoria #lexi ",
       "ItemType": 0,
-      "LikeCount": 277531,
+      "LikeCount": 278247,
       "NickName": "𝗭✮⋆˙",
-      "PlayCount": 2004507,
+      "PlayCount": 2011913,
       "SecUid": "MS4wLjABAAAAf6RM8ZMorVJctTp6JZU1QrZLtOUOKIvcRZktgCc5Sxdx_UhKrwn725b8HxvAK1Ca",
       "UniqueId": "nkown_24",
       "UserId": "7210385139671024646"
@@ -119,102 +173,30 @@
       "ItemId": "7714929737356938509",
       "ItemName": "huss huss huss ",
       "ItemType": 0,
-      "LikeCount": 195414,
+      "LikeCount": 221823,
       "NickName": "Lexi Lore",
-      "PlayCount": 2434230,
+      "PlayCount": 2699683,
       "SecUid": "MS4wLjABAAAAzGholEUhs1QRwRC9UAancyUWBJ5yatMTgcImG9PANtXBBPhAEf4dGWDW0hag10ZZ",
       "UniqueId": "itslexilore",
       "UserId": "7191313057094665258"
     },
     {
       "Author": {
-        "NickName": "Nick Wilkins",
-        "SecUid": "MS4wLjABAAAAqiIP-qhSi8Bc86uLQLzQEBAzegeSxh6m97l_ztAoFMBX8nMWKf760uUxArUiT4sq",
-        "UniqueId": "n1ckwilkins",
-        "UserId": "6616474679077224453"
+        "NickName": "juicy plot 🍓",
+        "SecUid": "MS4wLjABAAAA0WAWwGElQHJNexrEK5375mBBmB50n_OOe6k-j94eo_g8ui7nTz8tQ3LC6scxsDGy",
+        "UniqueId": "juicyplot.tv",
+        "UserId": "7369327456542802976"
       },
       "IsCollected": false,
-      "ItemId": "7714893094268833054",
-      "ItemName": "#cowpoke ",
+      "ItemId": "7715855754909044001",
+      "ItemName": "Part 1 #fruitai #aifruit #fruitdrama #aifruitstories #aistory ",
       "ItemType": 0,
-      "LikeCount": 1658111,
-      "NickName": "Nick Wilkins",
-      "PlayCount": 13217468,
-      "SecUid": "MS4wLjABAAAAqiIP-qhSi8Bc86uLQLzQEBAzegeSxh6m97l_ztAoFMBX8nMWKf760uUxArUiT4sq",
-      "UniqueId": "n1ckwilkins",
-      "UserId": "6616474679077224453"
-    },
-    {
-      "Author": {
-        "NickName": "RAEINHYER",
-        "SecUid": "MS4wLjABAAAAbMob26DIe4WH9qmXVgSsLigsNHKO8y0SB8cOwYWmZwn1lBtjZ7fKOpHcq9QfLDsn",
-        "UniqueId": "raeinhyer",
-        "UserId": "6855488983125738498"
-      },
-      "IsCollected": false,
-      "ItemId": "7714989482654649620",
-      "ItemName": "Nag “Im with you” trend ako sa myeondong grabe pinagtinginan nila ako mga anteet!!",
-      "ItemType": 0,
-      "LikeCount": 315241,
-      "NickName": "RAEINHYER",
-      "PlayCount": 2267103,
-      "SecUid": "MS4wLjABAAAAbMob26DIe4WH9qmXVgSsLigsNHKO8y0SB8cOwYWmZwn1lBtjZ7fKOpHcq9QfLDsn",
-      "UniqueId": "raeinhyer",
-      "UserId": "6855488983125738498"
-    },
-    {
-      "Author": {
-        "NickName": "Spex Appeal Philippines",
-        "SecUid": "MS4wLjABAAAAPXVuUH1JTSLzHefXF5Ju3k1MO7yrV0POS1q1FPH-gSj6vx-x_YdLqwA0QZlzU-uZ",
-        "UniqueId": "spexappeal",
-        "UserId": "6846011934895145985"
-      },
-      "IsCollected": false,
-      "ItemId": "7714998424122313992",
-      "ItemName": "Parang dumadami na ang clients na tinatamaan ng lcd damage ng iphone Duo 😩 Kaya namanma repair ito e, kaso nga lang may problem ako huhu",
-      "ItemType": 0,
-      "LikeCount": 34043,
-      "NickName": "Spex Appeal Philippines",
-      "PlayCount": 1834089,
-      "SecUid": "MS4wLjABAAAAPXVuUH1JTSLzHefXF5Ju3k1MO7yrV0POS1q1FPH-gSj6vx-x_YdLqwA0QZlzU-uZ",
-      "UniqueId": "spexappeal",
-      "UserId": "6846011934895145985"
-    },
-    {
-      "Author": {
-        "NickName": "ABS-CBN News",
-        "SecUid": "MS4wLjABAAAACwsRjKvkL4ITXb9PXLkF7QMUhXifTziKoExerrTrGYICpHsmDByWKlVIUVC2Mg4i",
-        "UniqueId": "abscbnnews",
-        "UserId": "7016588981148845058"
-      },
-      "IsCollected": false,
-      "ItemId": "7715403781118266642",
-      "ItemName": "Ayon sa PNP, nagpagawa umano ng sasakyan ang suspek sa biktima. Pero kalaunan ay sinabi umano ng babae na nasira ito. Siningil niya ang lalaki ng P380,000. Nang walang maibayad ay ikinulong umano ng suspek ang mag-ama. Sa salaysay naman ng biktima, tatlong araw siyang paulit-ulit na binugbog at tinutukan pa ng baril, habang pinagbabantaan na papatayin. #SOTD (December 4, 2026)",
-      "ItemType": 0,
-      "LikeCount": 100994,
-      "NickName": "ABS-CBN News",
-      "PlayCount": 1770243,
-      "SecUid": "MS4wLjABAAAACwsRjKvkL4ITXb9PXLkF7QMUhXifTziKoExerrTrGYICpHsmDByWKlVIUVC2Mg4i",
-      "UniqueId": "abscbnnews",
-      "UserId": "7016588981148845058"
-    },
-    {
-      "Author": {
-        "NickName": "Landen Alft",
-        "SecUid": "MS4wLjABAAAAU-cRvuR9JCO4mJENFkFxYaWo7J4Yuvnd-dJakPwZZXFxTiS2eXPlOWa0V-rQauow",
-        "UniqueId": "phatboylandy",
-        "UserId": "6794924623656109061"
-      },
-      "IsCollected": false,
-      "ItemId": "7713832792768990495",
-      "ItemName": "always feeling like a number 1!!! dc: @Del_Daniel6 #fyp #dance #abba #dancetrend #number1 ",
-      "ItemType": 0,
-      "LikeCount": 822190,
-      "NickName": "Landen Alft",
-      "PlayCount": 6035370,
-      "SecUid": "MS4wLjABAAAAU-cRvuR9JCO4mJENFkFxYaWo7J4Yuvnd-dJakPwZZXFxTiS2eXPlOWa0V-rQauow",
-      "UniqueId": "phatboylandy",
-      "UserId": "6794924623656109061"
+      "LikeCount": 693116,
+      "NickName": "juicy plot 🍓",
+      "PlayCount": 18681770,
+      "SecUid": "MS4wLjABAAAA0WAWwGElQHJNexrEK5375mBBmB50n_OOe6k-j94eo_g8ui7nTz8tQ3LC6scxsDGy",
+      "UniqueId": "juicyplot.tv",
+      "UserId": "7369327456542802976"
     },
     {
       "Author": {
@@ -227,22 +209,40 @@
       "ItemId": "7715386287846411538",
       "ItemName": "ako ang bagyo!🫰🏻#tiktok #tiktokdance #trendingnow #highlights ",
       "ItemType": 0,
-      "LikeCount": 122893,
+      "LikeCount": 124003,
       "NickName": "Anmel family",
-      "PlayCount": 1694629,
+      "PlayCount": 1714103,
       "SecUid": "MS4wLjABAAAAvxMvdXNqkAxAg2uohO3qS0GTaGnl3tX_mSxnDjQ6CEnZkM3KjWlDhXHxZAxtCj_P",
       "UniqueId": "anmel.family",
       "UserId": "6809409449742107649"
+    },
+    {
+      "Author": {
+        "NickName": "Nick Wilkins",
+        "SecUid": "MS4wLjABAAAAqiIP-qhSi8Bc86uLQLzQEBAzegeSxh6m97l_ztAoFMBX8nMWKf760uUxArUiT4sq",
+        "UniqueId": "n1ckwilkins",
+        "UserId": "6616474679077224453"
+      },
+      "IsCollected": false,
+      "ItemId": "7714893094268833054",
+      "ItemName": "#cowpoke ",
+      "ItemType": 0,
+      "LikeCount": 1670572,
+      "NickName": "Nick Wilkins",
+      "PlayCount": 13294346,
+      "SecUid": "MS4wLjABAAAAqiIP-qhSi8Bc86uLQLzQEBAzegeSxh6m97l_ztAoFMBX8nMWKf760uUxArUiT4sq",
+      "UniqueId": "n1ckwilkins",
+      "UserId": "6616474679077224453"
     }
   ],
   "VideoAweme": [],
   "extra": {
     "fatal_item_ids": [],
-    "logid": "20261208055915D24540F68936741024A0",
-    "now": 1796709555000
+    "logid": "20261208093755FF8B4AC22DDCBF1BA173",
+    "now": 1796722676000
   },
   "log_pb": {
-    "impr_id": "20261208055915D24540F68936741024A0"
+    "impr_id": "20261208093755FF8B4AC22DDCBF1BA173"
   },
   "status_code": 0,
   "status_msg": ""
