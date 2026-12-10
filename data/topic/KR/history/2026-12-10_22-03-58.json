@@ -1,0 +1,97 @@
+{
+  "Cursor": 6,
+  "HasMore": true,
+  "Total": 6,
+  "TrendingTopics": [
+    {
+      "Desc": "",
+      "Id": "25e9ee7647b55d45ac5ce5adcc801ce5",
+      "Play": "3517359",
+      "Rank": 0,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794999687",
+          "Value": "3292966"
+        }
+      ],
+      "Title": "갓세븐 진영, 서울 콘서트에서 ‘하지하지마’ 공연"
+    },
+    {
+      "Desc": "",
+      "Id": "e24df5772c5159c38c12edc7d9819677",
+      "Play": "1371286",
+      "Rank": 1,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794999793",
+          "Value": "1191876"
+        }
+      ],
+      "Title": "닥터X 김지원 눈물 트렌드"
+    },
+    {
+      "Desc": "",
+      "Id": "3ab3123b97115bc68aef6b338733e6a4",
+      "Play": "1003004",
+      "Rank": 2,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1795000000",
+          "Value": "283045"
+        }
+      ],
+      "Title": "경찰, 고경표 만취 운전으로 입건"
+    },
+    {
+      "Desc": "",
+      "Id": "8464f2488550599a9f8a4c404f597e6b",
+      "Play": "749152",
+      "Rank": 3,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794999652",
+          "Value": "702109"
+        }
+      ],
+      "Title": "배나라와 한재아, 옥수동 성당에서 혼배미사"
+    },
+    {
+      "Desc": "",
+      "Id": "4ad3dba308e6553691904996cd1d2957",
+      "Play": "7384",
+      "Rank": 4,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794999680",
+          "Value": "7224"
+        }
+      ],
+      "Title": "투어스, 글로벌 임팩트 아티스트상 수상"
+    },
+    {
+      "Desc": "",
+      "Id": "501022e8497d5a54a772a7d394a9ef19",
+      "Play": "7363",
+      "Rank": 5,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1794999969",
+          "Value": "790"
+        }
+      ],
+      "Title": "일본 기상청, 시즈오카 5.7 지진 후 추가지진 경고"
+    }
+  ],
+  "UpdatedAt": "1796940258",
+  "Version": "1796940258",
+  "extra": {
+    "fatal_item_ids": [],
+    "logid": "20261210220418AA4FA2576FED4B491D1B",
+    "now": 1796940258000
+  },
+  "log_pb": {
+    "impr_id": "20261210220418AA4FA2576FED4B491D1B"
+  },
+  "status_code": 0,
+  "status_msg": ""
+}
