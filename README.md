@@ -1,5 +1,6 @@
 # TikTok Trends Dataset – Trending Videos, Creators & Topics by Country
 
+* Down for the next few days
 **Automated TikTok trending data scraper** collecting real-time **TikTok trends**, **viral videos**, **trending creators**, and **trending topics/hashtags** across 13 major countries.
 
 This repository provides structured, cleaned, and historical **TikTok trend data** for research, data analysis, machine learning, content strategy, and social media intelligence.
