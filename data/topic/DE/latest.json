@@ -47,9 +47,9 @@
     },
     {
       "CoverOrigin": [
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/osypAvRAA0xE9AviEpAaiDllm2GcAc02tBIIl~tplv-tiktokx-origin.image?dr=10402&refresh_token=ec4edbaa&x-expires=1797796800&x-signature=2cud8rLttIHPsFRldVux%2Bjcl6T0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
         "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/osypAvRAA0xE9AviEpAaiDllm2GcAc02tBIIl~tplv-tiktokx-origin.image?dr=10402&refresh_token=f47a3d86&x-expires=1797796800&x-signature=hnHQYTAdlCiPgnRdgBgSBMGe%2B%2FU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/osypAvRAA0xE9AviEpAaiDllm2GcAc02tBIIl~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=a1503c05&x-expires=1797796800&x-signature=s6X6QoYfPvpRtThiwm7tOMgSR9Q%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/osypAvRAA0xE9AviEpAaiDllm2GcAc02tBIIl~tplv-tiktokx-origin.image?dr=10402&refresh_token=ec4edbaa&x-expires=1797796800&x-signature=2cud8rLttIHPsFRldVux%2Bjcl6T0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/osypAvRAA0xE9AviEpAaiDllm2GcAc02tBIIl~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=70e8af82&x-expires=1797796800&x-signature=BnN7u5D1jt4ACMenmvAYCq%2FNJpI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "179474495ed15b9aa0d182213c04c3a8",
@@ -634,15 +634,15 @@
       "Title": "Dave’s Hot Chicken Launches Pepper X Tender"
     }
   ],
-  "UpdatedAt": "1797195000",
-  "Version": "1797195000",
+  "UpdatedAt": "1797195585",
+  "Version": "1797195585",
   "extra": {
     "fatal_item_ids": [],
-    "logid": "20261213205000338330F8E2B5EC9D3897",
-    "now": 1797195000000
+    "logid": "20261213205945EFF7BBE78088D5BF115F",
+    "now": 1797195585000
   },
   "log_pb": {
-    "impr_id": "20261213205000338330F8E2B5EC9D3897"
+    "impr_id": "20261213205945EFF7BBE78088D5BF115F"
   },
   "status_code": 0,
   "status_msg": ""

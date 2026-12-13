@@ -95,9 +95,9 @@
     },
     {
       "CoverOrigin": [
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owLqAVpF8qXEESFrBTQABAAIolAfqA7eAHfIcD~tplv-tiktokx-origin.image?dr=10402&refresh_token=cb748e15&x-expires=1797796800&x-signature=hHqwjEb8jqEzVSDMcdZy7Cou7kU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
         "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owLqAVpF8qXEESFrBTQABAAIolAfqA7eAHfIcD~tplv-tiktokx-origin.image?dr=10402&refresh_token=c23efc0b&x-expires=1797796800&x-signature=nfAVdlZtOqdcquXM71gdOuVjgbg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owLqAVpF8qXEESFrBTQABAAIolAfqA7eAHfIcD~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=f69f1e15&x-expires=1797796800&x-signature=F9bw3HQ4D71GsrAIYZJQcN5%2FOEo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owLqAVpF8qXEESFrBTQABAAIolAfqA7eAHfIcD~tplv-tiktokx-origin.image?dr=10402&refresh_token=cb748e15&x-expires=1797796800&x-signature=hHqwjEb8jqEzVSDMcdZy7Cou7kU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owLqAVpF8qXEESFrBTQABAAIolAfqA7eAHfIcD~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=47cced70&x-expires=1797796800&x-signature=ny3npv8FXFE4t%2B2PCjR9E%2B5P%2BvU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "501022e8497d5a54a772a7d394a9ef19",
@@ -112,15 +112,15 @@
       "Title": "일본 기상청, 시즈오카 5.7 지진 후 추가지진 경고"
     }
   ],
-  "UpdatedAt": "1797195001",
-  "Version": "1797195001",
+  "UpdatedAt": "1797195587",
+  "Version": "1797195587",
   "extra": {
     "fatal_item_ids": [],
-    "logid": "202612132050010C2A8513DD1B809E5687",
-    "now": 1797195001000
+    "logid": "2026121320594636F938B88B338153D9DC",
+    "now": 1797195587000
   },
   "log_pb": {
-    "impr_id": "202612132050010C2A8513DD1B809E5687"
+    "impr_id": "2026121320594636F938B88B338153D9DC"
   },
   "status_code": 0,
   "status_msg": ""
