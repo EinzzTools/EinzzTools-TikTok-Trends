@@ -1,5 +1,8 @@
 name: Trending Scraper
 
+# Uses EinzzTools paid API: GET /v1/trends (also accepts legacy /v1/other/trending)
+# Auth: X-Email + X-Api-Key (repo secrets API_USER / API_KEY)
+
 on:
   schedule:
     - cron: "0 */6 * * *"
@@ -22,12 +25,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Install jq
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq jq
+
       - name: Scrape Trending Data
         run: |
           set -euo pipefail
 
+          if [ -z "${API_USER:-}" ] || [ -z "${API_KEY:-}" ]; then
+            echo "Missing secrets API_USER / API_KEY"
+            exit 1
+          fi
+
           TIMESTAMP=$(date -u +"%Y-%m-%d_%H-%M-%S")
-          BASE="https://einzzcookie.org/v1/other/trending"
+          BASE="https://einzzcookie.org/v1/trends"
 
           mkdir -p data/video data/creator data/topic
 
@@ -36,12 +47,9 @@ jobs:
               walk(
                 if type == "object" then
                   with_entries(
-                    select(
-                      (.value | tostring | test("https?://") | not)
-                    )
+                    select((.value | type == "string" and test("https?://")) | not)
                   )
-                else
-                  .
+                else .
                 end
               )
             '
@@ -51,18 +59,18 @@ jobs:
             local type="$1"
             local folder="$2"
 
-            echo "→ Fetching $type ..."
+            echo "→ Fetching $type via paid API …"
 
             local response
-            response=$(curl -s --max-time 90 \
+            response=$(curl -s --max-time 180 \
               -H "X-Email: ${API_USER}" \
-              -H "X-API-Key: ${API_KEY}" \
+              -H "X-Api-Key: ${API_KEY}" \
               -H "X-Save-History: false" \
-              "${BASE}?type=${type}&region=ALL_WORKING&vertical=All&pageSize=12")
+              "${BASE}?type=${type}&region=ALL_WORKING&vertical=All&pageSize=12&count=15")
 
             if ! echo "$response" | jq -e '.success == true' > /dev/null 2>&1; then
               echo "❌ Failed to fetch $type"
-              echo "$response" | head -c 500
+              echo "$response" | head -c 800
               echo ""
               return 1
             fi
@@ -71,18 +79,18 @@ jobs:
               local country
               country=$(echo "$entry" | jq -r '.key')
 
-              local country_data
-              country_data=$(echo "$entry" | jq '.value')
+              if echo "$entry" | jq -e '.value.error == true' > /dev/null 2>&1; then
+                echo "  ⚠ ${folder}/${country} upstream error — skipped"
+                continue
+              fi
 
               local cleaned
-              cleaned=$(echo "$country_data" | strip_urls)
+              cleaned=$(echo "$entry" | jq '.value' | strip_urls)
 
               mkdir -p "data/${folder}/${country}/history"
-
               echo "$cleaned" | jq '.' > "data/${folder}/${country}/history/${TIMESTAMP}.json"
               echo "$cleaned" | jq '.' > "data/${folder}/${country}/latest.json"
-
-              echo "  ✓ ${folder}/${country} → latest.json + history/${TIMESTAMP}.json"
+              echo "  ✓ ${folder}/${country}"
             done
           }
 
@@ -112,15 +120,21 @@ jobs:
         run: |
           pip install -q huggingface_hub
 
-          python - <<'EOF'
+          python - <<'PY'
           import os
           from huggingface_hub import HfApi, create_repo
 
-          api = HfApi(token=os.environ["HF_TOKEN"])
-          repo_id = f"{os.environ['HF_USERNAME']}/{os.environ['HF_DATASET']}"
+          token = os.environ.get("HF_TOKEN") or ""
+          user = os.environ.get("HF_USERNAME") or ""
+          ds = os.environ.get("HF_DATASET") or ""
+          if not token or not user or not ds:
+              print("HF secrets incomplete — skip upload")
+              raise SystemExit(0)
 
+          api = HfApi(token=token)
+          repo_id = f"{user}/{ds}"
           try:
-              create_repo(repo_id, repo_type="dataset", exist_ok=True, token=os.environ["HF_TOKEN"])
+              create_repo(repo_id, repo_type="dataset", exist_ok=True, token=token)
           except Exception as e:
               print("Repo create:", e)
 
@@ -129,7 +143,7 @@ jobs:
               repo_id=repo_id,
               repo_type="dataset",
               path_in_repo="data",
-              commit_message=f"Update trending data {os.popen('date -u +%Y-%m-%d').read().strip()}"
+              commit_message=f"Update trending data {os.popen('date -u +%Y-%m-%d').read().strip()}",
           )
           print(f"✅ Uploaded to https://huggingface.co/datasets/{repo_id}")
-          EOF
+          PY
