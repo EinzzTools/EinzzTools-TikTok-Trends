@@ -1,0 +1,841 @@
+{
+  "Cursor": 15,
+  "HasMore": true,
+  "Total": 15,
+  "TrendingTopics": [
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/owkEUYDSIpoIklUCfoUDfHFjf2AFB9LAkXjWIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=afd8d7d6&x-expires=1798606800&x-signature=q2Ej6%2BSQcxg%2BZHcjN%2B4RDbDC0T4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/owkEUYDSIpoIklUCfoUDfHFjf2AFB9LAkXjWIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=e354b0d2&x-expires=1798606800&x-signature=WsB5UWXkgMXiBoqC%2F%2F0XUkcUjdQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/owkEUYDSIpoIklUCfoUDfHFjf2AFB9LAkXjWIO~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=42400ed2&x-expires=1798606800&x-signature=vvBn3E2d66WhavTRqJ506A3zsKk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "cacb41de97c8521cb5af69806403f437",
+      "Play": "106948814",
+      "Rank": 0,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797831886",
+          "Value": "28897168"
+        },
+        {
+          "Timestamp": "1797850473",
+          "Value": "47601620"
+        },
+        {
+          "Timestamp": "1797869064",
+          "Value": "69539875"
+        },
+        {
+          "Timestamp": "1797887658",
+          "Value": "81049459"
+        },
+        {
+          "Timestamp": "1797906254",
+          "Value": "85594760"
+        },
+        {
+          "Timestamp": "1797924851",
+          "Value": "92674862"
+        },
+        {
+          "Timestamp": "1797943447",
+          "Value": "96667495"
+        },
+        {
+          "Timestamp": "1797962044",
+          "Value": "101947271"
+        },
+        {
+          "Timestamp": "1797980642",
+          "Value": "104843277"
+        },
+        {
+          "Timestamp": "1797999242",
+          "Value": "106948814"
+        }
+      ],
+      "Title": "Messi Opens Tevez Farewell"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYWakxoWnCjIMAFjfHEIgAWJEUIkAbfUPfaDEx~tplv-tiktokx-origin.image?dr=10402&refresh_token=b0b06931&x-expires=1798606800&x-signature=cEiHY%2BlD33jwhm2nFiTzOP4fHE8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYWakxoWnCjIMAFjfHEIgAWJEUIkAbfUPfaDEx~tplv-tiktokx-origin.image?dr=10402&refresh_token=3e3cd692&x-expires=1798606800&x-signature=hBFdiwKZuTdL1S7sFcaQsC9DXxc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYWakxoWnCjIMAFjfHEIgAWJEUIkAbfUPfaDEx~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=64039135&x-expires=1798606800&x-signature=SrrDpst1%2Ffz%2Fm9ejucBmu7%2BuDTU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "9674da70bfa6546b9979134008169525",
+      "Play": "45837951",
+      "Rank": 1,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797838514",
+          "Value": "29546540"
+        },
+        {
+          "Timestamp": "1797854246",
+          "Value": "32112305"
+        },
+        {
+          "Timestamp": "1797869980",
+          "Value": "34914850"
+        },
+        {
+          "Timestamp": "1797904786",
+          "Value": "40155483"
+        },
+        {
+          "Timestamp": "1797920519",
+          "Value": "42044252"
+        },
+        {
+          "Timestamp": "1797936252",
+          "Value": "42851655"
+        },
+        {
+          "Timestamp": "1797951987",
+          "Value": "43347069"
+        },
+        {
+          "Timestamp": "1797967788",
+          "Value": "44686266"
+        },
+        {
+          "Timestamp": "1797983522",
+          "Value": "45314794"
+        },
+        {
+          "Timestamp": "1797999256",
+          "Value": "45837951"
+        }
+      ],
+      "Title": "Chalamet Hosts SNL, Swears at Close"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.image?dr=10402&refresh_token=2333b7c5&x-expires=1798606800&x-signature=RSskbxb2Typ3RG4LD0UFWbRUkgQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.image?dr=10402&refresh_token=3e350588&x-expires=1798606800&x-signature=Sz5oiK525%2FV3Ah6Tp1KZ6hMDorg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=ac8c27dc&x-expires=1798606800&x-signature=04vCEp9%2BPPvxDT7HIGrpXQr%2F2iU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "d5afbc4fc4425e1ba3d05289b27fda25",
+      "Play": "45637383",
+      "Rank": 2,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797855302",
+          "Value": "18285083"
+        },
+        {
+          "Timestamp": "1797869703",
+          "Value": "25023693"
+        },
+        {
+          "Timestamp": "1797884104",
+          "Value": "27234561"
+        },
+        {
+          "Timestamp": "1797898506",
+          "Value": "32211055"
+        },
+        {
+          "Timestamp": "1797912907",
+          "Value": "34028607"
+        },
+        {
+          "Timestamp": "1797927308",
+          "Value": "35440011"
+        },
+        {
+          "Timestamp": "1797941709",
+          "Value": "37007554"
+        },
+        {
+          "Timestamp": "1797956111",
+          "Value": "37093393"
+        },
+        {
+          "Timestamp": "1797970513",
+          "Value": "42738369"
+        },
+        {
+          "Timestamp": "1797984914",
+          "Value": "44715106"
+        },
+        {
+          "Timestamp": "1797999317",
+          "Value": "45637383"
+        }
+      ],
+      "Title": "Sony Promotes Jumanji: Open World"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oEIdZPDE4muIszw5UgaibiL0ihBaaxA8BROCj~tplv-tiktokx-origin.image?dr=10402&refresh_token=ea4084df&x-expires=1798606800&x-signature=bkhawvY2AVlRQvPWkVMhuka3KMI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oEIdZPDE4muIszw5UgaibiL0ihBaaxA8BROCj~tplv-tiktokx-origin.image?dr=10402&refresh_token=fcb45c6a&x-expires=1798606800&x-signature=3LYzFDDngbIuBv5Fc8YRuhA2kB8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oEIdZPDE4muIszw5UgaibiL0ihBaaxA8BROCj~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=f213b1f1&x-expires=1798606800&x-signature=RQrSwyE9dArWf%2BEEIvT5JNlZ7Z8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "09cacf37f8525bcf8650a4d7962128b9",
+      "Play": "44660776",
+      "Rank": 3,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797837138",
+          "Value": "38193103"
+        },
+        {
+          "Timestamp": "1797853040",
+          "Value": "40262071"
+        },
+        {
+          "Timestamp": "1797868941",
+          "Value": "41196017"
+        },
+        {
+          "Timestamp": "1797902931",
+          "Value": "42648162"
+        },
+        {
+          "Timestamp": "1797918833",
+          "Value": "43065303"
+        },
+        {
+          "Timestamp": "1797934734",
+          "Value": "43297116"
+        },
+        {
+          "Timestamp": "1797950636",
+          "Value": "43477622"
+        },
+        {
+          "Timestamp": "1797966538",
+          "Value": "44165875"
+        },
+        {
+          "Timestamp": "1797982441",
+          "Value": "44516286"
+        },
+        {
+          "Timestamp": "1797998345",
+          "Value": "44660776"
+        }
+      ],
+      "Title": "Apple Settles Siri Lawsuit for $250M"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/owMcv5AjfAE94zANABK1KdBxmiiKiBAETkAIG5~tplv-tiktokx-origin.image?dr=10402&refresh_token=5efda4a8&x-expires=1798606800&x-signature=o%2FgET9GEiBcsjEF5JlxGIM%2Fi4Uk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/owMcv5AjfAE94zANABK1KdBxmiiKiBAETkAIG5~tplv-tiktokx-origin.image?dr=10402&refresh_token=0c49d99c&x-expires=1798606800&x-signature=Qjo5tHG5%2F59wpRqvyZDO2F8h88U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/owMcv5AjfAE94zANABK1KdBxmiiKiBAETkAIG5~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=46d31bc3&x-expires=1798606800&x-signature=vXt8GSY4mz8XODyWldkIPX9MrtU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "f7c6fa81eff05f638de0d4a4dff3b333",
+      "Play": "43113349",
+      "Rank": 4,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797828827",
+          "Value": "17944312"
+        },
+        {
+          "Timestamp": "1797843902",
+          "Value": "18427664"
+        },
+        {
+          "Timestamp": "1797858977",
+          "Value": "18722397"
+        },
+        {
+          "Timestamp": "1797874052",
+          "Value": "19094126"
+        },
+        {
+          "Timestamp": "1797909040",
+          "Value": "20629260"
+        },
+        {
+          "Timestamp": "1797924116",
+          "Value": "21058437"
+        },
+        {
+          "Timestamp": "1797939192",
+          "Value": "22998342"
+        },
+        {
+          "Timestamp": "1797954290",
+          "Value": "23930296"
+        },
+        {
+          "Timestamp": "1797969369",
+          "Value": "39653266"
+        },
+        {
+          "Timestamp": "1797984446",
+          "Value": "41321743"
+        },
+        {
+          "Timestamp": "1797999524",
+          "Value": "43113349"
+        }
+      ],
+      "Title": "Justin Timberlake Docuseries Faces Backlash"
+    },
+    {
+      "CoverOrigin": [
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMKE7E8DgfACqhIFfArRBAAlEYj4FIIMyXcAAU~tplv-tiktokx-origin.image?dr=10402&refresh_token=6c960cef&x-expires=1798606800&x-signature=AQyEmJBeoPLjBxlNE40FILC7HbU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMKE7E8DgfACqhIFfArRBAAlEYj4FIIMyXcAAU~tplv-tiktokx-origin.image?dr=10402&refresh_token=80477039&x-expires=1798606800&x-signature=6J66aG7nABS0gKHEv%2F1q3eofmRA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMKE7E8DgfACqhIFfArRBAAlEYj4FIIMyXcAAU~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=258bb618&x-expires=1798606800&x-signature=1Uvg6RYksznBOMEP1PoI8S7KB3M%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "899f688d2bb351e1961709f25ca3f951",
+      "Play": "41680150",
+      "Rank": 5,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797948666",
+          "Value": "30422988"
+        },
+        {
+          "Timestamp": "1797953780",
+          "Value": "31245747"
+        },
+        {
+          "Timestamp": "1797958894",
+          "Value": "30244457"
+        },
+        {
+          "Timestamp": "1797964010",
+          "Value": "31894276"
+        },
+        {
+          "Timestamp": "1797969124",
+          "Value": "34273117"
+        },
+        {
+          "Timestamp": "1797974238",
+          "Value": "36621315"
+        },
+        {
+          "Timestamp": "1797979352",
+          "Value": "37034219"
+        },
+        {
+          "Timestamp": "1797984467",
+          "Value": "37920100"
+        },
+        {
+          "Timestamp": "1797989583",
+          "Value": "40117678"
+        },
+        {
+          "Timestamp": "1797994697",
+          "Value": "41040453"
+        },
+        {
+          "Timestamp": "1797999813",
+          "Value": "41680150"
+        }
+      ],
+      "Title": "Avengers: Doomsday Opens To Record"
+    },
+    {
+      "CoverOrigin": [
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.image?dr=10402&refresh_token=5589b9ae&x-expires=1798606800&x-signature=V4yCwuu%2Fuw6%2Fs1q63Q3mOo6WlCQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.image?dr=10402&refresh_token=c27728b7&x-expires=1798606800&x-signature=w5xzMbhKl2%2F2GJ9alnNuK1XWG8Y%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=70822a80&x-expires=1798606800&x-signature=FKnF88P%2BRMlCboRT7ct%2BvqMEkJg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "8640d4d582215272be56ab071b14c20e",
+      "Play": "36428797",
+      "Rank": 6,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797829478",
+          "Value": "17883276"
+        },
+        {
+          "Timestamp": "1797844782",
+          "Value": "19078384"
+        },
+        {
+          "Timestamp": "1797860086",
+          "Value": "24186751"
+        },
+        {
+          "Timestamp": "1797892187",
+          "Value": "26719655"
+        },
+        {
+          "Timestamp": "1797921885",
+          "Value": "30077725"
+        },
+        {
+          "Timestamp": "1797937190",
+          "Value": "31587119"
+        },
+        {
+          "Timestamp": "1797952499",
+          "Value": "32285132"
+        },
+        {
+          "Timestamp": "1797967805",
+          "Value": "33842106"
+        },
+        {
+          "Timestamp": "1797983113",
+          "Value": "35082286"
+        },
+        {
+          "Timestamp": "1797998419",
+          "Value": "36428797"
+        }
+      ],
+      "Title": "Nick Cannon Blames Ego For Divorce"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okQBHfBBDBxrFJMEVJEpN5QMJBcQPQ0gqKReDA~tplv-tiktokx-origin.image?dr=10402&refresh_token=89077510&x-expires=1798606800&x-signature=%2B5eICwLoBqP%2BP%2FgITeBHLSgvWu0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okQBHfBBDBxrFJMEVJEpN5QMJBcQPQ0gqKReDA~tplv-tiktokx-origin.image?dr=10402&refresh_token=563faef7&x-expires=1798606800&x-signature=ThJxnsb50dREtLrFvx%2FLS0KpTak%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okQBHfBBDBxrFJMEVJEpN5QMJBcQPQ0gqKReDA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=90ff8d47&x-expires=1798606800&x-signature=crqjnBvZDQlyyD0xZdKVI8TxekE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "7a75a4a2d3365411842bba339aa0afff",
+      "Play": "35947986",
+      "Rank": 7,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797840680",
+          "Value": "16879045"
+        },
+        {
+          "Timestamp": "1797856268",
+          "Value": "19015525"
+        },
+        {
+          "Timestamp": "1797871858",
+          "Value": "21422175"
+        },
+        {
+          "Timestamp": "1797904783",
+          "Value": "26838551"
+        },
+        {
+          "Timestamp": "1797920374",
+          "Value": "28472379"
+        },
+        {
+          "Timestamp": "1797935964",
+          "Value": "30953502"
+        },
+        {
+          "Timestamp": "1797951553",
+          "Value": "31608236"
+        },
+        {
+          "Timestamp": "1797967143",
+          "Value": "34056742"
+        },
+        {
+          "Timestamp": "1797982733",
+          "Value": "35114456"
+        },
+        {
+          "Timestamp": "1797998327",
+          "Value": "35947986"
+        }
+      ],
+      "Title": "Disney Cuts Avengers: Doomsday"
+    },
+    {
+      "CoverOrigin": [
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osSEuEcDg85BkP0FfxrRFBAtIX76BHQSaDpwfk~tplv-tiktokx-origin.image?dr=10402&refresh_token=cbac6f91&x-expires=1798606800&x-signature=2bq%2FxlJ4f07%2FJX5xkvOC7Gmfna8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osSEuEcDg85BkP0FfxrRFBAtIX76BHQSaDpwfk~tplv-tiktokx-origin.image?dr=10402&refresh_token=fdefe2ef&x-expires=1798606800&x-signature=t1j6TxwOXdbU9%2BgrrkdZj8GXWiU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osSEuEcDg85BkP0FfxrRFBAtIX76BHQSaDpwfk~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=5dd6c05e&x-expires=1798606800&x-signature=YdDY9sf5auBIBx62U%2BU7G06Aev0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "17cd898aeac0528ca377900e99f46c0f",
+      "Play": "35121370",
+      "Rank": 8,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797844728",
+          "Value": "24634595"
+        },
+        {
+          "Timestamp": "1797862864",
+          "Value": "25429754"
+        },
+        {
+          "Timestamp": "1797880998",
+          "Value": "26040861"
+        },
+        {
+          "Timestamp": "1797907825",
+          "Value": "27496503"
+        },
+        {
+          "Timestamp": "1797925959",
+          "Value": "30724762"
+        },
+        {
+          "Timestamp": "1797944094",
+          "Value": "31463058"
+        },
+        {
+          "Timestamp": "1797962229",
+          "Value": "32550829"
+        },
+        {
+          "Timestamp": "1797980365",
+          "Value": "33677109"
+        },
+        {
+          "Timestamp": "1797998500",
+          "Value": "35121370"
+        }
+      ],
+      "Title": "RDJ Announces MCU Return as Doom"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oM5gxhgIfAEEzwA5ADRrUDCX7EFkFEAfxOAIhw~tplv-tiktokx-origin.image?dr=10402&refresh_token=89e273d4&x-expires=1798606800&x-signature=rfQ5wh0YYz72whcuUo%2BAob3kdjk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oM5gxhgIfAEEzwA5ADRrUDCX7EFkFEAfxOAIhw~tplv-tiktokx-origin.image?dr=10402&refresh_token=46d7998a&x-expires=1798606800&x-signature=epnk8VPY2qYkpVvvJEoP%2FhelJbo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oM5gxhgIfAEEzwA5ADRrUDCX7EFkFEAfxOAIhw~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=c859530a&x-expires=1798606800&x-signature=3QLcaatK9ggbOYqnerrjnhdfhKM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "a3d920fcd96b5abb982e4b62b6f20413",
+      "Play": "31897948",
+      "Rank": 9,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797829606",
+          "Value": "28494735"
+        },
+        {
+          "Timestamp": "1797845963",
+          "Value": "29602841"
+        },
+        {
+          "Timestamp": "1797862321",
+          "Value": "30560279"
+        },
+        {
+          "Timestamp": "1797878680",
+          "Value": "30915650"
+        },
+        {
+          "Timestamp": "1797916643",
+          "Value": "31216718"
+        },
+        {
+          "Timestamp": "1797933001",
+          "Value": "31241614"
+        },
+        {
+          "Timestamp": "1797949360",
+          "Value": "31256359"
+        },
+        {
+          "Timestamp": "1797965719",
+          "Value": "31771084"
+        },
+        {
+          "Timestamp": "1797982079",
+          "Value": "31859380"
+        },
+        {
+          "Timestamp": "1797998438",
+          "Value": "31897948"
+        }
+      ],
+      "Title": "Boy Is Kicked on Stage in Arkansas"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.image?dr=10402&refresh_token=c27728b7&x-expires=1798606800&x-signature=w5xzMbhKl2%2F2GJ9alnNuK1XWG8Y%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.image?dr=10402&refresh_token=5589b9ae&x-expires=1798606800&x-signature=V4yCwuu%2Fuw6%2Fs1q63Q3mOo6WlCQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAbEYcFJeIDX0tCAv7IAfqEBrlIQRHYEV1SSLB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=3449a5cf&x-expires=1798606800&x-signature=c6pkh4eZlass7%2FvrPEsLIvYtYQ4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "4a71cc6ca16257499ca9f59038ed08f3",
+      "Play": "31199662",
+      "Rank": 10,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797831461",
+          "Value": "15889256"
+        },
+        {
+          "Timestamp": "1797847517",
+          "Value": "17851770"
+        },
+        {
+          "Timestamp": "1797863575",
+          "Value": "18894965"
+        },
+        {
+          "Timestamp": "1797884846",
+          "Value": "20202093"
+        },
+        {
+          "Timestamp": "1797919827",
+          "Value": "25472668"
+        },
+        {
+          "Timestamp": "1797935885",
+          "Value": "26419085"
+        },
+        {
+          "Timestamp": "1797951968",
+          "Value": "27108198"
+        },
+        {
+          "Timestamp": "1797968067",
+          "Value": "28603443"
+        },
+        {
+          "Timestamp": "1797984126",
+          "Value": "29846761"
+        },
+        {
+          "Timestamp": "1798000183",
+          "Value": "31244987"
+        }
+      ],
+      "Title": "Mariah Carey FaceTimes Nick Cannon Goes Viral"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osF4p5VrIArqFLsEE8eyYRLBkTjfIzuuEtngID~tplv-tiktokx-origin.image?dr=10402&refresh_token=9fd5fe27&x-expires=1798606800&x-signature=MczpMKfnD%2F5fyWaWSTCSidj1pTY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osF4p5VrIArqFLsEE8eyYRLBkTjfIzuuEtngID~tplv-tiktokx-origin.image?dr=10402&refresh_token=18bb428c&x-expires=1798606800&x-signature=KAZEBUcs%2BWfItfSbcNmQB1lkgFU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osF4p5VrIArqFLsEE8eyYRLBkTjfIzuuEtngID~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=13267329&x-expires=1798606800&x-signature=wkZwinu0GECK5fIJZKXprR8s7IQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "7471565b1ba754f094be784fbc33dedf",
+      "Play": "27546908",
+      "Rank": 11,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797841420",
+          "Value": "8301546"
+        },
+        {
+          "Timestamp": "1797857411",
+          "Value": "10660222"
+        },
+        {
+          "Timestamp": "1797873404",
+          "Value": "10963419"
+        },
+        {
+          "Timestamp": "1797903497",
+          "Value": "24409505"
+        },
+        {
+          "Timestamp": "1797919491",
+          "Value": "24903689"
+        },
+        {
+          "Timestamp": "1797935486",
+          "Value": "23008909"
+        },
+        {
+          "Timestamp": "1797951482",
+          "Value": "23202344"
+        },
+        {
+          "Timestamp": "1797967477",
+          "Value": "23790635"
+        },
+        {
+          "Timestamp": "1797983471",
+          "Value": "24086610"
+        },
+        {
+          "Timestamp": "1797999464",
+          "Value": "27546908"
+        }
+      ],
+      "Title": "GPT-6.3 Astra Reassembles Shredded Docs"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMIANWnIgEYAwAj9pfQABLIIIgGKTTAfmeGviq~tplv-tiktokx-origin.image?dr=10402&refresh_token=13462e97&x-expires=1798606800&x-signature=A8sGzq6G26XqObELsVZKBoYV3q4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMIANWnIgEYAwAj9pfQABLIIIgGKTTAfmeGviq~tplv-tiktokx-origin.image?dr=10402&refresh_token=3daaa61a&x-expires=1798606800&x-signature=ukh7Kz2urPwwKSw%2BTc09otkM4Xw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMIANWnIgEYAwAj9pfQABLIIIgGKTTAfmeGviq~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=7285a039&x-expires=1798606800&x-signature=5E6RRetLls%2BmK3pEn70PJew2LaM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "bd1fc8d291845b31b54339901b105894",
+      "Play": "25431405",
+      "Rank": 12,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797867541",
+          "Value": "2607344"
+        },
+        {
+          "Timestamp": "1797900522",
+          "Value": "18638061"
+        },
+        {
+          "Timestamp": "1797912686",
+          "Value": "19456403"
+        },
+        {
+          "Timestamp": "1797924852",
+          "Value": "20485192"
+        },
+        {
+          "Timestamp": "1797937015",
+          "Value": "21122314"
+        },
+        {
+          "Timestamp": "1797949180",
+          "Value": "21463151"
+        },
+        {
+          "Timestamp": "1797961345",
+          "Value": "22186473"
+        },
+        {
+          "Timestamp": "1797973511",
+          "Value": "23383813"
+        },
+        {
+          "Timestamp": "1797985674",
+          "Value": "24343526"
+        },
+        {
+          "Timestamp": "1797997840",
+          "Value": "25431405"
+        }
+      ],
+      "Title": "Mariah Carey Criticizes Nick Cannon"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o0AADEQrSEAAAReQagAfCFTIBD0DOCIpRK8rLg~tplv-tiktokx-origin.image?dr=10402&refresh_token=eaa18264&x-expires=1798606800&x-signature=6KWh52KQwmm%2BcZ3UNNBtEKag82g%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o0AADEQrSEAAAReQagAfCFTIBD0DOCIpRK8rLg~tplv-tiktokx-origin.image?dr=10402&refresh_token=70726fcd&x-expires=1798606800&x-signature=msnlAkieG7itkKEoTBkuZIEUYXw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o0AADEQrSEAAAReQagAfCFTIBD0DOCIpRK8rLg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=e77ab6d1&x-expires=1798606800&x-signature=LcB2ots8Fn7NJK3nQ%2FHhzMgU3MU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "1b9669e6697f56e9994b8c33f424f014",
+      "Play": "25273216",
+      "Rank": 13,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797877962",
+          "Value": "18921428"
+        },
+        {
+          "Timestamp": "1797903627",
+          "Value": "20476511"
+        },
+        {
+          "Timestamp": "1797914181",
+          "Value": "20826715"
+        },
+        {
+          "Timestamp": "1797924736",
+          "Value": "21124617"
+        },
+        {
+          "Timestamp": "1797935291",
+          "Value": "21407595"
+        },
+        {
+          "Timestamp": "1797945845",
+          "Value": "21606035"
+        },
+        {
+          "Timestamp": "1797956401",
+          "Value": "21841410"
+        },
+        {
+          "Timestamp": "1797966955",
+          "Value": "22978018"
+        },
+        {
+          "Timestamp": "1797977510",
+          "Value": "24245456"
+        },
+        {
+          "Timestamp": "1797988065",
+          "Value": "24841770"
+        },
+        {
+          "Timestamp": "1797998621",
+          "Value": "25273216"
+        }
+      ],
+      "Title": "Dune 3 Casts Brooke, Momoa"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-85c255-tx/os4j2aLEnszehAgtfftssAeYF8rogAGEyXITHO~tplv-tiktokx-origin.image?dr=10402&refresh_token=29a94c32&x-expires=1798606800&x-signature=PqPTTJaFFB7xQPtaDr2oxLQ%2BB94%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-85c255-tx/os4j2aLEnszehAgtfftssAeYF8rogAGEyXITHO~tplv-tiktokx-origin.image?dr=10402&refresh_token=628b9f8f&x-expires=1798606800&x-signature=rlftNGIdGZPeEoTcJeSHd4cTYZg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-85c255-tx/os4j2aLEnszehAgtfftssAeYF8rogAGEyXITHO~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=dff698e0&x-expires=1798606800&x-signature=5tTkHCvkPrHCpEYKonOyqR1QPxw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "f7f752810d0455ad96c3bb87f3bd7308",
+      "Play": "24063025",
+      "Rank": 14,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797848452",
+          "Value": "15788675"
+        },
+        {
+          "Timestamp": "1797863163",
+          "Value": "16390972"
+        },
+        {
+          "Timestamp": "1797896409",
+          "Value": "17869783"
+        },
+        {
+          "Timestamp": "1797911120",
+          "Value": "19004469"
+        },
+        {
+          "Timestamp": "1797925832",
+          "Value": "23003170"
+        },
+        {
+          "Timestamp": "1797940543",
+          "Value": "23111416"
+        },
+        {
+          "Timestamp": "1797955255",
+          "Value": "23422228"
+        },
+        {
+          "Timestamp": "1797969967",
+          "Value": "23685096"
+        },
+        {
+          "Timestamp": "1797984678",
+          "Value": "23888834"
+        },
+        {
+          "Timestamp": "1797999389",
+          "Value": "24063025"
+        }
+      ],
+      "Title": "Kayda Bosse And Zach Georgiou Split"
+    }
+  ],
+  "UpdatedAt": "1798000242",
+  "Version": "1798000242",
+  "extra": {
+    "fatal_item_ids": [],
+    "logid": "2026122305005032F860332EDC1F6DA8A6",
+    "now": 1798002050000
+  },
+  "log_pb": {
+    "impr_id": "2026122305005032F860332EDC1F6DA8A6"
+  },
+  "status_code": 0,
+  "status_msg": ""
+}
