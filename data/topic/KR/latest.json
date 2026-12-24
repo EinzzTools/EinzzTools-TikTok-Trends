@@ -1,122 +1,72 @@
 {
-  "Cursor": 12,
+  "Cursor": 14,
   "HasMore": true,
-  "Total": 12,
+  "Total": 14,
   "TrendingTopics": [
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.image?dr=10402&refresh_token=864fc1dc&x-expires=1798693200&x-signature=o90QrGcPidfxV9DBHVB7touy3VA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.image?dr=10402&refresh_token=de09b85f&x-expires=1798693200&x-signature=oG%2BUf6DedkiS47l6ShjGnhf%2FTj0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=7418e1b8&x-expires=1798693200&x-signature=rguIhyUYyJLYevAfkwRYqBWHBcU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.image?dr=10402&refresh_token=4f9e7577&x-expires=1798722000&x-signature=pGQ0eFEemRi1FiXn5s9LbEaZr1U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.image?dr=10402&refresh_token=32b33e2e&x-expires=1798722000&x-signature=0sIpV9eoFbqYI74AMXXNT42%2B%2BSA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQhgVOHirEcACABe7CIFxA4EICDA2aAHGgfUg7~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=15a56703&x-expires=1798722000&x-signature=yOW7QrEgOPsIUfgo1%2BqfzoI5qoY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "e6501a259e12574ba548758adb3f4ffb",
-      "Play": "19712589",
+      "Play": "20633238",
       "Rank": 0,
       "ScoreSeries": [
         {
-          "Timestamp": "1797933839",
-          "Value": "13565846"
-        },
-        {
-          "Timestamp": "1797950149",
-          "Value": "13588749"
+          "Timestamp": "1797951957",
+          "Value": "13593472"
         },
         {
           "Timestamp": "1797966411",
           "Value": "13932817"
         },
         {
-          "Timestamp": "1797982672",
-          "Value": "14024760"
+          "Timestamp": "1797980865",
+          "Value": "14022900"
         },
         {
-          "Timestamp": "1797998932",
-          "Value": "14106543"
+          "Timestamp": "1797995319",
+          "Value": "14101009"
         },
         {
-          "Timestamp": "1798015193",
-          "Value": "14312590"
+          "Timestamp": "1798009773",
+          "Value": "14209556"
         },
         {
-          "Timestamp": "1798031458",
-          "Value": "18604907"
+          "Timestamp": "1798024229",
+          "Value": "14425857"
         },
         {
-          "Timestamp": "1798047892",
-          "Value": "18987142"
+          "Timestamp": "1798038705",
+          "Value": "18718087"
         },
         {
-          "Timestamp": "1798064696",
-          "Value": "19066188"
+          "Timestamp": "1798053476",
+          "Value": "18995449"
         },
         {
-          "Timestamp": "1798082677",
-          "Value": "19712589"
+          "Timestamp": "1798068346",
+          "Value": "19128297"
+        },
+        {
+          "Timestamp": "1798112624",
+          "Value": "20633238"
         }
       ],
       "Title": "TWS, '연애의 조건' 커버 2700만뷰 돌파"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooHAlIywPA8AAAidi32E9i4JYlAaBn2mvVDrA~tplv-tiktokx-origin.image?dr=10402&refresh_token=6a499627&x-expires=1798693200&x-signature=0Apj%2F%2BmTR%2FXPpR7NQEadxe%2FTEGU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooHAlIywPA8AAAidi32E9i4JYlAaBn2mvVDrA~tplv-tiktokx-origin.image?dr=10402&refresh_token=6c2a5b0a&x-expires=1798693200&x-signature=iS7k8wG%2B%2FEhtod7xfRdTXudrAcc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooHAlIywPA8AAAidi32E9i4JYlAaBn2mvVDrA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=ac3dc13e&x-expires=1798693200&x-signature=%2FiYSpa0iT8HJEgT2dCZ7RmbUuT4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
-      ],
-      "Desc": "",
-      "Id": "49e9484fe63c5c59aaf6e1dc31e1113b",
-      "Play": "12070130",
-      "Rank": 1,
-      "ScoreSeries": [
-        {
-          "Timestamp": "1797932529",
-          "Value": "6567967"
-        },
-        {
-          "Timestamp": "1797950809",
-          "Value": "6622924"
-        },
-        {
-          "Timestamp": "1797969088",
-          "Value": "6951087"
-        },
-        {
-          "Timestamp": "1797987366",
-          "Value": "7022680"
-        },
-        {
-          "Timestamp": "1798005644",
-          "Value": "7158968"
-        },
-        {
-          "Timestamp": "1798023923",
-          "Value": "7217028"
-        },
-        {
-          "Timestamp": "1798042310",
-          "Value": "11535482"
-        },
-        {
-          "Timestamp": "1798066922",
-          "Value": "11955230"
-        },
-        {
-          "Timestamp": "1798086592",
-          "Value": "12070130"
-        }
-      ],
-      "Title": "투어스 경민, 안경 벗기 연출 화제"
-    },
-    {
-      "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.image?dr=10402&refresh_token=3afbb74d&x-expires=1798693200&x-signature=KYpnsOK9AT%2BrdGbYD%2FO2K%2ByWQxA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.image?dr=10402&refresh_token=aa2d62fc&x-expires=1798693200&x-signature=rFAPpf8qyVneavnlPTJzFF7OItA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=86a3c3c5&x-expires=1798693200&x-signature=tdUDcmWmE9IOpVDwWpUs9qjQjD0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.image?dr=10402&refresh_token=2c646370&x-expires=1798722000&x-signature=sbtJ00GtuNVYSzVJudcm8LC0JKk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.image?dr=10402&refresh_token=fa809ff1&x-expires=1798722000&x-signature=2bn9HoY6LCA7SJM2ce%2F%2B6r2lhco%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogCWjsqlWI4AIADmwEVLHBPIQ4GAeoAN1Aedfx~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=59d7f0ff&x-expires=1798722000&x-signature=2VoUPdzKecM%2Bid5u4giG%2Fu0huAk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "cfd38166b1b85145b895e85974445a6b",
       "Play": "7267918",
-      "Rank": 2,
+      "Rank": 1,
       "ScoreSeries": [
         {
           "Timestamp": "1798063852",
@@ -167,14 +117,14 @@
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.image?dr=10402&refresh_token=2b14674f&x-expires=1798693200&x-signature=q6oXL%2BNU%2BVGhtqKNnY3UCFOAAPA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.image?dr=10402&refresh_token=9926c2d3&x-expires=1798693200&x-signature=nVA6c2spJEL56Rb3MZRJoU61edc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=83dbc91e&x-expires=1798693200&x-signature=OASGzl5K71qvrQGvg6ereqtxFmQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.image?dr=10402&refresh_token=94249e21&x-expires=1798722000&x-signature=wXxi%2F05a1tT%2F5FGhLxsa%2FxmS6uQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.image?dr=10402&refresh_token=921cf3ac&x-expires=1798722000&x-signature=JJmXU3KzcMMfroGtBDIR2HYAbRw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogIfQADARM7HArDrzFAaf6biyCpEaEAgS6zJCg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=038eee4f&x-expires=1798722000&x-signature=0f1bRdnCFAN9UbO2yk0FhMQjDag%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "4d95daa2f41f5e438c4367c3af808218",
       "Play": "4867787",
-      "Rank": 3,
+      "Rank": 2,
       "ScoreSeries": [
         {
           "Timestamp": "1797949107",
@@ -221,68 +171,68 @@
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.image?dr=10402&refresh_token=60ca6e89&x-expires=1798693200&x-signature=GbXysxqGmHrjUGMM%2FAHJ63YU9eE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.image?dr=10402&refresh_token=3ec2922c&x-expires=1798693200&x-signature=N3INhqV6Yk6OMHG%2B8hkYRtgIVF4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=0fdb2278&x-expires=1798693200&x-signature=Ngybm6ilugsJ4Cblg17y1fZ8Zr8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.image?dr=10402&refresh_token=e61ef081&x-expires=1798722000&x-signature=6Hk8pK3POZcoDAVaw4NvPJVlHtc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.image?dr=10402&refresh_token=81f9df9c&x-expires=1798722000&x-signature=ECkceKK2hHJTTQFoNWXUzsmjnCk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/osiwFHNkoQEYBfb1vlgIdfEj4gEpYBDkrQPBjF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=984d25c7&x-expires=1798722000&x-signature=1H8DkbfUxF2Sl3kENxGmrfNu7LI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "2af9a21858b4596d8ad945fe1a444573",
-      "Play": "1954693",
-      "Rank": 4,
+      "Play": "2300462",
+      "Rank": 3,
       "ScoreSeries": [
         {
-          "Timestamp": "1798034951",
-          "Value": "1930272"
+          "Timestamp": "1798032504",
+          "Value": "1271968"
         },
         {
           "Timestamp": "1798039848",
           "Value": "1945300"
         },
         {
-          "Timestamp": "1798044799",
-          "Value": "1946354"
-        },
-        {
-          "Timestamp": "1798049778",
-          "Value": "1948882"
+          "Timestamp": "1798047288",
+          "Value": "1946477"
         },
         {
           "Timestamp": "1798054721",
           "Value": "1949667"
         },
         {
-          "Timestamp": "1798059693",
-          "Value": "1951645"
-        },
-        {
-          "Timestamp": "1798064636",
-          "Value": "1951809"
+          "Timestamp": "1798062175",
+          "Value": "1951727"
         },
         {
           "Timestamp": "1798069793",
           "Value": "1954217"
         },
         {
-          "Timestamp": "1798074835",
-          "Value": "1954289"
+          "Timestamp": "1798077299",
+          "Value": "1954670"
         },
         {
-          "Timestamp": "1798080691",
-          "Value": "1954693"
+          "Timestamp": "1798097931",
+          "Value": "1957215"
+        },
+        {
+          "Timestamp": "1798105270",
+          "Value": "2299180"
+        },
+        {
+          "Timestamp": "1798112609",
+          "Value": "2300462"
         }
       ],
       "Title": "세르비아 프르바 이스크라 공장 폭발"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.image?dr=10402&refresh_token=90896e20&x-expires=1798693200&x-signature=0ed2ukis8XCqbjRL4C71y35%2Fc84%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.image?dr=10402&refresh_token=11a5543a&x-expires=1798693200&x-signature=O7K5vpblUWS%2FLoOJvIx%2BGtErxhc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=4cd2309e&x-expires=1798693200&x-signature=QfixIrKBcvUzKj4UOCz%2B20Px%2FNQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.image?dr=10402&refresh_token=d8c4e79d&x-expires=1798722000&x-signature=Osii1rwhV%2F%2B9XJo4LjeEOPDuGzQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.image?dr=10402&refresh_token=8ecc49fa&x-expires=1798722000&x-signature=qWzRL9fI42GQsK%2FVzHdXEMgc%2Fno%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oIFluXIiApKWAI2EzBi1AZABwHJ8ABgFfrkBS2~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=9a3e0479&x-expires=1798722000&x-signature=mmgHMM1lj3r9mhvLp2zAIxbSmg0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "6d03e140fd075733b69ab1cbfedf4e45",
       "Play": "1475904",
-      "Rank": 5,
+      "Rank": 4,
       "ScoreSeries": [
         {
           "Timestamp": "1798074832",
@@ -309,117 +259,155 @@
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.image?dr=10402&refresh_token=f8a02dc1&x-expires=1798693200&x-signature=u7rKLrpcz9GGpPkp2HpamzgRjI8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.image?dr=10402&refresh_token=b181353d&x-expires=1798693200&x-signature=KZcRbnQkdE2PeseWGDmbGlqkKM8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=abbd3601&x-expires=1798693200&x-signature=gSZUT32YXdbaQzdxAYJpuBXoikI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.image?dr=10402&refresh_token=0216d79b&x-expires=1798722000&x-signature=CIwj3JuVyq2t2OHx8zjXW%2FF%2FvvY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.image?dr=10402&refresh_token=eb8348bb&x-expires=1798722000&x-signature=tW02rDTSyKTYlBehrNlF38PQ3o8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAcIAkJI7GZHEkrfGFhVEFEEmDhcfyALRCBz4V~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=27dd5481&x-expires=1798722000&x-signature=KZvEVJVE8bFbbw9XjYQhU964ct0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "9c1cd565ad17596b83f26533da7b02f5",
-      "Play": "366711",
-      "Rank": 6,
+      "Play": "368481",
+      "Rank": 5,
       "ScoreSeries": [
         {
           "Timestamp": "1798063783",
           "Value": "359634"
         },
         {
-          "Timestamp": "1798066073",
-          "Value": "359722"
-        },
-        {
           "Timestamp": "1798068363",
           "Value": "359836"
-        },
-        {
-          "Timestamp": "1798070740",
-          "Value": "359859"
         },
         {
           "Timestamp": "1798073036",
           "Value": "365555"
         },
         {
-          "Timestamp": "1798075583",
-          "Value": "365579"
-        },
-        {
           "Timestamp": "1798078906",
           "Value": "365935"
-        },
-        {
-          "Timestamp": "1798081195",
-          "Value": "366008"
         },
         {
           "Timestamp": "1798083535",
           "Value": "366067"
         },
         {
-          "Timestamp": "1798085860",
-          "Value": "366711"
+          "Timestamp": "1798088208",
+          "Value": "366882"
+        },
+        {
+          "Timestamp": "1798092787",
+          "Value": "367198"
+        },
+        {
+          "Timestamp": "1798097366",
+          "Value": "367303"
+        },
+        {
+          "Timestamp": "1798101945",
+          "Value": "367670"
+        },
+        {
+          "Timestamp": "1798106524",
+          "Value": "367970"
+        },
+        {
+          "Timestamp": "1798111103",
+          "Value": "368481"
         }
       ],
       "Title": "방탄소년단, 재키 량 추모"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.image?dr=10402&refresh_token=570c491f&x-expires=1798693200&x-signature=XVcZfRyrcNFi%2BzBr%2FuQInyhnc4o%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.image?dr=10402&refresh_token=bc4b3fec&x-expires=1798693200&x-signature=sww1YrBaYwf7%2FAHzTinsswsY1zE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=8bcd159c&x-expires=1798693200&x-signature=OS9AZ47DSiV2NgpeomGUdzR2U18%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMQuwKyhtmA6BIvKVPvBaMb8EiYEJiAEUaEr1~tplv-tiktokx-origin.image?dr=10402&refresh_token=8743b166&x-expires=1798722000&x-signature=QpzNpcEWN1qspWToD4nxhA78d5s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMQuwKyhtmA6BIvKVPvBaMb8EiYEJiAEUaEr1~tplv-tiktokx-origin.image?dr=10402&refresh_token=2722eb58&x-expires=1798722000&x-signature=HrLUCn5%2F%2BYrowleku1UskRlkGsU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMQuwKyhtmA6BIvKVPvBaMb8EiYEJiAEUaEr1~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=11fe11e7&x-expires=1798722000&x-signature=8Wx2Aap93YrZL6pEg5c5a2Zv5Fc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "b482c67882415052a85acf4bc4aa3b4c",
+      "Play": "291757",
+      "Rank": 6,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798075724",
+          "Value": "285013"
+        },
+        {
+          "Timestamp": "1798078061",
+          "Value": "286015"
+        },
+        {
+          "Timestamp": "1798080351",
+          "Value": "286224"
+        },
+        {
+          "Timestamp": "1798082768",
+          "Value": "290076"
+        },
+        {
+          "Timestamp": "1798085138",
+          "Value": "291757"
+        }
+      ],
+      "Title": "빅뱅, 도쿄돔 3일 16만5천석 매진"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.image?dr=10402&refresh_token=9c047414&x-expires=1798722000&x-signature=F3WUVbhdmPDOJTJBV0iWaV2Eeng%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.image?dr=10402&refresh_token=26b74cb2&x-expires=1798722000&x-signature=w3MYJ3ySAPpqGwH9HmjqTy0dsns%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYYefS4SAAKOxtAlLeHnAfAQgfgYOQfAaYBA7v~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=18985cd9&x-expires=1798722000&x-signature=Lb%2FsXmTL7k7tBp1Stj50a4QHw1U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "c9d74b7c15a153998bd779303426fdf6",
-      "Play": "283769",
+      "Play": "284233",
       "Rank": 7,
       "ScoreSeries": [
         {
-          "Timestamp": "1797929312",
-          "Value": "279314"
+          "Timestamp": "1797953716",
+          "Value": "280357"
         },
         {
-          "Timestamp": "1797946396",
-          "Value": "279835"
+          "Timestamp": "1797968356",
+          "Value": "280803"
         },
         {
-          "Timestamp": "1797963477",
-          "Value": "280777"
-        },
-        {
-          "Timestamp": "1797980555",
-          "Value": "281295"
+          "Timestamp": "1797982995",
+          "Value": "281358"
         },
         {
           "Timestamp": "1797997634",
           "Value": "281709"
         },
         {
-          "Timestamp": "1798014711",
-          "Value": "282316"
+          "Timestamp": "1798012272",
+          "Value": "282098"
         },
         {
-          "Timestamp": "1798031791",
+          "Timestamp": "1798026910",
           "Value": "282588"
         },
         {
-          "Timestamp": "1798049030",
-          "Value": "283208"
+          "Timestamp": "1798041598",
+          "Value": "282888"
         },
         {
-          "Timestamp": "1798066469",
-          "Value": "283504"
+          "Timestamp": "1798056454",
+          "Value": "283386"
         },
         {
-          "Timestamp": "1798083997",
-          "Value": "283769"
+          "Timestamp": "1798071412",
+          "Value": "283580"
+        },
+        {
+          "Timestamp": "1798108307",
+          "Value": "284233"
         }
       ],
       "Title": "광주 50대 남성, 술자리에서 여성 2명 살해"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.image?dr=10402&refresh_token=be1f790c&x-expires=1798693200&x-signature=q2i%2FINCQIXR6jllXO6j9jCxT8XU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.image?dr=10402&refresh_token=09e2ee81&x-expires=1798693200&x-signature=LX9Ez%2Fg%2BdqkEAz7ub2kIs0vqzRc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=18b67f42&x-expires=1798693200&x-signature=zVSW5ellujOOsQEw7GyTZ6cmN0c%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.image?dr=10402&refresh_token=f1b7dbd6&x-expires=1798722000&x-signature=PjNjHS9K4qadMOIt8wzYj9Wdues%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.image?dr=10402&refresh_token=2a65747f&x-expires=1798722000&x-signature=ci%2BVZvj7Z4znr3MWViifH%2FGj7EI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ocirjUbEAAA4AVo3gIFaHpSDofaThu6EDCCAfQ~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=4e064f12&x-expires=1798722000&x-signature=lDnJWaAvTg1XT1I06zOKABBF%2FIs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "3d0da8f3233f5e12bb011ed2458ddf63",
@@ -427,40 +415,44 @@
       "Rank": 8,
       "ScoreSeries": [
         {
-          "Timestamp": "1797937552",
-          "Value": "166156"
+          "Timestamp": "1797944614",
+          "Value": "166459"
         },
         {
-          "Timestamp": "1797954032",
-          "Value": "166602"
+          "Timestamp": "1797958741",
+          "Value": "166866"
         },
         {
-          "Timestamp": "1797970512",
-          "Value": "167512"
+          "Timestamp": "1797972866",
+          "Value": "167532"
         },
         {
           "Timestamp": "1797986991",
           "Value": "167853"
         },
         {
-          "Timestamp": "1798003470",
-          "Value": "167981"
+          "Timestamp": "1798001116",
+          "Value": "168031"
         },
         {
-          "Timestamp": "1798019949",
-          "Value": "168307"
+          "Timestamp": "1798015240",
+          "Value": "168300"
         },
         {
-          "Timestamp": "1798036480",
-          "Value": "168568"
+          "Timestamp": "1798029365",
+          "Value": "168429"
         },
         {
-          "Timestamp": "1798053232",
-          "Value": "169015"
+          "Timestamp": "1798043589",
+          "Value": "168597"
         },
         {
-          "Timestamp": "1798069901",
-          "Value": "169288"
+          "Timestamp": "1798057995",
+          "Value": "169072"
+        },
+        {
+          "Timestamp": "1798072483",
+          "Value": "169291"
         },
         {
           "Timestamp": "1798087551",
@@ -471,127 +463,207 @@
     },
     {
       "CoverOrigin": [
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.image?dr=10402&refresh_token=93a9daa1&x-expires=1798693200&x-signature=IXhAqx1AikEiupxdACwHOVVlkDk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.image?dr=10402&refresh_token=56c8470c&x-expires=1798693200&x-signature=F7geJmJnppVWptY2tZIACsYOzHw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=d8506fed&x-expires=1798693200&x-signature=2doi8AGfkTxGr4l9l5j9Am2EKpc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okBiZ7JVUtBEyByViAlIkalLYUIYRMEvhAWuo~tplv-tiktokx-origin.image?dr=10402&refresh_token=a39d9d1b&x-expires=1798722000&x-signature=8dx2tJ9jaYm8%2FDlAqsLwIt8jU6I%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okBiZ7JVUtBEyByViAlIkalLYUIYRMEvhAWuo~tplv-tiktokx-origin.image?dr=10402&refresh_token=1013ebc2&x-expires=1798722000&x-signature=HpJj89WeSBLrNtYlUQRqDbWdluQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okBiZ7JVUtBEyByViAlIkalLYUIYRMEvhAWuo~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=289ab6c7&x-expires=1798722000&x-signature=9bOemuZIdU3%2FjCsL1qGtZZe0dxE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
-      "Id": "aa04359a10ae5d41a4b668d88753bee1",
-      "Play": "82860",
+      "Id": "a2b1f749fafc5a39badb0becaf07bf71",
+      "Play": "168510",
       "Rank": 9,
       "ScoreSeries": [
         {
-          "Timestamp": "1797915703",
-          "Value": "55196"
+          "Timestamp": "1798073990",
+          "Value": "165858"
         },
         {
-          "Timestamp": "1797932571",
-          "Value": "56577"
+          "Timestamp": "1798076039",
+          "Value": "168280"
         },
         {
-          "Timestamp": "1797949441",
-          "Value": "57232"
+          "Timestamp": "1798078152",
+          "Value": "168378"
         },
         {
-          "Timestamp": "1797966321",
-          "Value": "59135"
+          "Timestamp": "1798080252",
+          "Value": "168436"
         },
         {
-          "Timestamp": "1797983191",
-          "Value": "59916"
+          "Timestamp": "1798082353",
+          "Value": "168436"
         },
         {
-          "Timestamp": "1798000062",
-          "Value": "77088"
+          "Timestamp": "1798085146",
+          "Value": "168457"
         },
         {
-          "Timestamp": "1798016930",
-          "Value": "78725"
+          "Timestamp": "1798087893",
+          "Value": "168510"
+        }
+      ],
+      "Title": "일본 홋카이도 동쪽 해역서 규모 7.4 지진 발생"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIBEYAFOEED59fAAJ3AAf2EgWdI2rXND4Anf8E~tplv-tiktokx-origin.image?dr=10402&refresh_token=1e7a8427&x-expires=1798722000&x-signature=kEBgP7ojfwC%2F1APVT88RpnHgiKs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIBEYAFOEED59fAAJ3AAf2EgWdI2rXND4Anf8E~tplv-tiktokx-origin.image?dr=10402&refresh_token=1d514b1d&x-expires=1798722000&x-signature=r92vYJnKGXg2KbXrKboxTzDiAcA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIBEYAFOEED59fAAJ3AAf2EgWdI2rXND4Anf8E~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=011ec499&x-expires=1798722000&x-signature=Lr0Qine%2B6eenb3qw%2BV9NZ%2ByOy74%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "6a7d212abe9750ae999b94093d84b785",
+      "Play": "146300",
+      "Rank": 10,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798072174",
+          "Value": "145370"
         },
         {
-          "Timestamp": "1798033800",
-          "Value": "79985"
+          "Timestamp": "1798074400",
+          "Value": "145370"
         },
         {
-          "Timestamp": "1798050806",
-          "Value": "81698"
+          "Timestamp": "1798076509",
+          "Value": "145370"
         },
         {
-          "Timestamp": "1798067956",
-          "Value": "82375"
+          "Timestamp": "1798078623",
+          "Value": "146299"
         },
         {
-          "Timestamp": "1798085985",
-          "Value": "82860"
+          "Timestamp": "1798081242",
+          "Value": "146299"
+        },
+        {
+          "Timestamp": "1798083550",
+          "Value": "146300"
+        }
+      ],
+      "Title": "하정우, 유부초밥으로 유부남 인증"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.image?dr=10402&refresh_token=1b3cf059&x-expires=1798722000&x-signature=Jq%2FGXB6CleIDd0y5mDhPMMrnir0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.image?dr=10402&refresh_token=7d022f40&x-expires=1798722000&x-signature=50OdiwoVyrNev58o1tVMVYxCSrA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0ie1EgrJAz2BqKCiyQiwRLBpKmfI1lJES4gIB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=26796455&x-expires=1798722000&x-signature=qSuCZkO3PiUXMQQtCGIOmaK4nfA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "aa04359a10ae5d41a4b668d88753bee1",
+      "Play": "84554",
+      "Rank": 11,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1797942211",
+          "Value": "57021"
+        },
+        {
+          "Timestamp": "1797959090",
+          "Value": "57896"
+        },
+        {
+          "Timestamp": "1797975961",
+          "Value": "59430"
+        },
+        {
+          "Timestamp": "1797992831",
+          "Value": "76415"
+        },
+        {
+          "Timestamp": "1798009701",
+          "Value": "78193"
+        },
+        {
+          "Timestamp": "1798026570",
+          "Value": "79312"
+        },
+        {
+          "Timestamp": "1798043464",
+          "Value": "80294"
+        },
+        {
+          "Timestamp": "1798060585",
+          "Value": "81973"
+        },
+        {
+          "Timestamp": "1798078651",
+          "Value": "82857"
+        },
+        {
+          "Timestamp": "1798095681",
+          "Value": "83552"
+        },
+        {
+          "Timestamp": "1798112551",
+          "Value": "84554"
         }
       ],
       "Title": "골드만삭스, 내년 미국 성장률 2.0% 으로 하향"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.image?dr=10402&refresh_token=b07d8554&x-expires=1798693200&x-signature=Ra0gqzuvQX4XQqW0KaBz1fz%2BSws%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.image?dr=10402&refresh_token=dd745f48&x-expires=1798693200&x-signature=XsodBT%2F3L4CanRgzXRLMvUfBrqw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=4511387a&x-expires=1798693200&x-signature=Yfiu90furmZIGz1KCzcAFBh%2FrlY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.image?dr=10402&refresh_token=1e834020&x-expires=1798722000&x-signature=UGOxA7rkmFZfuiWpUo9aVeOSWhQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.image?dr=10402&refresh_token=11f37e2b&x-expires=1798722000&x-signature=PNviChD9t69%2BdFsW4xskTc%2F91Hw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oACxA5aI9FBAhCXAIrEDoZfIQAf3gLzABcCPtV~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=9b006f3f&x-expires=1798722000&x-signature=CNmGpfKM3nQpt%2Fbeik8wo8Edx7Y%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "72ce81c6dce05c34b6d69751408053cd",
-      "Play": "50111",
-      "Rank": 10,
+      "Play": "51057",
+      "Rank": 12,
       "ScoreSeries": [
         {
-          "Timestamp": "1797960133",
-          "Value": "44639"
+          "Timestamp": "1797950492",
+          "Value": "43810"
         },
         {
-          "Timestamp": "1797974593",
-          "Value": "44952"
+          "Timestamp": "1797967363",
+          "Value": "44647"
         },
         {
-          "Timestamp": "1797989053",
+          "Timestamp": "1797984234",
           "Value": "45512"
         },
         {
-          "Timestamp": "1798003513",
-          "Value": "46666"
+          "Timestamp": "1798001103",
+          "Value": "46310"
         },
         {
           "Timestamp": "1798017974",
           "Value": "47079"
         },
         {
-          "Timestamp": "1798032444",
-          "Value": "47677"
+          "Timestamp": "1798034856",
+          "Value": "47789"
         },
         {
-          "Timestamp": "1798047051",
-          "Value": "48188"
+          "Timestamp": "1798051903",
+          "Value": "48495"
         },
         {
-          "Timestamp": "1798061866",
-          "Value": "48799"
+          "Timestamp": "1798079133",
+          "Value": "49921"
         },
         {
-          "Timestamp": "1798086503",
-          "Value": "50111"
+          "Timestamp": "1798096357",
+          "Value": "50526"
+        },
+        {
+          "Timestamp": "1798113227",
+          "Value": "51057"
         }
       ],
       "Title": "일본, 식료품 소비세 1%로 인하 가결"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.image?dr=10402&refresh_token=503754fe&x-expires=1798693200&x-signature=PKAeaEJiu%2BJdrMYiWDLfe8AAlSI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.image?dr=10402&refresh_token=0b1628b4&x-expires=1798693200&x-signature=o3FxnG%2BBReYyxfDLWuhuOaJvYwM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=bea95dde&x-expires=1798693200&x-signature=GVQZWXoVhCFQg6b%2F3J3vQpJfj7s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.image?dr=10402&refresh_token=59fc7128&x-expires=1798722000&x-signature=I6VAH3JkIgnixF3dSu01R79igCE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.image?dr=10402&refresh_token=ecba5ceb&x-expires=1798722000&x-signature=%2FJV4QOOu9VGHy75Zdy6nfuLSxLc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0IF3RCrXKReiFMsu2BDJgAEUMBfAdPATQAXEP~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=84345f6b&x-expires=1798722000&x-signature=GdbzoN9JDe1qKSnDmLF0B2Hwy6I%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "c5e42bd143c352c585dd2588620d29c6",
       "Play": "23183",
-      "Rank": 11,
+      "Rank": 13,
       "ScoreSeries": [
-        {
-          "Timestamp": "1797932717",
-          "Value": "601"
-        },
         {
           "Timestamp": "1797947254",
           "Value": "15490"
@@ -636,15 +708,15 @@
       "Title": "테슬라, DMV에 무인 자율주행 시험 허가 신청"
     }
   ],
-  "UpdatedAt": "1798088137",
-  "Version": "1798088137",
+  "UpdatedAt": "1798113344",
+  "Version": "1798113344",
   "extra": {
     "fatal_item_ids": [],
-    "logid": "20261224050907E2EF0E05CFD9A305EDAC",
-    "now": 1798088947000
+    "logid": "202612241323343834410900533F71EBD0",
+    "now": 1798118614000
   },
   "log_pb": {
-    "impr_id": "20261224050907E2EF0E05CFD9A305EDAC"
+    "impr_id": "202612241323343834410900533F71EBD0"
   },
   "status_code": 0,
   "status_msg": ""
