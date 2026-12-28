@@ -2,17 +2,17 @@
   "HasMore": true,
   "InflowVidList": [
     "7723027691091348775",
-    "7722792737426246945",
+    "7723561567563812135",
+    "7723289173939064097",
     "7723028258102545697",
-    "7722125293074337057",
-    "7722183845876960545",
-    "7722886504632028449",
+    "7723541998401064225",
+    "7722792737426246945",
     "7723218509915786529",
-    "7723222384290975015",
+    "7722183845876960545",
     "7722924703156800781",
-    "7723033603810135329",
-    "7722221723394854166",
-    "7722471042358201639"
+    "7722917355285646631",
+    "7723653004510940449",
+    "7722785598284614915"
   ],
   "PageNum": 0,
   "PageSize": 12,
@@ -26,59 +26,90 @@
         "UserId": "6805974956058346501"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=d32ee6f4&x-expires=1799038800&x-signature=tmz%2F1fC4r%2BKofBxRU%2BOUAk24ZB8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=9b85bf30&x-expires=1799038800&x-signature=A66UWwjoeEVimZu9IwdmzBsHVMY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=80d98b96&x-expires=1799074800&x-signature=C3GAI%2FjYSaHCb4dzsM6WjlsPNdE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ae209598&x-expires=1799074800&x-signature=%2BEgP59B%2BgH2AIY2lPBjr7x7IgnE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.image?dr=10402&refresh_token=e2b55093&x-expires=1799038800&x-signature=nrB67l5HZ7WbSH9aZl9O8gSeVKQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.image?dr=10402&refresh_token=4671c151&x-expires=1799038800&x-signature=msT5v7a9iJtjLde9ghPExYtyrDE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=51762a05&x-expires=1799038800&x-signature=hqQNHGeF0dpuYlocZyj5d3Q24J4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.image?dr=10402&refresh_token=7f6279e6&x-expires=1799074800&x-signature=S0K%2B%2Bs%2F1EEneU%2BUXekuF5wmrV7M%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.image?dr=10402&refresh_token=7389a928&x-expires=1799074800&x-signature=TYMQq8uLb8Rvh8dYdEy8k6yQY4A%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oA26BZ80Eigt7gzFXF0iNAyIEBat0kVBvvXy2~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=6a9c2039&x-expires=1799074800&x-signature=0yJO%2BggnfLAvG41ZkklqiVfB03g%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
       "ItemId": "7723027691091348775",
       "ItemName": "😂😂😂😂",
       "ItemType": 0,
-      "LikeCount": 112167,
+      "LikeCount": 113249,
       "NickName": "Veryesasy",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/1d37a23fdf6b6fa8dc9f303612cfeb05/6b3242f4/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQVD2h20zUgEBiX0vyyvENviZtFMB7aQwtkIA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1641&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=aTo7ZjdoM2g0aTdpNjo6M0Bpam95dnA5cmx1ZjMzZjczNUAzNDMtMGA1NWExNl8zLS9iYSMvanFfMmRrNmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05098000",
-        "https://v19-web-newkey.tiktokcdn.com/b3e8a68a62f6003230b16fc5c1e59273/6b3242f4/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQVD2h20zUgEBiX0vyyvENviZtFMB7aQwtkIA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1641&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=aTo7ZjdoM2g0aTdpNjo6M0Bpam95dnA5cmx1ZjMzZjczNUAzNDMtMGA1NWExNl8zLS9iYSMvanFfMmRrNmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05098000"
+        "https://v19-web-newkey.tiktokcdn.com/aa7139cb07b3ac208d51adea999b024a/6b32d938/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQVD2h20zUgEBiX0vyyvENviZtFMB7aQwtkIA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1641&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=aTo7ZjdoM2g0aTdpNjo6M0Bpam95dnA5cmx1ZjMzZjczNUAzNDMtMGA1NWExNl8zLS9iYSMvanFfMmRrNmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05098000",
+        "https://v16-web-newkey.tiktokcdn.com/0060d3637291e700d525a01c709290c4/6b32d938/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQVD2h20zUgEBiX0vyyvENviZtFMB7aQwtkIA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1641&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=aTo7ZjdoM2g0aTdpNjo6M0Bpam95dnA5cmx1ZjMzZjczNUAzNDMtMGA1NWExNl8zLS9iYSMvanFfMmRrNmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05098000"
       ],
-      "PlayCount": 2802015,
+      "PlayCount": 2836745,
       "SecUid": "MS4wLjABAAAACJOYkWPHQtDhdj7iBsfEZYTM2qjraUWiEVU0TVBI_IZV-QiA284o4RZET0Zwap4h",
       "UniqueId": "veryladygaga1",
       "UserId": "6805974956058346501"
     },
     {
       "Author": {
-        "NickName": "leleadani",
-        "SecUid": "MS4wLjABAAAAjPc4C7Xwo3Z9m08-hDpLtHM4zMqHW2KY1j7SYu3l8cMej6DDXoMleIPxU6xz97pq",
-        "UniqueId": "leleadani",
-        "UserId": "7335031084968756256"
+        "NickName": "Nat",
+        "SecUid": "MS4wLjABAAAAVur7lIDjZUpnGtEQ60RMV09WTWB5RYWmYGxEvIDs-fE",
+        "UniqueId": "secondonat",
+        "UserId": "27433606"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=2ff1c8ca&x-expires=1799038800&x-signature=bjRrB%2Fo3OUrZV4pnHZ424K1aqug%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=f2272fc3&x-expires=1799038800&x-signature=kYts5JJeAibRyMq4GsyhgGP91fk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/osiXIz2f8m3IBVCIgml19Di0trlBAQoBA27CvA~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=1ee2be78&x-expires=1799074800&x-signature=BroAqLh5evIVCGalbqMR35MskK0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/osiXIz2f8m3IBVCIgml19Di0trlBAQoBA27CvA~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=11fb8f85&x-expires=1799074800&x-signature=%2F40YDCyr51ja9IoMKsEO2OaTyCI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.image?dr=10402&refresh_token=da5dd27c&x-expires=1799038800&x-signature=FIVnpBgZLzaPCFSHK4IJwxF1lAo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.image?dr=10402&refresh_token=110f20c5&x-expires=1799038800&x-signature=9xRZetq%2FISJgJCwbtW08R1%2Bkbdc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=56b9b827&x-expires=1799038800&x-signature=3ZkRY6XjQEgP8fYF0xHA23C7BLQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/osiXIz2f8m3IBVCIgml19Di0trlBAQoBA27CvA~tplv-tiktokx-origin.image?dr=10402&refresh_token=cfb77d6c&x-expires=1799074800&x-signature=QCKKdRvojI3o8fNU5qZsjTY8o2I%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/osiXIz2f8m3IBVCIgml19Di0trlBAQoBA27CvA~tplv-tiktokx-origin.image?dr=10402&refresh_token=a413b2a5&x-expires=1799074800&x-signature=B8icmcQPYKzyryX8Iir6Gjp0otY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/osiXIz2f8m3IBVCIgml19Di0trlBAQoBA27CvA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=5e3791a7&x-expires=1799074800&x-signature=AqL9hmq0uIyNtETg9x3Fod9YXnc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7722792737426246945",
-      "ItemName": "Pandoro Caffellatte ☕️ 🎄",
+      "ItemId": "7723561567563812135",
+      "ItemName": "@Mietta 🌷 @PUCHO ",
       "ItemType": 0,
-      "LikeCount": 238078,
-      "NickName": "leleadani",
+      "LikeCount": 159070,
+      "NickName": "Nat",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/bf0da8ad43772500cb783d9b1f32ff95/6b324232/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/osfrhGRJErDLpZHEevF6wQCnDWQiIQBkNGgmyA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1367&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NzM4aTQ1MzMzZWQ7Nzw6ZkBpajZsbmw5cmZnZjMzZjczNUAtNDYvYi4tNmIxMjYuNWAtYSMyM15gMmQ0cWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000",
-        "https://v19-web-newkey.tiktokcdn.com/776dc74b8a26b87695855decc01f202f/6b324232/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/osfrhGRJErDLpZHEevF6wQCnDWQiIQBkNGgmyA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1367&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NzM4aTQ1MzMzZWQ7Nzw6ZkBpajZsbmw5cmZnZjMzZjczNUAtNDYvYi4tNmIxMjYuNWAtYSMyM15gMmQ0cWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000"
+        "https://v19-web-newkey.tiktokcdn.com/64938f718e3fe80204f69fb96aee236b/6b32d863/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oUAnvA2r8zQyBiE14lifBAo83mzc0tI9IDB7Cg/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=953&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Nzs4PDczPDc4NGU6OWZlOkBpanE6anU5cmpzZjMzZjczNUAuXjJhYGIwXjQxXjIwYDNfYSNqYS1yMmRjaGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000",
+        "https://v16-web-newkey.tiktokcdn.com/5a1f29ceaaa2153f1c285e7c63d7f4a0/6b32d863/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oUAnvA2r8zQyBiE14lifBAo83mzc0tI9IDB7Cg/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=953&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Nzs4PDczPDc4NGU6OWZlOkBpanE6anU5cmpzZjMzZjczNUAuXjJhYGIwXjQxXjIwYDNfYSNqYS1yMmRjaGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000"
       ],
-      "PlayCount": 2000626,
-      "SecUid": "MS4wLjABAAAAjPc4C7Xwo3Z9m08-hDpLtHM4zMqHW2KY1j7SYu3l8cMej6DDXoMleIPxU6xz97pq",
-      "UniqueId": "leleadani",
-      "UserId": "7335031084968756256"
+      "PlayCount": 1260100,
+      "SecUid": "MS4wLjABAAAAVur7lIDjZUpnGtEQ60RMV09WTWB5RYWmYGxEvIDs-fE",
+      "UniqueId": "secondonat",
+      "UserId": "27433606"
+    },
+    {
+      "Author": {
+        "NickName": "Matilde Turturro",
+        "SecUid": "MS4wLjABAAAAVLUXXXtP3dr5BKwgYTK_I1qaoI7X9cAQtP8IUmF3NRs",
+        "UniqueId": "matildeturturro",
+        "UserId": "16537045"
+      },
+      "CoverCropped": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocgYinyumWAABIEQqLvBaoC8Ei04EiEIPZ6Zx~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=b16addaf&x-expires=1799074800&x-signature=qSAzqUUo%2BYsFSYTJu%2B8t%2BgtDK4g%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocgYinyumWAABIEQqLvBaoC8Ei04EiEIPZ6Zx~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=39583355&x-expires=1799074800&x-signature=Pgi5nM3uUTobMJXvc4gkG4C2Hcs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocgYinyumWAABIEQqLvBaoC8Ei04EiEIPZ6Zx~tplv-tiktokx-origin.image?dr=10402&refresh_token=c34fc550&x-expires=1799074800&x-signature=ABvvWByRzt7Q1QYGQpYgGAs7kT4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocgYinyumWAABIEQqLvBaoC8Ei04EiEIPZ6Zx~tplv-tiktokx-origin.image?dr=10402&refresh_token=47a89ea8&x-expires=1799074800&x-signature=62xXPe87E%2BjczNFL7vevnkZ5jek%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocgYinyumWAABIEQqLvBaoC8Ei04EiEIPZ6Zx~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=022b7418&x-expires=1799074800&x-signature=uBf%2BryUeXtNS5NTO%2Bv9TSwzBxLQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "IsCollected": false,
+      "ItemId": "7723289173939064097",
+      "ItemName": "Pt. 2 – Trasformo un trauma in qualcosa di bello Da questa storia sto imparando tante cose, ad esempio a vedere sempre il bicchiere mezzo pieno: mia mamma ora ha un nuovo Dyson ❤️🥰🥰🥰🥰",
+      "ItemType": 0,
+      "LikeCount": 86051,
+      "NickName": "Matilde Turturro",
+      "PlayAddress": [
+        "https://v19-web-newkey.tiktokcdn.com/516cdc9fc87fe7be89df4f37a3a85bbc/6b32d871/video/tos/useast2a/tos-useast2a-ve-0068-euttp/ow5LmQmIDwvJqBRNQEfZAygnhFsIOrDEeiORvd/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1363&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=ZDtoNTk7NzozOjVkOWg2PEBpajk0NGs5cnNkZjMzZjczNUA0Xi4yYC1eNV8xYjMzLjQuYSNnLjBfMmRrMWthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000",
+        "https://v16-web-newkey.tiktokcdn.com/9ff45ceb65c6aaa2385215e3aeab350f/6b32d871/video/tos/useast2a/tos-useast2a-ve-0068-euttp/ow5LmQmIDwvJqBRNQEfZAygnhFsIOrDEeiORvd/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1363&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=ZDtoNTk7NzozOjVkOWg2PEBpajk0NGs5cnNkZjMzZjczNUA0Xi4yYC1eNV8xYjMzLjQuYSNnLjBfMmRrMWthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000"
+      ],
+      "PlayCount": 1520484,
+      "SecUid": "MS4wLjABAAAAVLUXXXtP3dr5BKwgYTK_I1qaoI7X9cAQtP8IUmF3NRs",
+      "UniqueId": "matildeturturro",
+      "UserId": "16537045"
     },
     {
       "Author": {
@@ -88,121 +119,90 @@
         "UserId": "6805974956058346501"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=49c9df2a&x-expires=1799038800&x-signature=hmdFZQ01%2Fr4yYpw%2F9u6MQeawGNU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=5ce27ab5&x-expires=1799038800&x-signature=I94ERRdsRIGuWK9KhxkdRtbmyes%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=7e57843f&x-expires=1799074800&x-signature=50ulNlzHbq55vGY6oaqfrkG2y6A%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=1e600fde&x-expires=1799074800&x-signature=3ZW%2FvAnV%2By%2BgQoF8XVqrY747lHQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.image?dr=10402&refresh_token=22a3db37&x-expires=1799038800&x-signature=b4WZNHlOcVPalBkw9Fhs2I1CrPs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.image?dr=10402&refresh_token=929fea37&x-expires=1799038800&x-signature=a4NbLVP3iIsUNh20jVmEeeWsBP0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=ba6ca345&x-expires=1799038800&x-signature=yDgrcwAL82LajfRZlnXBBTFkSn8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.image?dr=10402&refresh_token=5fcf2ae5&x-expires=1799074800&x-signature=OSJTQ%2Br1s%2FXE0ccgmx1I5JvNEUc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.image?dr=10402&refresh_token=12b260dd&x-expires=1799074800&x-signature=ZT9NDPPmuvaL2RqAtE33Bf04fhk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oo6IbQcMbprAmumaAbEeBFLERDqDrQVmnQfZtF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=31185b29&x-expires=1799074800&x-signature=zHKM7tUjPbk2YnHMUgPWUYQKoNA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
       "ItemId": "7723028258102545697",
       "ItemName": "😍😍😍😍😍",
       "ItemType": 0,
-      "LikeCount": 87382,
+      "LikeCount": 88133,
       "NickName": "Veryesasy",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/10670c882c05109d94efe6544978bbb8/6b32429f/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0A0Iigl2y0TBtBg1Zpat1EQTiI2YTzidEiPZ/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1525&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=Nmc8ZjlpNGRoNGhkZDlpZUBpajVpcm45cm11ZjMzZjczNUBeYjYzLl8xNV8xNl8xLS0yYSNtYS9uMmQ0XmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000",
-        "https://v19-web-newkey.tiktokcdn.com/afc9a7d2e137526b0365c543cd64725f/6b32429f/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0A0Iigl2y0TBtBg1Zpat1EQTiI2YTzidEiPZ/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1525&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=Nmc8ZjlpNGRoNGhkZDlpZUBpajVpcm45cm11ZjMzZjczNUBeYjYzLl8xNV8xNl8xLS0yYSNtYS9uMmQ0XmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000"
+        "https://v19-web-newkey.tiktokcdn.com/762423b02a00ea14fb7f3dbd1df77919/6b32d8e3/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0A0Iigl2y0TBtBg1Zpat1EQTiI2YTzidEiPZ/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1525&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Nmc8ZjlpNGRoNGhkZDlpZUBpajVpcm45cm11ZjMzZjczNUBeYjYzLl8xNV8xNl8xLS0yYSNtYS9uMmQ0XmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05090000",
+        "https://v16-web-newkey.tiktokcdn.com/9783fe1ae3b450fe47efdaa21357dd86/6b32d8e3/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0A0Iigl2y0TBtBg1Zpat1EQTiI2YTzidEiPZ/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1525&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Nmc8ZjlpNGRoNGhkZDlpZUBpajVpcm45cm11ZjMzZjczNUBeYjYzLl8xNV8xNl8xLS0yYSNtYS9uMmQ0XmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05090000"
       ],
-      "PlayCount": 2339168,
+      "PlayCount": 2363317,
       "SecUid": "MS4wLjABAAAACJOYkWPHQtDhdj7iBsfEZYTM2qjraUWiEVU0TVBI_IZV-QiA284o4RZET0Zwap4h",
       "UniqueId": "veryladygaga1",
       "UserId": "6805974956058346501"
     },
     {
       "Author": {
-        "NickName": "Tg Leonardo",
-        "SecUid": "MS4wLjABAAAAnN5Mq5hdgtsDH8hBmWF6MvWqRWUA78qGPP_t2AwaFLLAwmpfhCu6BTdM8wqxzmxt",
-        "UniqueId": "tgrraileonardo",
-        "UserId": "7665352740798039062"
+        "NickName": "Giacomino",
+        "SecUid": "MS4wLjABAAAARPz4PaJa-Q7ghl9Iy1OmxsZV2tuJtDYQscq2isLnmBKqhxv_jXsypbiaoXEwvmvu",
+        "UniqueId": "giacomino.meraviglioso",
+        "UserId": "7205643370672505861"
       },
       "CoverCropped": [
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-4864-euttp/oAp24CAy0OgpAgBqMkqZIIg4DtPgwFiB10Bia~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=faa1a20c&x-expires=1799038800&x-signature=BkvRUKPOSnBPvOuBBXA9on%2BusQU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-4864-euttp/oAp24CAy0OgpAgBqMkqZIIg4DtPgwFiB10Bia~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=659c9b0e&x-expires=1799038800&x-signature=poo2Tsksl7ltKFSceuWLkUnl6Dk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEglzIhIBRlIeAiLoivJAgDrciDVh1BCg33I2v~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=e279d461&x-expires=1799074800&x-signature=JFrpC7h7vAlOnwAHj2qPwjA3%2BeM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEglzIhIBRlIeAiLoivJAgDrciDVh1BCg33I2v~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=61817f18&x-expires=1799074800&x-signature=PikmdaHuDvC965J6g2Uc3eQYp%2Fk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-4864-euttp/oAp24CAy0OgpAgBqMkqZIIg4DtPgwFiB10Bia~tplv-tiktokx-origin.image?dr=10402&refresh_token=b28dc72b&x-expires=1799038800&x-signature=XM941wL%2BXRWh32no1tdFlx6ilMA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-4864-euttp/oAp24CAy0OgpAgBqMkqZIIg4DtPgwFiB10Bia~tplv-tiktokx-origin.image?dr=10402&refresh_token=98ad3832&x-expires=1799038800&x-signature=J1qHSdQutGQRta%2FKim6PMEMJd7U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-4864-euttp/oAp24CAy0OgpAgBqMkqZIIg4DtPgwFiB10Bia~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=6e55fd83&x-expires=1799038800&x-signature=mX%2BD264Ja%2FjWw71B%2FrnJkFARy%2BE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEglzIhIBRlIeAiLoivJAgDrciDVh1BCg33I2v~tplv-tiktokx-origin.image?dr=10402&refresh_token=383d9b47&x-expires=1799074800&x-signature=vTH%2F0s5bSC%2BS2FlKFcI2g63UXXA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEglzIhIBRlIeAiLoivJAgDrciDVh1BCg33I2v~tplv-tiktokx-origin.image?dr=10402&refresh_token=d0149c19&x-expires=1799074800&x-signature=81%2FJmA1nKIbk6RSP5vC8P1EXxjI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEglzIhIBRlIeAiLoivJAgDrciDVh1BCg33I2v~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=36c7bb73&x-expires=1799074800&x-signature=Tji6sM2xkQAEvcsYje2cNjWQ8oY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7722125293074337057",
-      "ItemName": "I contagi da covid crescono, anche se non li contiamo più. Il Coronavirus circola, spinto dalla nuova variante PJ.2.1, individuata a maggio in Canada e classificata a novembre dall'OMS. Si mescola alle infezioni respiratorie stagionali, come influenza e virus sinciziale, componendo un cocktail che mette in allerta il sistema sanitario, con le mascherine che rispuntano in alcuni ospedali. I sintomi: febbre e disturbi respiratori, che nelle persone a rischio possono trasformarsi in polmoniti atipiche. Nel servizio di Alessia Mari (TGR Piemonte) l'intervista al virologo dell'Università Statale di Milano Fabrizio Pregliasco. 👉TGR Leonardo va in onda dal lunedì al venerdì alle 14.50 su #Rai3 e #RaiPlay. #coronavirus #influenza #medicina",
+      "ItemId": "7723541998401064225",
+      "ItemName": "Oggi giorno 26/12 e giorno 27/12 siamo  tutta la giornata APERTiii  È arrivato il calendario  Può venire prendere  Le aspettiamo",
       "ItemType": 0,
-      "LikeCount": 130693,
-      "NickName": "Tg Leonardo",
+      "LikeCount": 16715,
+      "NickName": "Giacomino",
       "PlayAddress": [
-        "https://v19-web-newkey.tiktokcdn.com/b8803d4abd424543d7b1489866ac8390/6b32429f/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oggAfAMGWDATDW7LIbxQ1JgWgGgqeVegDDROSp/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=361&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NGk7PGczMzxkNDY5ZWc0ZUBpM2ozcm45cjg7ZjQzZjM2NUAyYWJiLWNhXy0xY2I2Y2EzYSNwcTRuMmQ0LWlhLS1kLTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000",
-        "https://v16-web-newkey.tiktokcdn.com/dbdac00227c050cb3839d9cc6d441454/6b32429f/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oggAfAMGWDATDW7LIbxQ1JgWgGgqeVegDDROSp/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=361&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NGk7PGczMzxkNDY5ZWc0ZUBpM2ozcm45cjg7ZjQzZjM2NUAyYWJiLWNhXy0xY2I2Y2EzYSNwcTRuMmQ0LWlhLS1kLTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000"
+        "https://v19-web-newkey.tiktokcdn.com/b46797649f724cac9e160b4ef90eeb56/6b32d86b/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oMKCBlhzEEAeLHmVcjiIvvQ33oi3DABI1IRIni/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1656&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDU5NDw3ZjxnNmdlOWU0ZEBpamU4b3E5cjRyZjMzZjczNUBiYjRgMGBgXy0xNTYxL2E2YSNvbF4uMmRrZWthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000",
+        "https://v16-web-newkey.tiktokcdn.com/2ab6e0c7f54e968ef492ecb4fb2190fb/6b32d86b/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oMKCBlhzEEAeLHmVcjiIvvQ33oi3DABI1IRIni/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1656&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDU5NDw3ZjxnNmdlOWU0ZEBpamU4b3E5cjRyZjMzZjczNUBiYjRgMGBgXy0xNTYxL2E2YSNvbF4uMmRrZWthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04088000"
       ],
-      "PlayCount": 4116352,
-      "SecUid": "MS4wLjABAAAAnN5Mq5hdgtsDH8hBmWF6MvWqRWUA78qGPP_t2AwaFLLAwmpfhCu6BTdM8wqxzmxt",
-      "UniqueId": "tgrraileonardo",
-      "UserId": "7665352740798039062"
+      "PlayCount": 1589042,
+      "SecUid": "MS4wLjABAAAARPz4PaJa-Q7ghl9Iy1OmxsZV2tuJtDYQscq2isLnmBKqhxv_jXsypbiaoXEwvmvu",
+      "UniqueId": "giacomino.meraviglioso",
+      "UserId": "7205643370672505861"
     },
     {
       "Author": {
-        "NickName": "Matteo Del Campo",
-        "SecUid": "MS4wLjABAAAAFgDj6jOZZCAj6p6UWixwJP2X-fDuoHlpDKYlw6ptyx9atvMBXOa348tdobKX3Fvu",
-        "UniqueId": "matteodelcampo_",
-        "UserId": "6780950902754182149"
+        "NickName": "leleadani",
+        "SecUid": "MS4wLjABAAAAjPc4C7Xwo3Z9m08-hDpLtHM4zMqHW2KY1j7SYu3l8cMej6DDXoMleIPxU6xz97pq",
+        "UniqueId": "leleadani",
+        "UserId": "7335031084968756256"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=405303f3&x-expires=1799038800&x-signature=YEqaJdMkH2d1nnMcsS%2F23zO9gws%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ad6eba67&x-expires=1799038800&x-signature=CwUY0jSAHxHfXGIZBy8v%2B5vaIlY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=53e94c46&x-expires=1799074800&x-signature=6phB%2Brv6meX8zpz7sBnaXDEJNKU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=b1d33b2c&x-expires=1799074800&x-signature=pnb12u1oZDC1gET82IyUWQg9Ofw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.image?dr=10402&refresh_token=6de125ba&x-expires=1799038800&x-signature=xNlb1OrP%2BUV4Hv%2BxTMZX6RDfRnY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.image?dr=10402&refresh_token=833d69e7&x-expires=1799038800&x-signature=CzxCqdaSYlGM2iLm2feU3KwufkU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=67b1017f&x-expires=1799038800&x-signature=aclg0e3RW6eQxtbb4hh6nPG7FsM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.image?dr=10402&refresh_token=729f3070&x-expires=1799074800&x-signature=lKgxgVyF28CNBmsRKtlwx6i1ld0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.image?dr=10402&refresh_token=041d4b25&x-expires=1799074800&x-signature=VFgvFgcg0RtVvrKPJXJSHdLmz2o%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEMmAMF3AFDW8hQhG8jfIevGe4T4bgrqA2AAXW~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=813c1789&x-expires=1799074800&x-signature=C8t2Xk9b5HgcYuJwWKqvlu7uo9U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7722183845876960545",
-      "ItemName": "PRANK CUOCO RESTAURANT FUNNY🍽️. @Ivo a Trastevere #prankwars #cuoco #restaurant #reaction #risas ",
+      "ItemId": "7722792737426246945",
+      "ItemName": "Pandoro Caffellatte ☕️ 🎄",
       "ItemType": 0,
-      "LikeCount": 223846,
-      "NickName": "Matteo Del Campo",
+      "LikeCount": 238746,
+      "NickName": "leleadani",
       "PlayAddress": [
-        "https://v19-web-newkey.tiktokcdn.com/3705b12ebb66079aa5b0f0a5515f9591/6b32422a/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0fxEVVERmyf5QRYaQgrvIRKQA1rtjDEhZuDFB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2137&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NDU3NWk2N2dnZWU6NWY2ZUBpM3J1aGs5cjllZjMzZjczNUA0MF4uMjNhNjUxNS4wYC8wYSNqbV5xMmRjNWlhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000",
-        "https://v16-web-newkey.tiktokcdn.com/66abb42b09c21bc16a9d114a699368d2/6b32422a/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0fxEVVERmyf5QRYaQgrvIRKQA1rtjDEhZuDFB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2137&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=NDU3NWk2N2dnZWU6NWY2ZUBpM3J1aGs5cjllZjMzZjczNUA0MF4uMjNhNjUxNS4wYC8wYSNqbV5xMmRjNWlhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000"
+        "https://v19-web-newkey.tiktokcdn.com/7a362804090fb40a92a7125912124723/6b32d876/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/osfrhGRJErDLpZHEevF6wQCnDWQiIQBkNGgmyA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1367&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NzM4aTQ1MzMzZWQ7Nzw6ZkBpajZsbmw5cmZnZjMzZjczNUAtNDYvYi4tNmIxMjYuNWAtYSMyM15gMmQ0cWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000",
+        "https://v16-web-newkey.tiktokcdn.com/8872f2c1a548281d24f442efedf76fcc/6b32d876/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/osfrhGRJErDLpZHEevF6wQCnDWQiIQBkNGgmyA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1367&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NzM4aTQ1MzMzZWQ7Nzw6ZkBpajZsbmw5cmZnZjMzZjczNUAtNDYvYi4tNmIxMjYuNWAtYSMyM15gMmQ0cWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000"
       ],
-      "PlayCount": 2619360,
-      "SecUid": "MS4wLjABAAAAFgDj6jOZZCAj6p6UWixwJP2X-fDuoHlpDKYlw6ptyx9atvMBXOa348tdobKX3Fvu",
-      "UniqueId": "matteodelcampo_",
-      "UserId": "6780950902754182149"
-    },
-    {
-      "Author": {
-        "NickName": "Daniele carafa",
-        "SecUid": "MS4wLjABAAAAdWoM3VqAY7QHLAjVr8bmMkl2COMYM6trjyEFtAY-1Xs",
-        "UniqueId": "dani.elino",
-        "UserId": "26816809"
-      },
-      "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/owTPnICgGI0lJCZox7M02APiByX0aBNGi4kEt~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=022d76dd&x-expires=1799038800&x-signature=VfQV1%2BdIzeSZgyjAfg%2Bvelflk%2B8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/owTPnICgGI0lJCZox7M02APiByX0aBNGi4kEt~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=e75305d6&x-expires=1799038800&x-signature=aGTR68gEMC8TkFUoXzS6guJNK%2Fs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
-      ],
-      "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/owTPnICgGI0lJCZox7M02APiByX0aBNGi4kEt~tplv-tiktokx-origin.image?dr=10402&refresh_token=e8aefce4&x-expires=1799038800&x-signature=oWhSIVzrbCnGgETXtSo0sqtyoRY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/owTPnICgGI0lJCZox7M02APiByX0aBNGi4kEt~tplv-tiktokx-origin.image?dr=10402&refresh_token=c9db99c3&x-expires=1799038800&x-signature=t03gTfC9YxuDkCb2%2BwwICb%2F9uys%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/owTPnICgGI0lJCZox7M02APiByX0aBNGi4kEt~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=36b4c678&x-expires=1799038800&x-signature=mo5TAfHyVySZkWjUMEq9w%2BLBVlM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
-      ],
-      "IsCollected": false,
-      "ItemId": "7722886504632028449",
-      "ItemName": "Questo è il regalo di Natale che mi ha fatto mio papà. Un video che vale molto più di qualsiasi regalo materiale. Grazie papà ,per tutto quello che hai fatto per quello che stai facendo e per tutto quello che farai. Non basta un TI AMO❤️❤️❤️",
-      "ItemType": 0,
-      "LikeCount": 192011,
-      "NickName": "Daniele carafa",
-      "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/414b02ad952ba2000556ccbcdfdab52f/6b32429f/video/tos/useast2a/tos-useast2a-ve-0068-euttp/osKGEkv40B2gdASxJXytPkIQiByiaENCZ00Un/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=979&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ODw3ZDs2NTk5OGk5OGZkaEBpM3J4PGs5cjVtZjMzZjczNUBjX2MxNmJjXy0xNGJfNDFgYSNvNm4wMmQ0NWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000",
-        "https://v19-web-newkey.tiktokcdn.com/31ad0f434da8e3ca43dfbfe87bb9e527/6b32429f/video/tos/useast2a/tos-useast2a-ve-0068-euttp/osKGEkv40B2gdASxJXytPkIQiByiaENCZ00Un/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=979&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ODw3ZDs2NTk5OGk5OGZkaEBpM3J4PGs5cjVtZjMzZjczNUBjX2MxNmJjXy0xNGJfNDFgYSNvNm4wMmQ0NWphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05090000"
-      ],
-      "PlayCount": 1506601,
-      "SecUid": "MS4wLjABAAAAdWoM3VqAY7QHLAjVr8bmMkl2COMYM6trjyEFtAY-1Xs",
-      "UniqueId": "dani.elino",
-      "UserId": "26816809"
+      "PlayCount": 2012154,
+      "SecUid": "MS4wLjABAAAAjPc4C7Xwo3Z9m08-hDpLtHM4zMqHW2KY1j7SYu3l8cMej6DDXoMleIPxU6xz97pq",
+      "UniqueId": "leleadani",
+      "UserId": "7335031084968756256"
     },
     {
       "Author": {
@@ -212,59 +212,59 @@
         "UserId": "6967796986075857926"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=c10d195e&x-expires=1799038800&x-signature=lurpQjVNWtdR68qf%2FKq6pnwpD8I%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=0099f8cf&x-expires=1799038800&x-signature=rhezuSbrvBE4NtmCW6iZ3Cr6P%2Bw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=3d8fee25&x-expires=1799074800&x-signature=QLnquZ6VnW8h2dZ9Jt8wJRPPIhc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ab090895&x-expires=1799074800&x-signature=0C3THfLVWVhYZaRiWRwRjoX%2Bdh0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.image?dr=10402&refresh_token=2ffe90fe&x-expires=1799038800&x-signature=7GrWKZZ5P3iLc19fPdDcZWvk7BQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.image?dr=10402&refresh_token=1ec294b8&x-expires=1799038800&x-signature=eKMH5KWTcezTSPWZPZFXmm8W3E4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=0df0edb0&x-expires=1799038800&x-signature=z9SrS5PqX1mJ6oIXK33pFYxTVJ8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.image?dr=10402&refresh_token=b58cad44&x-expires=1799074800&x-signature=6OoO490fZpvilQniCe4o3UT5wo0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.image?dr=10402&refresh_token=5799d927&x-expires=1799074800&x-signature=QbJTwoQc87Z2cTgZKbCWrq1fId4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oIux6iAIzB1olKCDYoi6AOlBIvEfTvBi1IIPzF~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=64159391&x-expires=1799074800&x-signature=GAxggfrBckqWtn8HdruEc3PUBlI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
       "ItemId": "7723218509915786529",
       "ItemName": "I 💝 per le mie donne 😍😍❤️",
       "ItemType": 0,
-      "LikeCount": 46012,
+      "LikeCount": 46716,
       "NickName": "My family❤️",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/318c538a2eb6593f04dd6c2137bca639/6b324290/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQKufEolvAIgADQEQBI16rAxYiBziC9BTzkE56/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2127&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=aTY3Njg8PDNpODQ1MzszZEBpajc7eHQ5cnk5ZjMzZjczNUBeYjIzXzNgXy8xYl9fMl8yYSNsL2U2MmRrMGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e04090000",
-        "https://v19-web-newkey.tiktokcdn.com/b093806a18ff8200b7fb58b4735c76f4/6b324290/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQKufEolvAIgADQEQBI16rAxYiBziC9BTzkE56/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2127&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=aTY3Njg8PDNpODQ1MzszZEBpajc7eHQ5cnk5ZjMzZjczNUBeYjIzXzNgXy8xYl9fMl8yYSNsL2U2MmRrMGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e04090000"
+        "https://v19-web-newkey.tiktokcdn.com/a56b415717d78e2955e92d88139aaf3b/6b32d8d4/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQKufEolvAIgADQEQBI16rAxYiBziC9BTzkE56/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2127&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=aTY3Njg8PDNpODQ1MzszZEBpajc7eHQ5cnk5ZjMzZjczNUBeYjIzXzNgXy8xYl9fMl8yYSNsL2U2MmRrMGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05090000",
+        "https://v16-web-newkey.tiktokcdn.com/d868be8fbf1f103ab688f1bf22147127/6b32d8d4/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oQKufEolvAIgADQEQBI16rAxYiBziC9BTzkE56/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2127&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=aTY3Njg8PDNpODQ1MzszZEBpajc7eHQ5cnk5ZjMzZjczNUBeYjIzXzNgXy8xYl9fMl8yYSNsL2U2MmRrMGthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05090000"
       ],
-      "PlayCount": 1349373,
+      "PlayCount": 1374707,
       "SecUid": "MS4wLjABAAAAEs_PjophHScLa2xQny8duFINhNsA1sJSRRvNLygBdxAe11gv3NYSyoSAP9cYkCcK",
       "UniqueId": "amedeo086",
       "UserId": "6967796986075857926"
     },
     {
       "Author": {
-        "NickName": "Federica Scagnetti",
-        "SecUid": "MS4wLjABAAAAqXcrIG2pkNmNsDJQFd2yB0OW0Ey8LzptdUms6mfH6na0ssGNU9EYsNd7Fs6Balvh",
-        "UniqueId": "federica.scagnetti",
-        "UserId": "121835304059047936"
+        "NickName": "Matteo Del Campo",
+        "SecUid": "MS4wLjABAAAAFgDj6jOZZCAj6p6UWixwJP2X-fDuoHlpDKYlw6ptyx9atvMBXOa348tdobKX3Fvu",
+        "UniqueId": "matteodelcampo_",
+        "UserId": "6780950902754182149"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0cMmQAJcwrAKFMyQgEyBFLERDeDOQWmmQfxSn~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=d9725ffb&x-expires=1799038800&x-signature=Vgi5rUHa81geGe7zAJPEqKaHYhM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0cMmQAJcwrAKFMyQgEyBFLERDeDOQWmmQfxSn~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=4b8bf021&x-expires=1799038800&x-signature=uStm4wtV7XeVg2FaK%2FB14Ehqu7U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ba713b34&x-expires=1799074800&x-signature=EyXvpBuk%2F7NFUyFnlTbWXcAJs6k%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=c87578c8&x-expires=1799074800&x-signature=5u0BTkaj48yYRDasp2YEqu5%2FQoY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0cMmQAJcwrAKFMyQgEyBFLERDeDOQWmmQfxSn~tplv-tiktokx-origin.image?dr=10402&refresh_token=cbc6ea58&x-expires=1799038800&x-signature=VYbS5%2FiF2crNug5k4A%2FG1nZc9JE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0cMmQAJcwrAKFMyQgEyBFLERDeDOQWmmQfxSn~tplv-tiktokx-origin.image?dr=10402&refresh_token=47851168&x-expires=1799038800&x-signature=PR3pOpmXh4K5i%2FENv8KXcz7EmEs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0cMmQAJcwrAKFMyQgEyBFLERDeDOQWmmQfxSn~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=cccf2604&x-expires=1799038800&x-signature=%2F1x9tVNsell1qVzyojEfgeiEg3E%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.image?dr=10402&refresh_token=48356ad6&x-expires=1799074800&x-signature=jSEZGuEK5k3dTVB48H97qhFLMCg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.image?dr=10402&refresh_token=a654396c&x-expires=1799074800&x-signature=ZcfPALp5IilXqkheeaxyLvVb5tU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oEVtVAAYrADR7F5qCsFEQVDWEKARubAIEzfemr~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=e9263b85&x-expires=1799074800&x-signature=tIxJULWhz4yq0zfjNfJ0twT0TUs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7723222384290975015",
-      "ItemName": "Buon Natale ❤️",
+      "ItemId": "7722183845876960545",
+      "ItemName": "PRANK CUOCO RESTAURANT FUNNY🍽️. @Ivo a Trastevere #prankwars #cuoco #restaurant #reaction #risas ",
       "ItemType": 0,
-      "LikeCount": 92818,
-      "NickName": "Federica Scagnetti",
+      "LikeCount": 234567,
+      "NickName": "Matteo Del Campo",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/fd6e21cc018b65e44716d1e901207571/6b32422c/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oIpgnDfE0QLfrJKmOIBWRSAdNQQnFmE7DwBmyc/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1335&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=OWc7Nzs1M2g7Ojs7aGY3N0Bpam1mbHI5cjU5ZjMzZjczNUBgYy9hYTRfXzYxYl4vLzNjYSNmZi8wMmRjX2thLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e04088000",
-        "https://v19-web-newkey.tiktokcdn.com/2f671f7689b874f4fe3cf447ecd519e9/6b32422c/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oIpgnDfE0QLfrJKmOIBWRSAdNQQnFmE7DwBmyc/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1335&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=OWc7Nzs1M2g7Ojs7aGY3N0Bpam1mbHI5cjU5ZjMzZjczNUBgYy9hYTRfXzYxYl4vLzNjYSNmZi8wMmRjX2thLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e04088000"
+        "https://v19-web-newkey.tiktokcdn.com/e500ba4e1fc4b23d18a7d97878b8ed06/6b32d86e/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0fxEVVERmyf5QRYaQgrvIRKQA1rtjDEhZuDFB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2137&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDU3NWk2N2dnZWU6NWY2ZUBpM3J1aGs5cjllZjMzZjczNUA0MF4uMjNhNjUxNS4wYC8wYSNqbV5xMmRjNWlhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000",
+        "https://v16-web-newkey.tiktokcdn.com/465216f79cc6a643594619f221214981/6b32d86e/video/tos/useast2a/tos-useast2a-ve-0068-euttp/o0fxEVVERmyf5QRYaQgrvIRKQA1rtjDEhZuDFB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=2137&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDU3NWk2N2dnZWU6NWY2ZUBpM3J1aGs5cjllZjMzZjczNUA0MF4uMjNhNjUxNS4wYC8wYSNqbV5xMmRjNWlhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000"
       ],
-      "PlayCount": 1199341,
-      "SecUid": "MS4wLjABAAAAqXcrIG2pkNmNsDJQFd2yB0OW0Ey8LzptdUms6mfH6na0ssGNU9EYsNd7Fs6Balvh",
-      "UniqueId": "federica.scagnetti",
-      "UserId": "121835304059047936"
+      "PlayCount": 2722955,
+      "SecUid": "MS4wLjABAAAAFgDj6jOZZCAj6p6UWixwJP2X-fDuoHlpDKYlw6ptyx9atvMBXOa348tdobKX3Fvu",
+      "UniqueId": "matteodelcampo_",
+      "UserId": "6780950902754182149"
     },
     {
       "Author": {
@@ -274,131 +274,131 @@
         "UserId": "7356949141585642539"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=1968665c&x-expires=1799038800&x-signature=vHixXG6IKALVTIIBocDwwgB0%2Fes%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=c9f39448&x-expires=1799038800&x-signature=ffoZb9hnhgjc53j7fscUzjMpQ0I%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=baaf502a&x-expires=1799074800&x-signature=HbphiBhHj%2FBR0Dm%2FJB%2Bkc2ub%2BqI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ceed5041&x-expires=1799074800&x-signature=F7hRLqi%2BD5sHY%2FOONYmn2HV6hV4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.image?dr=10402&refresh_token=087de786&x-expires=1799038800&x-signature=%2FvE2VepbbokbZKe%2FGizmge%2Fthvw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.image?dr=10402&refresh_token=fdb867e8&x-expires=1799038800&x-signature=kU0L6oOE6SVnLyK4%2F8B1rO9zCqk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=0a98ad58&x-expires=1799038800&x-signature=9GwJnjgAdi2dI9S%2FNp%2BAVPt%2F12s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.image?dr=10402&refresh_token=524a6fc6&x-expires=1799074800&x-signature=2lIiEEvrI0cHWtxP8ut6tSBy9p4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.image?dr=10402&refresh_token=aecbf9e1&x-expires=1799074800&x-signature=kfU%2BKcLICrv8d4x0R87l3YyHUMg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4BLSQUQDxfVVBrdgEflAEKb4FPrGrDEKuURca~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=75a90162&x-expires=1799074800&x-signature=B%2F0fmpHMDn4j5FD6NUiAepQSiEQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
       "ItemId": "7722924703156800781",
       "ItemName": "Gotta make my hair look fresh for all the Christmas festivities 🎄🤪 #hairtouchup #rootfix #concealerhack #concealeronhair #hairhacks ",
       "ItemType": 0,
-      "LikeCount": 491915,
+      "LikeCount": 499032,
       "NickName": "kaitlyn.curtis2",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/ddcd073040fc1d71f694d58b14dfa730/6b324226/video/tos/alisg/tos-alisg-ve-37c799-sg/ocURuLEBxOPe7aSqErVUrMgQDfAaFDgd4BtrVI/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1644&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=OjczODxmMzo7Mzc5ZDVpZEBpM2g2d3E5cm9vZjMzZzczNEAuNV5gLzY2NmMxNmNiYjNhYSNpbGMwMmQ0XmphLS1kMS9zcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000",
-        "https://v19-web-newkey.tiktokcdn.com/3b96a5a475d8aaa8adaae535499bd0e3/6b324226/video/tos/alisg/tos-alisg-ve-37c799-sg/ocURuLEBxOPe7aSqErVUrMgQDfAaFDgd4BtrVI/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1644&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=OjczODxmMzo7Mzc5ZDVpZEBpM2g2d3E5cm9vZjMzZzczNEAuNV5gLzY2NmMxNmNiYjNhYSNpbGMwMmQ0XmphLS1kMS9zcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000"
+        "https://v19-web-newkey.tiktokcdn.com/fa496ce70038cb64f29cded39345aa5f/6b32d86a/video/tos/alisg/tos-alisg-ve-37c799-sg/ocURuLEBxOPe7aSqErVUrMgQDfAaFDgd4BtrVI/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1644&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=OjczODxmMzo7Mzc5ZDVpZEBpM2g2d3E5cm9vZjMzZzczNEAuNV5gLzY2NmMxNmNiYjNhYSNpbGMwMmQ0XmphLS1kMS9zcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000",
+        "https://v16-web-newkey.tiktokcdn.com/4f15c00b36c468a7751d3771a2a3b8fd/6b32d86a/video/tos/alisg/tos-alisg-ve-37c799-sg/ocURuLEBxOPe7aSqErVUrMgQDfAaFDgd4BtrVI/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1644&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=OjczODxmMzo7Mzc5ZDVpZEBpM2g2d3E5cm9vZjMzZzczNEAuNV5gLzY2NmMxNmNiYjNhYSNpbGMwMmQ0XmphLS1kMS9zcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000"
       ],
-      "PlayCount": 24848556,
+      "PlayCount": 25290435,
       "SecUid": "MS4wLjABAAAA416N8QOTxdH-509EHdasLONHXy0WJ-qBcbBaJboypD3hWBfFvYT76ZPcIHVDUiBw",
       "UniqueId": "kaitlyn.curtis2",
       "UserId": "7356949141585642539"
     },
     {
       "Author": {
-        "NickName": "MumGuen18",
-        "SecUid": "MS4wLjABAAAAM1WfXr9l61vO32ENMZnHD5-cigqo04EPjLhOOoDCgHVdoTLk-VCWsrCgCDQfC0lL",
-        "UniqueId": "mumguen18",
-        "UserId": "7183653822161863686"
+        "NickName": "The Demetrious 🏝 🇨🇾",
+        "SecUid": "MS4wLjABAAAAcXWAzX1NCRAMKVrpJInilRficZG8yslOmLe-IqOBc_OofHr5qlXzczaKKJjGM1v3",
+        "UniqueId": "neekzsandlagi",
+        "UserId": "92824117841670144"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0m5LeFRwEGDEuoDErbQrkDlFTfBABjI4ILtjB~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=8c881014&x-expires=1799038800&x-signature=BywFXY1aRQVKjYmc6Js2NRyRDpE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0m5LeFRwEGDEuoDErbQrkDlFTfBABjI4ILtjB~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=646db32c&x-expires=1799038800&x-signature=WM9FoG20VYMhCPkJPvGTKsDGJyc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocWeMFtJ7DXQpAFjmGGQjHMEnWIxghfA1fUDEI~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=62472169&x-expires=1799074800&x-signature=kySPy%2FIqhvbz7t6A7XWXG3NPffk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocWeMFtJ7DXQpAFjmGGQjHMEnWIxghfA1fUDEI~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=ff1e8dab&x-expires=1799074800&x-signature=S1m9BZuIpIFlej%2FTx1ggggx50rg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0m5LeFRwEGDEuoDErbQrkDlFTfBABjI4ILtjB~tplv-tiktokx-origin.image?dr=10402&refresh_token=d23f2c5d&x-expires=1799038800&x-signature=ld7AqhA0m7vGCpa8c3DdYUBtCWo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0m5LeFRwEGDEuoDErbQrkDlFTfBABjI4ILtjB~tplv-tiktokx-origin.image?dr=10402&refresh_token=4ae5478e&x-expires=1799038800&x-signature=fMwCgu%2Fv5zGSkloElZ4NdIRZGrA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o0m5LeFRwEGDEuoDErbQrkDlFTfBABjI4ILtjB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=7da59e41&x-expires=1799038800&x-signature=dDKOD93EpOODZ6UE0VaVulDf%2F%2Bg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocWeMFtJ7DXQpAFjmGGQjHMEnWIxghfA1fUDEI~tplv-tiktokx-origin.image?dr=10402&refresh_token=c7ea655b&x-expires=1799074800&x-signature=DFMrDWS0PVUEM1Xo7VNyM0D31zg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocWeMFtJ7DXQpAFjmGGQjHMEnWIxghfA1fUDEI~tplv-tiktokx-origin.image?dr=10402&refresh_token=645a0dc6&x-expires=1799074800&x-signature=LIt5Mu2rSV1AaFofSNg1K%2BGKoGg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ocWeMFtJ7DXQpAFjmGGQjHMEnWIxghfA1fUDEI~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=5c03e5b8&x-expires=1799074800&x-signature=b9Xz3dUdREVzwBYdkBTbLAD6Kak%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7723033603810135329",
-      "ItemName": "Il problema è che in realtà hanno lasciato 7 biscotti e 9 carote 😭😭😭😭 #natale #mumguen18 #italianiallestero ",
+      "ItemId": "7722917355285646631",
+      "ItemName": "Merry Christmas 🎄 he’s back at it #dwts 😂",
       "ItemType": 0,
-      "LikeCount": 58566,
-      "NickName": "MumGuen18",
+      "LikeCount": 1734705,
+      "NickName": "The Demetrious 🏝 🇨🇾",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/5ef8b4e2d79d8e6f010dc20f07a77aa1/6b324218/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/ownE5UFLwIDpTlQAkeZQfoEGrtExRtDDmCjbuB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=885&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ZTc8OGc0Zjk7OTk1OjY3OkBpM3I6b2w5cjd1ZjMzZjczNUAzXjY0XjQ1NS4xXy5jXy4xYSNjbS1lMmRzZmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e050b8000",
-        "https://v19-web-newkey.tiktokcdn.com/94757d91d1c23f42cebc4cd330f771c7/6b324218/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/ownE5UFLwIDpTlQAkeZQfoEGrtExRtDDmCjbuB/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=885&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ZTc8OGc0Zjk7OTk1OjY3OkBpM3I6b2w5cjd1ZjMzZjczNUAzXjY0XjQ1NS4xXy5jXy4xYSNjbS1lMmRzZmphLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e050b8000"
+        "https://v19-web-newkey.tiktokcdn.com/f1c2ead54052566ffc01b8c7ac92e55f/6b32d875/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/oEItRrEELoxiEUnwDAEHLzff94kQaiIBQjmBkU/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=704&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDRkMzc2ZTc5NWU3ZDc4NkBpM2U1Zm05cnhuZjMzZjczNUAvMDMyNTY2XzMxLjBfYTEtYSNmM2MvMmRzc2phLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000",
+        "https://v16-web-newkey.tiktokcdn.com/28d23d7125fe3aadf3a34a3307dd1315/6b32d875/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/oEItRrEELoxiEUnwDAEHLzff94kQaiIBQjmBkU/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=704&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=NDRkMzc2ZTc5NWU3ZDc4NkBpM2U1Zm05cnhuZjMzZjczNUAvMDMyNTY2XzMxLjBfYTEtYSNmM2MvMmRzc2phLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000"
       ],
-      "PlayCount": 826697,
-      "SecUid": "MS4wLjABAAAAM1WfXr9l61vO32ENMZnHD5-cigqo04EPjLhOOoDCgHVdoTLk-VCWsrCgCDQfC0lL",
-      "UniqueId": "mumguen18",
-      "UserId": "7183653822161863686"
+      "PlayCount": 13900116,
+      "SecUid": "MS4wLjABAAAAcXWAzX1NCRAMKVrpJInilRficZG8yslOmLe-IqOBc_OofHr5qlXzczaKKJjGM1v3",
+      "UniqueId": "neekzsandlagi",
+      "UserId": "92824117841670144"
     },
     {
       "Author": {
-        "NickName": "DOTTOR TAHO",
-        "SecUid": "MS4wLjABAAAAZFVPlQjmPMl7J41FYfYLwc3qn2ofA1_RZZtg2gNBJTmNRCY0ehUv6Mq3Eij4Lchb",
-        "UniqueId": "dottor.taho",
-        "UserId": "7633570731683939350"
+        "NickName": "Matilde Turturro",
+        "SecUid": "MS4wLjABAAAAVLUXXXtP3dr5BKwgYTK_I1qaoI7X9cAQtP8IUmF3NRs",
+        "UniqueId": "matildeturturro",
+        "UserId": "16537045"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/oUBlE1E8B2q9zsCrhM91EQBZiOavbrYkXiyIA~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=e8acbb34&x-expires=1799038800&x-signature=9kBXfb0XOKlJJYRfQTawCue4UnI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/oUBlE1E8B2q9zsCrhM91EQBZiOavbrYkXiyIA~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=e43732e2&x-expires=1799038800&x-signature=KEg7P1TMvQQgZh4zaL3mMoL7NaM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ogyvt1coi7wfAitkaHzIloB7IHblAhB7CIYPIw~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=4b17ab18&x-expires=1799074800&x-signature=1N2tdUX7Uf80XACJz%2BaauxpNRJA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ogyvt1coi7wfAitkaHzIloB7IHblAhB7CIYPIw~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=992b1762&x-expires=1799074800&x-signature=wg%2FEN7zMGQKlUTV6Nb618w%2FPpR0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/oUBlE1E8B2q9zsCrhM91EQBZiOavbrYkXiyIA~tplv-tiktokx-origin.image?dr=10402&refresh_token=9a99baa3&x-expires=1799038800&x-signature=Yx9IXWRK1UoEGgCj2qSqINWn6Jk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/oUBlE1E8B2q9zsCrhM91EQBZiOavbrYkXiyIA~tplv-tiktokx-origin.image?dr=10402&refresh_token=c23eaa99&x-expires=1799038800&x-signature=WBc3SmBplKdeMOB1lHM9ref09OA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-4864-no/oUBlE1E8B2q9zsCrhM91EQBZiOavbrYkXiyIA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=277aeebb&x-expires=1799038800&x-signature=gE5cOlZjwNR%2BGgmzzwoQzMRS%2BZ0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ogyvt1coi7wfAitkaHzIloB7IHblAhB7CIYPIw~tplv-tiktokx-origin.image?dr=10402&refresh_token=66106359&x-expires=1799074800&x-signature=a8YuzAvOhtISgDiBo856xyuWWbA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ogyvt1coi7wfAitkaHzIloB7IHblAhB7CIYPIw~tplv-tiktokx-origin.image?dr=10402&refresh_token=cf5a35b3&x-expires=1799074800&x-signature=jMxr8Bayrld9LabOSHbaJLBt%2Bhs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ogyvt1coi7wfAitkaHzIloB7IHblAhB7CIYPIw~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=65585237&x-expires=1799074800&x-signature=wmLqD0bT%2BpesQpVlCHkXpBLO%2BlU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7722221723394854166",
-      "ItemName": "Il broccolo nasconde insetti tra le cimette 🥦😳 Il rubinetto non basta. Mettilo 10 minuti in acqua e sale: i puntini salgono a galla, poi una sola sciacquata ed è davvero pulito ✨ 👉 Altri consigli di salute nel mio libro: www.dottortaho.it #medicinacinese #broccoli #consiglidisalute",
+      "ItemId": "7723653004510940449",
+      "ItemName": "Fine della storia ora torno a fare la showgirl Mio padre non è un mostro, a tutti capita di sbagliare :) purtroppo a volte le persone attorno possono essere spiacevoli ",
       "ItemType": 0,
-      "LikeCount": 42849,
-      "NickName": "DOTTOR TAHO",
+      "LikeCount": 163837,
+      "NickName": "Matilde Turturro",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/8d62eeaf023664748a8928a14d185362/6b32422a/video/tos/no1a/tos-no1a-ve-4864-no/ocvuEYka9M1q299BzRAXIqrlZErExyBiQEHBi/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1573&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ODVnZjo5Mzw3ZGZoNTkzOUBpajdqeXA5cmVnZjQzbzM2NUA2MTMvYDIyXzAxNDE1XzZfYSNmNWByMmRrY2lhLS1kLTFzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000",
-        "https://v19-web-newkey.tiktokcdn.com/f8334c7e2c1c1ac10d8062ca0bcce0e0/6b32422a/video/tos/no1a/tos-no1a-ve-4864-no/ocvuEYka9M1q299BzRAXIqrlZErExyBiQEHBi/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1573&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=ODVnZjo5Mzw3ZGZoNTkzOUBpajdqeXA5cmVnZjQzbzM2NUA2MTMvYDIyXzAxNDE1XzZfYSNmNWByMmRrY2lhLS1kLTFzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000"
+        "https://v16-web-newkey.tiktokcdn.com/3ca2d4fad78e682b2c7e1b63bef82365/6b32d8f7/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/ogWBiAyofC7hwwtvIQLoiPhHz7l81EAcdBaIoq/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=533&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=ZjdpM2llaGloPGVkZTw4ZUBpamo8OnU5cjp4ZjMzZjczNUAyY18yNGIvXi4xLTMzMTJfYSNkaTNoMmQ0bmthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04090000",
+        "https://v19-web-newkey.tiktokcdn.com/ba1ec224d4e10cb49d4345273950eed7/6b32d8f7/video/tos/useast2a/tos-useast2a-ve-0068c001-euttp/ogWBiAyofC7hwwtvIQLoiPhHz7l81EAcdBaIoq/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=533&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=ZjdpM2llaGloPGVkZTw4ZUBpamo8OnU5cjp4ZjMzZjczNUAyY18yNGIvXi4xLTMzMTJfYSNkaTNoMmQ0bmthLS1kMTNzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e04090000"
       ],
-      "PlayCount": 1795040,
-      "SecUid": "MS4wLjABAAAAZFVPlQjmPMl7J41FYfYLwc3qn2ofA1_RZZtg2gNBJTmNRCY0ehUv6Mq3Eij4Lchb",
-      "UniqueId": "dottor.taho",
-      "UserId": "7633570731683939350"
+      "PlayCount": 1496247,
+      "SecUid": "MS4wLjABAAAAVLUXXXtP3dr5BKwgYTK_I1qaoI7X9cAQtP8IUmF3NRs",
+      "UniqueId": "matildeturturro",
+      "UserId": "16537045"
     },
     {
       "Author": {
-        "NickName": "Turna tolu",
-        "SecUid": "MS4wLjABAAAA53uQLr5t89KHBEEOvWdPaQE-P2UsLdg6w7dReEBPvgdpeFpGJHKmNjYM6ctUaOU0",
-        "UniqueId": "turnatolu",
-        "UserId": "7421496359910376481"
+        "NickName": "Fanpage.it",
+        "SecUid": "MS4wLjABAAAAmmGfQGIg9XjFAgaS7OgrvXHecOpCS2tMz-qcsfV9DwTbaqV5xPFcL7J22mTY1_Fz",
+        "UniqueId": "fanpage.it",
+        "UserId": "6740605164502189062"
       },
       "CoverCropped": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o83vCrzidyIqlco1ALDIIutiOfATYgCzBBNAod~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=66ea2359&x-expires=1799038800&x-signature=Y%2FyExiro4FHUhjjh9wfowf4OLcs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o83vCrzidyIqlco1ALDIIutiOfATYgCzBBNAod~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=41acbd43&x-expires=1799038800&x-signature=TJhmjsA%2BTrDGaB7My0SsEg4fG3E%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4LyYPAlEdiqBysABAY2DCipBMAY8zXAAIaCs~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=00aa836a&x-expires=1799074800&x-signature=GAX3tdLuzpfiuut3774p03pYkaA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4LyYPAlEdiqBysABAY2DCipBMAY8zXAAIaCs~tplv-tiktokx-cropcenter:480:640.jpeg?dr=10397&refresh_token=4a0af119&x-expires=1799074800&x-signature=1naRludvFWnTxk5%2FcHoD15NAV3c%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o83vCrzidyIqlco1ALDIIutiOfATYgCzBBNAod~tplv-tiktokx-origin.image?dr=10402&refresh_token=bbaff33b&x-expires=1799038800&x-signature=5TDo%2BhxQ7I6rxQwQumpIw05VH9A%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o83vCrzidyIqlco1ALDIIutiOfATYgCzBBNAod~tplv-tiktokx-origin.image?dr=10402&refresh_token=65ae09f9&x-expires=1799038800&x-signature=a2aIUnMbUAQ%2Fg0PjCGejS7UDc0U%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o83vCrzidyIqlco1ALDIIutiOfATYgCzBBNAod~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=973c2501&x-expires=1799038800&x-signature=Z1gZ90fWOnvFdAiqsDBtKOQbfWk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4LyYPAlEdiqBysABAY2DCipBMAY8zXAAIaCs~tplv-tiktokx-origin.image?dr=10402&refresh_token=d67d9b69&x-expires=1799074800&x-signature=YgPXoD%2FJY3EERc5JUK5dGjpZzQI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4LyYPAlEdiqBysABAY2DCipBMAY8zXAAIaCs~tplv-tiktokx-origin.image?dr=10402&refresh_token=4d711793&x-expires=1799074800&x-signature=iwo5LUfsfbdO4RzOB5O1Q3rO1lg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4LyYPAlEdiqBysABAY2DCipBMAY8zXAAIaCs~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=be47d0a3&x-expires=1799074800&x-signature=leBNyc6SdhPzmVmPgG89AI5%2FBbk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "IsCollected": false,
-      "ItemId": "7722471042358201639",
-      "ItemName": "Manca pocooo, siete prontiiii?🫣",
+      "ItemId": "7722785598284614915",
+      "ItemName": "Una telefonata assurda, e per ceri versi disperata. Durante le nostre indagini sul sistema di riciclaggio di denaro che avviene durante i Live Match su TikTok, Francesco Piccinini, giornalista e conduttore di Confidential, ha avuto un acceso confronto telefonico con Mario Mario, il tiktoker che, durante le sfide sulla piattaforma, ha ricevuto oltre un milione di euro e che come ha dimostrato la nostra inchiesta “The Lion”, ripulisce i soldi della camorra. Al termine della lunga conversazione con Francesco Piccinini, il tiktoker napoletano ha intimato al giornalista di non diffondere assolutamente il contenuto della telefonata. Trovi la telefonata integrale al link in descrizione Il contenuto è riservato ai sostenitori di Fanpage.it, ma puoi vederlo gratuitamente attivando i 14 giorni di prova",
       "ItemType": 0,
-      "LikeCount": 90399,
-      "NickName": "Turna tolu",
+      "LikeCount": 54445,
+      "NickName": "Fanpage.it",
       "PlayAddress": [
-        "https://v16-web-newkey.tiktokcdn.com/7f9e5915cb3f9b04f3a4c2d08e95a422/6b324238/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oMHZQfqtBBU1ijvCyriudUIqlAzELNdo3zIuzA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1144&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=Zzo1N2c0OzZoZTRpaGhnNkBpamR3dXE5cnN1ZjMzZjczNUBeLTY1Xl4xXy0xYWMzMzEwYSMzb2EyMmRjZ2lhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000",
-        "https://v19-web-newkey.tiktokcdn.com/fc1ade3b57cba4ee52d39283d333f9d7/6b324238/video/tos/useast2a/tos-useast2a-ve-0068-euttp/oMHZQfqtBBU1ijvCyriudUIqlAzELNdo3zIuzA/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=1144&ft=.CApiInz7ThmE9iVXq8Zmo&mime_type=video_mp4&rc=Zzo1N2c0OzZoZTRpaGhnNkBpamR3dXE5cnN1ZjMzZjczNUBeLTY1Xl4xXy0xYWMzMzEwYSMzb2EyMmRjZ2lhLS1kMTNzcw%3D%3D&vvpl=1&l=2026122805033058FDFA1981CC5085C3D5&btag=e05088000"
+        "https://v16-web-newkey.tiktokcdn.com/275f3bdf073d8f9676f95729736d2a80/6b32d881/video/tos/no1a/tos-no1a-ve-0068c001-no/o4BPJXAuBsBElYZu8Co6Vig7tQLy2iIaAzDas/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=335&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Zjo7OWkzOWc8O2U5O2Y3Z0BpamhmOHU5cnRnZjMzbzgzNUA2YV41LmAwNWExM2MtYi1eYSNqMDVrMmQ0Y2phLS1kLzFzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000",
+        "https://v19-web-newkey.tiktokcdn.com/96bbf76f6332a75ff3c74902785c36e2/6b32d881/video/tos/no1a/tos-no1a-ve-0068c001-no/o4BPJXAuBsBElYZu8Co6Vig7tQLy2iIaAzDas/?a=1988&bti=cWxkbHZsdXdoZm53bEBscW9taytsXm8rbGhxYA%3D%3D&&bt=335&ft=.CApiInz7ThtrLiVXq8Zmo&mime_type=video_mp4&rc=Zjo7OWkzOWc8O2U5O2Y3Z0BpamhmOHU5cnRnZjMzbzgzNUA2YV41LmAwNWExM2MtYi1eYSNqMDVrMmQ0Y2phLS1kLzFzcw%3D%3D&vvpl=1&l=2026122815443762B50D9226A7880CAFFC&btag=e05088000"
       ],
-      "PlayCount": 1827076,
-      "SecUid": "MS4wLjABAAAA53uQLr5t89KHBEEOvWdPaQE-P2UsLdg6w7dReEBPvgdpeFpGJHKmNjYM6ctUaOU0",
-      "UniqueId": "turnatolu",
-      "UserId": "7421496359910376481"
+      "PlayCount": 1141233,
+      "SecUid": "MS4wLjABAAAAmmGfQGIg9XjFAgaS7OgrvXHecOpCS2tMz-qcsfV9DwTbaqV5xPFcL7J22mTY1_Fz",
+      "UniqueId": "fanpage.it",
+      "UserId": "6740605164502189062"
     }
   ],
   "VideoAweme": [],
   "extra": {
     "fatal_item_ids": [],
-    "logid": "2026122805033058FDFA1981CC5085C3D5",
-    "now": 1798434210000
+    "logid": "2026122815443762B50D9226A7880CAFFC",
+    "now": 1798472678000
   },
   "log_pb": {
-    "impr_id": "2026122805033058FDFA1981CC5085C3D5"
+    "impr_id": "2026122815443762B50D9226A7880CAFFC"
   },
   "status_code": 0,
   "status_msg": ""
