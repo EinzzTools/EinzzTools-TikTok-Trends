@@ -1,396 +1,342 @@
 {
-  "Cursor": 7,
+  "Cursor": 6,
   "HasMore": true,
-  "Total": 7,
+  "Total": 6,
   "TrendingTopics": [
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.image?dr=10402&refresh_token=8d980296&x-expires=1799010000&x-signature=OUFyFSU%2Bzi6%2FON3wzvdysD6fCrI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.image?dr=10402&refresh_token=6d6411d1&x-expires=1799010000&x-signature=Xdtiwl6p%2FfWyl4%2FnSZEar8daH1E%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=c3fc854c&x-expires=1799010000&x-signature=EV29WnwtFw9QLqdSpCD%2B7tuLY2w%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.image?dr=10402&refresh_token=f4dfbe8c&x-expires=1799038800&x-signature=xkLxkgO2lygddT%2BBRc%2B6ecZ52hw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.image?dr=10402&refresh_token=7effed69&x-expires=1799038800&x-signature=rkICNUisxSnclyrnxhgOdbei0jI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0051-tx2/oMwAUjREI2rXh4WPsyiYAoEYZzy1iAaAtwKbB~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=3cdd4f8b&x-expires=1799038800&x-signature=FH%2FuNMEVkW%2F4be%2FcN%2FQ7wim9ces%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "a84a8812879753fba9f7d5cc1ed3b47c",
-      "Play": "368351500",
+      "Play": "409015272",
       "Rank": 0,
       "ScoreSeries": [
         {
-          "Timestamp": "1798230350",
-          "Value": "152973324"
+          "Timestamp": "1798263768",
+          "Value": "213350210"
         },
         {
-          "Timestamp": "1798249147",
-          "Value": "194207087"
+          "Timestamp": "1798282568",
+          "Value": "232064692"
         },
         {
-          "Timestamp": "1798267946",
-          "Value": "219917788"
+          "Timestamp": "1798301369",
+          "Value": "262541486"
         },
         {
-          "Timestamp": "1798286745",
-          "Value": "241145166"
+          "Timestamp": "1798320172",
+          "Value": "293408431"
         },
         {
-          "Timestamp": "1798305548",
-          "Value": "264754461"
+          "Timestamp": "1798338977",
+          "Value": "317078468"
         },
         {
-          "Timestamp": "1798324350",
-          "Value": "295850581"
+          "Timestamp": "1798357780",
+          "Value": "334151289"
         },
         {
-          "Timestamp": "1798343155",
-          "Value": "320815089"
+          "Timestamp": "1798376585",
+          "Value": "341015792"
         },
         {
-          "Timestamp": "1798361959",
-          "Value": "336830857"
+          "Timestamp": "1798395393",
+          "Value": "366461197"
         },
         {
-          "Timestamp": "1798380764",
-          "Value": "342479313"
+          "Timestamp": "1798414199",
+          "Value": "405127283"
         },
         {
-          "Timestamp": "1798399572",
-          "Value": "368351500"
+          "Timestamp": "1798433007",
+          "Value": "409015272"
         }
       ],
       "Title": "HBO Harry Potter Series Premieres"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.image?dr=10402&refresh_token=247fde2c&x-expires=1799010000&x-signature=bIhcP7XpgEWwtcj1I8oRAlQOPjA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.image?dr=10402&refresh_token=a7f9a7e5&x-expires=1799010000&x-signature=8DbPOmaBOFQDm0J%2BhvvowtoC4K8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/ok2EKa0AEia3BEiMDJBiAI7bwgsAplvdAAmoy~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=cc1a21b5&x-expires=1799010000&x-signature=VPC9rp7b%2Baq%2FqAionLWU3Mtf5gI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
-      ],
-      "Desc": "",
-      "Id": "d08d5f16940b53af9cdee94f31211dd7",
-      "Play": "84730208",
-      "Rank": 1,
-      "ScoreSeries": [
-        {
-          "Timestamp": "1798237747",
-          "Value": "66628838"
-        },
-        {
-          "Timestamp": "1798255674",
-          "Value": "69320097"
-        },
-        {
-          "Timestamp": "1798273604",
-          "Value": "71034753"
-        },
-        {
-          "Timestamp": "1798291532",
-          "Value": "72810284"
-        },
-        {
-          "Timestamp": "1798309461",
-          "Value": "74748686"
-        },
-        {
-          "Timestamp": "1798327389",
-          "Value": "77848810"
-        },
-        {
-          "Timestamp": "1798345319",
-          "Value": "80440886"
-        },
-        {
-          "Timestamp": "1798363248",
-          "Value": "82912460"
-        },
-        {
-          "Timestamp": "1798381179",
-          "Value": "83951324"
-        },
-        {
-          "Timestamp": "1798399109",
-          "Value": "84730208"
-        }
-      ],
-      "Title": "Jumanji: Open World Opens"
-    },
-    {
-      "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=8848618e&x-expires=1799010000&x-signature=LafBzLiU7ly6IGmeX%2BglOL2t77c%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=6dd17365&x-expires=1799010000&x-signature=T%2Bo4VRT5VUWKSPsZ%2BAFLydpbHm4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=cf8b02e4&x-expires=1799010000&x-signature=mnZuvaU0ivSqFwpq6XrJyvTlbq4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=fc3078ce&x-expires=1799038800&x-signature=JkYfOw5DbhP8lXO6uFmWDZ1Mzss%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.image?dr=10402&refresh_token=1b38a529&x-expires=1799038800&x-signature=cD2wdciuLOHAGEv3AEVTQkUj3oY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/oYoiiYPAIowEmLKBbqgBfDtRfCAiB8lQxjKrIO~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=18bfaf4d&x-expires=1799038800&x-signature=osZWnp8oFAbOUYzCEdIuLjYCqxk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "e570554eae7356f18581f94feac6d15f",
-      "Play": "7106138",
-      "Rank": 2,
+      "Play": "7966096",
+      "Rank": 1,
       "ScoreSeries": [
-        {
-          "Timestamp": "1798250420",
-          "Value": "4635266"
-        },
         {
           "Timestamp": "1798266999",
           "Value": "4716556"
         },
         {
-          "Timestamp": "1798283578",
-          "Value": "5077369"
+          "Timestamp": "1798285420",
+          "Value": "5116311"
         },
         {
-          "Timestamp": "1798300156",
-          "Value": "5192565"
+          "Timestamp": "1798303840",
+          "Value": "5208836"
         },
         {
-          "Timestamp": "1798316735",
-          "Value": "5246066"
+          "Timestamp": "1798322261",
+          "Value": "5358866"
         },
         {
-          "Timestamp": "1798333313",
-          "Value": "5408381"
+          "Timestamp": "1798340681",
+          "Value": "6011155"
         },
         {
-          "Timestamp": "1798349891",
-          "Value": "6032779"
+          "Timestamp": "1798359101",
+          "Value": "6051438"
         },
         {
-          "Timestamp": "1798366470",
-          "Value": "7016995"
+          "Timestamp": "1798377522",
+          "Value": "7029029"
         },
         {
-          "Timestamp": "1798383049",
-          "Value": "7058108"
+          "Timestamp": "1798395944",
+          "Value": "7096493"
         },
         {
-          "Timestamp": "1798399628",
-          "Value": "7106138"
+          "Timestamp": "1798414364",
+          "Value": "7816963"
+        },
+        {
+          "Timestamp": "1798432784",
+          "Value": "7966096"
         }
       ],
       "Title": "Ye Shares First Wedding Video"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.image?dr=10402&refresh_token=004a3cf2&x-expires=1799010000&x-signature=OQBNrsmw%2Fl9%2F0IabTsWBM5HoFwk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.image?dr=10402&refresh_token=497fbf8a&x-expires=1799010000&x-signature=umJ9LbfKos0pQ4n91tqysVCH9ZU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=2730993c&x-expires=1799010000&x-signature=%2B2g0sDBkjvO8Z0HqejjhWBMtSzY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.image?dr=10402&refresh_token=9bf8a5a7&x-expires=1799038800&x-signature=NHtXaQwjMI%2BVlrrn%2BluS24XGSlg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.image?dr=10402&refresh_token=d8a13e8d&x-expires=1799038800&x-signature=b1wdY8gbmv91YCs%2BOaGxymEibwk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oobfVDrENnFuDKCfEg7mBSrs6ERmJAdbEIgBAV~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=788b810c&x-expires=1799038800&x-signature=Jj766Yd4W4JagtVEN%2FXwGwyb6gY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "7f82363400b75d099b6890562377e275",
-      "Play": "1951563",
-      "Rank": 3,
+      "Play": "2117336",
+      "Rank": 2,
       "ScoreSeries": [
         {
-          "Timestamp": "1798241904",
-          "Value": "1466213"
+          "Timestamp": "1798274673",
+          "Value": "1499749"
         },
         {
-          "Timestamp": "1798259549",
-          "Value": "1484967"
+          "Timestamp": "1798292319",
+          "Value": "1526423"
         },
         {
-          "Timestamp": "1798277194",
-          "Value": "1504353"
+          "Timestamp": "1798309965",
+          "Value": "1582165"
         },
         {
-          "Timestamp": "1798294840",
-          "Value": "1526860"
+          "Timestamp": "1798327610",
+          "Value": "1859947"
         },
         {
-          "Timestamp": "1798312486",
-          "Value": "1582190"
+          "Timestamp": "1798345256",
+          "Value": "1877921"
         },
         {
-          "Timestamp": "1798330131",
-          "Value": "1861426"
+          "Timestamp": "1798362901",
+          "Value": "1933467"
         },
         {
-          "Timestamp": "1798347776",
-          "Value": "1906565"
-        },
-        {
-          "Timestamp": "1798365422",
-          "Value": "1933486"
-        },
-        {
-          "Timestamp": "1798383067",
+          "Timestamp": "1798380546",
           "Value": "1947542"
         },
         {
-          "Timestamp": "1798400899",
-          "Value": "1951563"
+          "Timestamp": "1798398203",
+          "Value": "1951559"
+        },
+        {
+          "Timestamp": "1798416023",
+          "Value": "1985547"
+        },
+        {
+          "Timestamp": "1798433669",
+          "Value": "2117336"
         }
       ],
       "Title": "Reports Say Chrisean Rock Loses Custody"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/osBCRjDPLcTf4Zu2tiJCSBrEBtfFEErPDIgAsg~tplv-tiktokx-origin.image?dr=10402&refresh_token=0ea2c1e2&x-expires=1799010000&x-signature=XWEZ5fYaxL5ZuBRBl1xQVCwkm%2FU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/osBCRjDPLcTf4Zu2tiJCSBrEBtfFEErPDIgAsg~tplv-tiktokx-origin.image?dr=10402&refresh_token=1353bb88&x-expires=1799010000&x-signature=BFylrjarwp3X24TpEY8UMKsCHgw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/osBCRjDPLcTf4Zu2tiJCSBrEBtfFEErPDIgAsg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=d5beaa48&x-expires=1799010000&x-signature=E1GRHIdkeBNxPeM7Ju7B8kCaIsc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oUfQfVcs9rggIAEG2SrFzEgDBw9SLQRvlkVACE~tplv-tiktokx-origin.image?dr=10402&refresh_token=ac78cc45&x-expires=1799038800&x-signature=xIXOozHRRVAks5PPxY%2BRVMsSDwk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oUfQfVcs9rggIAEG2SrFzEgDBw9SLQRvlkVACE~tplv-tiktokx-origin.image?dr=10402&refresh_token=8494bfa8&x-expires=1799038800&x-signature=stDI4u6pC7DxR2%2BMG3TujcmF1QA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oUfQfVcs9rggIAEG2SrFzEgDBw9SLQRvlkVACE~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=cace15cf&x-expires=1799038800&x-signature=PhJJphoZQdPesel3VE7IV1ZWDFk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
-      "Id": "895795b80d7c55eb9f4159a85187b822",
-      "Play": "1487013",
-      "Rank": 4,
+      "Id": "e5327f3d289f50048c40933db627e4ab",
+      "Play": "1052517",
+      "Rank": 3,
       "ScoreSeries": [
         {
-          "Timestamp": "1798232283",
-          "Value": "1333122"
+          "Timestamp": "1798373937",
+          "Value": "1018940"
         },
         {
-          "Timestamp": "1798250877",
-          "Value": "1370195"
+          "Timestamp": "1798380584",
+          "Value": "1018940"
         },
         {
-          "Timestamp": "1798269473",
-          "Value": "1409559"
+          "Timestamp": "1798387232",
+          "Value": "1039588"
         },
         {
-          "Timestamp": "1798288069",
-          "Value": "1419220"
+          "Timestamp": "1798393883",
+          "Value": "1041651"
         },
         {
-          "Timestamp": "1798306664",
-          "Value": "1428210"
+          "Timestamp": "1798400541",
+          "Value": "1043473"
         },
         {
-          "Timestamp": "1798325259",
-          "Value": "1440047"
+          "Timestamp": "1798407189",
+          "Value": "1045105"
         },
         {
-          "Timestamp": "1798343854",
-          "Value": "1447384"
+          "Timestamp": "1798413837",
+          "Value": "1048509"
         },
         {
-          "Timestamp": "1798362449",
-          "Value": "1452816"
+          "Timestamp": "1798420486",
+          "Value": "1050322"
         },
         {
-          "Timestamp": "1798381045",
-          "Value": "1455425"
+          "Timestamp": "1798427133",
+          "Value": "1052299"
         },
         {
-          "Timestamp": "1798399640",
-          "Value": "1487013"
+          "Timestamp": "1798433781",
+          "Value": "1052517"
         }
       ],
-      "Title": "ISS Spacewalk Hits Stuck Connector"
+      "Title": "Merle Christine Sues Alex Pereira"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.image?dr=10402&refresh_token=57b656bf&x-expires=1799010000&x-signature=4bEEV8uBeVCfSRl4QgVI4pdlnZg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.image?dr=10402&refresh_token=29a62cba&x-expires=1799010000&x-signature=Wlc%2BbU417jdg7Cv0qCVb6BXzyjM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=84df5457&x-expires=1799010000&x-signature=LbvzoY12wjAlcGLKO07OXOLV978%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.image?dr=10402&refresh_token=c4170cb9&x-expires=1799038800&x-signature=dXotMzaEd1jN9XvumD9vsE1SyD4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.image?dr=10402&refresh_token=54f16a74&x-expires=1799038800&x-signature=ggH6sltOr8FJ1EKt%2BADdW44X%2FD8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oweWebjCI9GW9xeIILLaRQASIIApgAE3J0Aq4A~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=081728b2&x-expires=1799038800&x-signature=CishTldK2KJKhpXISFaTeVyLafw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "e33e176da1cd5f1d84a061f1b65cefef",
-      "Play": "934360",
-      "Rank": 5,
+      "Play": "1049987",
+      "Rank": 4,
       "ScoreSeries": [
         {
-          "Timestamp": "1798236979",
-          "Value": "566665"
+          "Timestamp": "1798268211",
+          "Value": "616681"
         },
         {
-          "Timestamp": "1798255198",
-          "Value": "597783"
+          "Timestamp": "1798286429",
+          "Value": "626020"
         },
         {
-          "Timestamp": "1798273416",
-          "Value": "618443"
+          "Timestamp": "1798304647",
+          "Value": "821335"
         },
         {
-          "Timestamp": "1798291634",
-          "Value": "629481"
+          "Timestamp": "1798322864",
+          "Value": "853302"
         },
         {
-          "Timestamp": "1798309852",
-          "Value": "830322"
+          "Timestamp": "1798341082",
+          "Value": "884176"
         },
         {
-          "Timestamp": "1798328069",
-          "Value": "865482"
+          "Timestamp": "1798359300",
+          "Value": "899330"
         },
         {
-          "Timestamp": "1798346287",
-          "Value": "887092"
+          "Timestamp": "1798377519",
+          "Value": "903939"
         },
         {
-          "Timestamp": "1798364505",
-          "Value": "902858"
+          "Timestamp": "1798395794",
+          "Value": "934355"
         },
         {
-          "Timestamp": "1798382724",
-          "Value": "906235"
+          "Timestamp": "1798414066",
+          "Value": "969502"
         },
         {
-          "Timestamp": "1798401053",
-          "Value": "934360"
+          "Timestamp": "1798432284",
+          "Value": "1049987"
         }
       ],
       "Title": "Nick Cannon Struggles To Breathe"
     },
     {
       "CoverOrigin": [
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.image?dr=10402&refresh_token=dbaf16fe&x-expires=1799010000&x-signature=zOFVJV4ruHj19mnmKr7IGgxwPu0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.image?dr=10402&refresh_token=a66e52e3&x-expires=1799010000&x-signature=IRYWJTvJsHtXvWIqk9JHBa0ndf4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
-        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=15e1ba58&x-expires=1799010000&x-signature=0W38j4KmUnmH507FXiOLYxbQzrc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.image?dr=10402&refresh_token=4cf9b7c6&x-expires=1799038800&x-signature=eEYx58EXOXZKwCIkmtj%2BYGx3lg0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.image?dr=10402&refresh_token=86b1f97b&x-expires=1799038800&x-signature=jSDnCdzgIVGNei8yyGuxfiWZqoo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oYvEpfsmHg1RD7jICIfEAiBSxDJFIx6vrbbvEg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=8bf829e8&x-expires=1799038800&x-signature=CiEjxQTwZaj2%2FmfdKBAbKybMAPQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
       ],
       "Desc": "",
       "Id": "3513858ff3c256779d8ba231b9078538",
-      "Play": "737256",
-      "Rank": 6,
+      "Play": "745705",
+      "Rank": 5,
       "ScoreSeries": [
         {
-          "Timestamp": "1798239712",
-          "Value": "544114"
+          "Timestamp": "1798273100",
+          "Value": "563696"
         },
         {
-          "Timestamp": "1798257520",
-          "Value": "555210"
+          "Timestamp": "1798290907",
+          "Value": "567064"
         },
         {
-          "Timestamp": "1798275326",
-          "Value": "563726"
-        },
-        {
-          "Timestamp": "1798293132",
-          "Value": "567066"
-        },
-        {
-          "Timestamp": "1798310943",
+          "Timestamp": "1798308717",
           "Value": "576624"
         },
         {
-          "Timestamp": "1798328748",
-          "Value": "605030"
+          "Timestamp": "1798326522",
+          "Value": "603307"
         },
         {
-          "Timestamp": "1798346554",
-          "Value": "708643"
+          "Timestamp": "1798344328",
+          "Value": "707981"
         },
         {
-          "Timestamp": "1798364360",
-          "Value": "728485"
+          "Timestamp": "1798362134",
+          "Value": "728377"
         },
         {
-          "Timestamp": "1798382167",
-          "Value": "733511"
+          "Timestamp": "1798379941",
+          "Value": "733432"
         },
         {
-          "Timestamp": "1798399979",
-          "Value": "737256"
+          "Timestamp": "1798397753",
+          "Value": "737212"
+        },
+        {
+          "Timestamp": "1798415559",
+          "Value": "742972"
+        },
+        {
+          "Timestamp": "1798433366",
+          "Value": "745705"
         }
       ],
       "Title": "Nick Cannon Confirms Zen’s Death"
     }
   ],
-  "UpdatedAt": "1798408574",
-  "Version": "1798408574",
+  "UpdatedAt": "1798434095",
+  "Version": "1798434095",
   "extra": {
     "fatal_item_ids": [],
-    "logid": "2026122721561450FE225AB2D26E141400",
-    "now": 1798408574000
+    "logid": "2026122805033963CCE3D6C50B3615C0C8",
+    "now": 1798434219000
   },
   "log_pb": {
-    "impr_id": "2026122721561450FE225AB2D26E141400"
+    "impr_id": "2026122805033963CCE3D6C50B3615C0C8"
   },
   "status_code": 0,
   "status_msg": ""
