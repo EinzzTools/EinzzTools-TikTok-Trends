@@ -1,0 +1,801 @@
+{
+  "Cursor": 15,
+  "HasMore": true,
+  "Total": 15,
+  "TrendingTopics": [
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2pqaVwBKpiai5EEAYAqIImxI4B3yhAzjCSP~tplv-tiktokx-origin.image?dr=10402&refresh_token=f1c34324&x-expires=1799110800&x-signature=5CF98eCaQLdwpX0zc1FxPn9M2xM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2pqaVwBKpiai5EEAYAqIImxI4B3yhAzjCSP~tplv-tiktokx-origin.image?dr=10402&refresh_token=982e1cd6&x-expires=1799110800&x-signature=5Jnd%2B119Bpg5cLEFN0KwqNlkMJo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2pqaVwBKpiai5EEAYAqIImxI4B3yhAzjCSP~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=2b66ba8d&x-expires=1799110800&x-signature=ove5hQddu9YdMX7M%2FwBAkCmHN7c%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "42051f1890e2504a85952248927897ea",
+      "Play": "50350667",
+      "Rank": 0,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798408734",
+          "Value": "446310"
+        },
+        {
+          "Timestamp": "1798417812",
+          "Value": "7112495"
+        },
+        {
+          "Timestamp": "1798426890",
+          "Value": "10866174"
+        },
+        {
+          "Timestamp": "1798435969",
+          "Value": "12773257"
+        },
+        {
+          "Timestamp": "1798445050",
+          "Value": "17534583"
+        },
+        {
+          "Timestamp": "1798454134",
+          "Value": "23325341"
+        },
+        {
+          "Timestamp": "1798463219",
+          "Value": "29180934"
+        },
+        {
+          "Timestamp": "1798472332",
+          "Value": "33694558"
+        },
+        {
+          "Timestamp": "1798481419",
+          "Value": "42625489"
+        },
+        {
+          "Timestamp": "1798490514",
+          "Value": "47879411"
+        },
+        {
+          "Timestamp": "1798499601",
+          "Value": "50350667"
+        }
+      ],
+      "Title": "BTS Bawakan ON Di Konser Jakarta"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oU0A8AYhAJfIVo4WjPOCDrwpCEQfQFFhUJXYfD~tplv-tiktokx-origin.image?dr=10402&refresh_token=7e4b64ed&x-expires=1799110800&x-signature=3dY2UCNPRf0KOrjN88aINTL7p8M%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oU0A8AYhAJfIVo4WjPOCDrwpCEQfQFFhUJXYfD~tplv-tiktokx-origin.image?dr=10402&refresh_token=ae729087&x-expires=1799110800&x-signature=GyBHC5p2Hx%2FLb%2BfkIZ763Z4rb1w%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oU0A8AYhAJfIVo4WjPOCDrwpCEQfQFFhUJXYfD~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=95f7c517&x-expires=1799110800&x-signature=muIyrZFCVuLheHoC67fbWpPtcwo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "66db38e062495899b231fd3d6e85e694",
+      "Play": "47650972",
+      "Rank": 1,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798466283",
+          "Value": "3385608"
+        },
+        {
+          "Timestamp": "1798468851",
+          "Value": "30100489"
+        },
+        {
+          "Timestamp": "1798471420",
+          "Value": "34478055"
+        },
+        {
+          "Timestamp": "1798473989",
+          "Value": "35965271"
+        },
+        {
+          "Timestamp": "1798476557",
+          "Value": "36529538"
+        },
+        {
+          "Timestamp": "1798479126",
+          "Value": "43855210"
+        },
+        {
+          "Timestamp": "1798481694",
+          "Value": "44640993"
+        },
+        {
+          "Timestamp": "1798484263",
+          "Value": "45025501"
+        },
+        {
+          "Timestamp": "1798486832",
+          "Value": "45664646"
+        },
+        {
+          "Timestamp": "1798489401",
+          "Value": "45939670"
+        },
+        {
+          "Timestamp": "1798491970",
+          "Value": "46076249"
+        },
+        {
+          "Timestamp": "1798494538",
+          "Value": "46439471"
+        },
+        {
+          "Timestamp": "1798497107",
+          "Value": "46682579"
+        },
+        {
+          "Timestamp": "1798499676",
+          "Value": "47650972"
+        }
+      ],
+      "Title": "Polri-BNN Tangkap Ledi, 30 Orang Diamankan"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.image?dr=10402&refresh_token=0ed3c688&x-expires=1799110800&x-signature=K102I5BhzGhmsh7SF%2Bc4y%2BQVsf8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.image?dr=10402&refresh_token=21f6e52d&x-expires=1799110800&x-signature=Yio3pqoRCQQv7GW96%2BzolzGgWos%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=3ccbc227&x-expires=1799110800&x-signature=CfplDCJFoDwK73CzeUr9sp6RaI0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "d5746bd10540564980bee15aad3847f8",
+      "Play": "44094284",
+      "Rank": 2,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798369268",
+          "Value": "37488188"
+        },
+        {
+          "Timestamp": "1798383845",
+          "Value": "37774123"
+        },
+        {
+          "Timestamp": "1798398422",
+          "Value": "40030901"
+        },
+        {
+          "Timestamp": "1798413105",
+          "Value": "40981114"
+        },
+        {
+          "Timestamp": "1798427682",
+          "Value": "41148715"
+        },
+        {
+          "Timestamp": "1798442258",
+          "Value": "42131431"
+        },
+        {
+          "Timestamp": "1798456834",
+          "Value": "42267574"
+        },
+        {
+          "Timestamp": "1798471411",
+          "Value": "43496814"
+        },
+        {
+          "Timestamp": "1798485991",
+          "Value": "43629326"
+        },
+        {
+          "Timestamp": "1798500567",
+          "Value": "44094284"
+        }
+      ],
+      "Title": "Dinsos Jambi Amankan Bocah Y"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.image?dr=10402&refresh_token=664afda4&x-expires=1799110800&x-signature=uWUHgNn%2BQmm5WxAyIJWflbzuyVM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.image?dr=10402&refresh_token=f69ce07c&x-expires=1799110800&x-signature=SzVQdYHvVDILbmVQl%2BMArsXoE2Q%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=b802310d&x-expires=1799110800&x-signature=qkwFjeSXPpzyYCJGPJ9ojWETA7s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "a1cefe78c5b853b4a262ccb6f5d8efc7",
+      "Play": "42087847",
+      "Rank": 3,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798479079",
+          "Value": "13253164"
+        },
+        {
+          "Timestamp": "1798481446",
+          "Value": "32129060"
+        },
+        {
+          "Timestamp": "1798483812",
+          "Value": "36634505"
+        },
+        {
+          "Timestamp": "1798486177",
+          "Value": "39866992"
+        },
+        {
+          "Timestamp": "1798488543",
+          "Value": "40263838"
+        },
+        {
+          "Timestamp": "1798490909",
+          "Value": "40418136"
+        },
+        {
+          "Timestamp": "1798493276",
+          "Value": "40525859"
+        },
+        {
+          "Timestamp": "1798495642",
+          "Value": "41046407"
+        },
+        {
+          "Timestamp": "1798498008",
+          "Value": "41321566"
+        },
+        {
+          "Timestamp": "1798500374",
+          "Value": "42087847"
+        }
+      ],
+      "Title": "Polri Tangkap 30 Orang Terkait Narkoba Ledi"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okjZcDB5AmrQsEkWkfoFEntUQCzfKnaTcADeIZ~tplv-tiktokx-origin.image?dr=10402&refresh_token=d08e1842&x-expires=1799110800&x-signature=TlA5tom41f3MX8q0f2SBc2%2BcjJM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okjZcDB5AmrQsEkWkfoFEntUQCzfKnaTcADeIZ~tplv-tiktokx-origin.image?dr=10402&refresh_token=4d53dc0e&x-expires=1799110800&x-signature=Oooyx8Z%2BCFlg6Yoq9xgNoqpERGs%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/okjZcDB5AmrQsEkWkfoFEntUQCzfKnaTcADeIZ~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=d0eae740&x-expires=1799110800&x-signature=NYdy1xeXriWON2JMADZa2XR7jkw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "b3b8ac61aafe53dd8b899aa1b9a9f00f",
+      "Play": "32428696",
+      "Rank": 4,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798490283",
+          "Value": "32065333"
+        },
+        {
+          "Timestamp": "1798492870",
+          "Value": "32297588"
+        },
+        {
+          "Timestamp": "1798495457",
+          "Value": "32331583"
+        },
+        {
+          "Timestamp": "1798498044",
+          "Value": "32390475"
+        },
+        {
+          "Timestamp": "1798500631",
+          "Value": "32428696"
+        }
+      ],
+      "Title": "OPPO Jual Reno17 5G Mulai Rp12.999"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.image?dr=10402&refresh_token=0ed3c688&x-expires=1799110800&x-signature=K102I5BhzGhmsh7SF%2Bc4y%2BQVsf8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.image?dr=10402&refresh_token=21f6e52d&x-expires=1799110800&x-signature=Yio3pqoRCQQv7GW96%2BzolzGgWos%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/og7tadDiAPf2BIbEmAiaCAgBwEqIXAQ3v0yXpw~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=3ccbc227&x-expires=1799110800&x-signature=CfplDCJFoDwK73CzeUr9sp6RaI0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "b613b27d13595ade936d0b0f05220b6c",
+      "Play": "30258545",
+      "Rank": 5,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798482609",
+          "Value": "26095699"
+        },
+        {
+          "Timestamp": "1798485128",
+          "Value": "29904340"
+        },
+        {
+          "Timestamp": "1798487647",
+          "Value": "29905631"
+        },
+        {
+          "Timestamp": "1798490166",
+          "Value": "29906556"
+        },
+        {
+          "Timestamp": "1798492685",
+          "Value": "30222665"
+        },
+        {
+          "Timestamp": "1798495204",
+          "Value": "30239497"
+        },
+        {
+          "Timestamp": "1798497723",
+          "Value": "30247734"
+        },
+        {
+          "Timestamp": "1798500242",
+          "Value": "30258545"
+        }
+      ],
+      "Title": "Dinsos Jambi Amankan Bocah Minta Uang Paksa"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.image?dr=10402&refresh_token=664afda4&x-expires=1799110800&x-signature=uWUHgNn%2BQmm5WxAyIJWflbzuyVM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.image?dr=10402&refresh_token=f69ce07c&x-expires=1799110800&x-signature=SzVQdYHvVDILbmVQl%2BMArsXoE2Q%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYqAma9AEILBwT8OBcJIAHfiCLAixFi1wExI58~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=b802310d&x-expires=1799110800&x-signature=qkwFjeSXPpzyYCJGPJ9ojWETA7s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "ff387af30bd45256b5a930dcea4bc56f",
+      "Play": "29392690",
+      "Rank": 6,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798490508",
+          "Value": "18502669"
+        },
+        {
+          "Timestamp": "1798492364",
+          "Value": "18560475"
+        },
+        {
+          "Timestamp": "1798494220",
+          "Value": "28186427"
+        },
+        {
+          "Timestamp": "1798496077",
+          "Value": "28651058"
+        },
+        {
+          "Timestamp": "1798497933",
+          "Value": "28880322"
+        },
+        {
+          "Timestamp": "1798499789",
+          "Value": "29392690"
+        }
+      ],
+      "Title": "Polisi Gerebek Rumah Ledi, Tangkap 30"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQwAAIy4PAGAAAiBibHEBlYUYEBaBnEMB0goA~tplv-tiktokx-origin.image?dr=10402&refresh_token=3795027a&x-expires=1799110800&x-signature=ML1Y5deXRMT8jfoXgWPp96y0UBI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQwAAIy4PAGAAAiBibHEBlYUYEBaBnEMB0goA~tplv-tiktokx-origin.image?dr=10402&refresh_token=cc0a7acb&x-expires=1799110800&x-signature=%2B7Z3RMsTfhZHy5iEP0D33vZSMdU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQwAAIy4PAGAAAiBibHEBlYUYEBaBnEMB0goA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=74cdfcf1&x-expires=1799110800&x-signature=S7kO%2Fxl%2FTyFCWyEMdHwl5LEBe%2Fk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "2f17c1713fcb500aa1697f1e7ae8a2fa",
+      "Play": "26782599",
+      "Rank": 7,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798344132",
+          "Value": "18761055"
+        },
+        {
+          "Timestamp": "1798361570",
+          "Value": "19594221"
+        },
+        {
+          "Timestamp": "1798379006",
+          "Value": "21190152"
+        },
+        {
+          "Timestamp": "1798396444",
+          "Value": "22200921"
+        },
+        {
+          "Timestamp": "1798413881",
+          "Value": "24102713"
+        },
+        {
+          "Timestamp": "1798431318",
+          "Value": "24522031"
+        },
+        {
+          "Timestamp": "1798448756",
+          "Value": "25203553"
+        },
+        {
+          "Timestamp": "1798466196",
+          "Value": "25660669"
+        },
+        {
+          "Timestamp": "1798483634",
+          "Value": "26302970"
+        },
+        {
+          "Timestamp": "1798501072",
+          "Value": "26877239"
+        }
+      ],
+      "Title": "Robert Downey Jr. Kembali Jadi Doom"
+    },
+    {
+      "CoverOrigin": [
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oo5flFY5Ak4RNDkeIiVBjMtvwBEEMrupgAByIE~tplv-tiktokx-origin.image?dr=10402&refresh_token=d5939234&x-expires=1799110800&x-signature=IlyyDsJOIiD1V6Yd5XaDSXRLm1g%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oo5flFY5Ak4RNDkeIiVBjMtvwBEEMrupgAByIE~tplv-tiktokx-origin.image?dr=10402&refresh_token=d6df3721&x-expires=1799110800&x-signature=U%2BJjFfALeaaKTp9Yfi4bbLduYoI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oo5flFY5Ak4RNDkeIiVBjMtvwBEEMrupgAByIE~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=3d3f401d&x-expires=1799110800&x-signature=HeWcXQpkYQ55LgGbVkcW%2FnJ5NaM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "3955614a637d5fe484dabcb375de31de",
+      "Play": "22880114",
+      "Rank": 8,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798474899",
+          "Value": "277988"
+        },
+        {
+          "Timestamp": "1798476882",
+          "Value": "515451"
+        },
+        {
+          "Timestamp": "1798478864",
+          "Value": "3441463"
+        },
+        {
+          "Timestamp": "1798480846",
+          "Value": "8488976"
+        },
+        {
+          "Timestamp": "1798482828",
+          "Value": "15336569"
+        },
+        {
+          "Timestamp": "1798484811",
+          "Value": "18056467"
+        },
+        {
+          "Timestamp": "1798486793",
+          "Value": "19572603"
+        },
+        {
+          "Timestamp": "1798488775",
+          "Value": "19947291"
+        },
+        {
+          "Timestamp": "1798490757",
+          "Value": "19953397"
+        },
+        {
+          "Timestamp": "1798492740",
+          "Value": "20023395"
+        },
+        {
+          "Timestamp": "1798494722",
+          "Value": "20603785"
+        },
+        {
+          "Timestamp": "1798496704",
+          "Value": "21359795"
+        },
+        {
+          "Timestamp": "1798498686",
+          "Value": "22754008"
+        },
+        {
+          "Timestamp": "1798500668",
+          "Value": "22880114"
+        }
+      ],
+      "Title": "Terikat Janji Tamat 28 Desember 2026"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/owerIEdz6lLhBAkZffErQnydAAL0DWAXWHG4AI~tplv-tiktokx-origin.image?dr=10402&refresh_token=b914da65&x-expires=1799110800&x-signature=8NWl1QloT%2F%2BXuBGayhsmH7SQd2k%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/owerIEdz6lLhBAkZffErQnydAAL0DWAXWHG4AI~tplv-tiktokx-origin.image?dr=10402&refresh_token=6ee91482&x-expires=1799110800&x-signature=7QP%2BsS8EGjU9fWYqesFsIGw%2B8oQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/owerIEdz6lLhBAkZffErQnydAAL0DWAXWHG4AI~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=2a2c8c49&x-expires=1799110800&x-signature=l7yV7wk6ZJQyNmX%2FwxEAqzaDANY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "5508e8a317cf53e4b223e7edd984aa83",
+      "Play": "21137416",
+      "Rank": 9,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798342426",
+          "Value": "16105180"
+        },
+        {
+          "Timestamp": "1798360037",
+          "Value": "16857875"
+        },
+        {
+          "Timestamp": "1798377648",
+          "Value": "17365715"
+        },
+        {
+          "Timestamp": "1798395259",
+          "Value": "18595447"
+        },
+        {
+          "Timestamp": "1798412980",
+          "Value": "19174707"
+        },
+        {
+          "Timestamp": "1798430592",
+          "Value": "20070419"
+        },
+        {
+          "Timestamp": "1798448203",
+          "Value": "20438184"
+        },
+        {
+          "Timestamp": "1798465815",
+          "Value": "20753600"
+        },
+        {
+          "Timestamp": "1798483451",
+          "Value": "20979125"
+        },
+        {
+          "Timestamp": "1798501063",
+          "Value": "21138186"
+        }
+      ],
+      "Title": "Sumur Bor Berapi Bangkalan Ditutup"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMIQoVCreMkduFRFjsBDzgACU0BfAdDAZQAjEj~tplv-tiktokx-origin.image?dr=10402&refresh_token=b1d44727&x-expires=1799110800&x-signature=qg7eKuIcnwbQgyVO%2F3KSvlzmg0M%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMIQoVCreMkduFRFjsBDzgACU0BfAdDAZQAjEj~tplv-tiktokx-origin.image?dr=10402&refresh_token=f40d3e93&x-expires=1799110800&x-signature=HJeC6gRtiTC7%2FPrd43kx%2Bn4uEp0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMIQoVCreMkduFRFjsBDzgACU0BfAdDAZQAjEj~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=d4b675c1&x-expires=1799110800&x-signature=XRYKbRmULK0z0HkRp%2BliO%2F37RP0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "d4404a7ff26f501a86ad77e4a9a7b7d8",
+      "Play": "17144248",
+      "Rank": 10,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798480807",
+          "Value": "714518"
+        },
+        {
+          "Timestamp": "1798483196",
+          "Value": "11607999"
+        },
+        {
+          "Timestamp": "1798485586",
+          "Value": "15299701"
+        },
+        {
+          "Timestamp": "1798487975",
+          "Value": "15567733"
+        },
+        {
+          "Timestamp": "1798490364",
+          "Value": "15702252"
+        },
+        {
+          "Timestamp": "1798492753",
+          "Value": "15771309"
+        },
+        {
+          "Timestamp": "1798495143",
+          "Value": "16212736"
+        },
+        {
+          "Timestamp": "1798497532",
+          "Value": "16710883"
+        },
+        {
+          "Timestamp": "1798499921",
+          "Value": "17144248"
+        }
+      ],
+      "Title": "Pria Diduga Mahasiswa UNS Bercanda Soal Anak"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/osAAwLoRaYq0GYaAreYEMgELA4IIDAAIDWyfEe~tplv-tiktokx-origin.image?dr=10402&refresh_token=4b67c64e&x-expires=1799110800&x-signature=nedOxR%2FJvTzgVhdtgaJzLzrq004%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/osAAwLoRaYq0GYaAreYEMgELA4IIDAAIDWyfEe~tplv-tiktokx-origin.image?dr=10402&refresh_token=29e49d34&x-expires=1799110800&x-signature=ht7b0AQk6uyk3tePrFnVkkuehUg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/osAAwLoRaYq0GYaAreYEMgELA4IIDAAIDWyfEe~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=8c2b560e&x-expires=1799110800&x-signature=w3DrByEO%2BV8naBraTIumz5v%2FrGw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "3d80643ba4f355eebbd5d4bf7ef5e6b4",
+      "Play": "11433807",
+      "Rank": 11,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798339942",
+          "Value": "5514358"
+        },
+        {
+          "Timestamp": "1798357789",
+          "Value": "6926409"
+        },
+        {
+          "Timestamp": "1798375636",
+          "Value": "7660376"
+        },
+        {
+          "Timestamp": "1798393484",
+          "Value": "8826820"
+        },
+        {
+          "Timestamp": "1798411344",
+          "Value": "9237351"
+        },
+        {
+          "Timestamp": "1798429191",
+          "Value": "9790585"
+        },
+        {
+          "Timestamp": "1798447038",
+          "Value": "10319224"
+        },
+        {
+          "Timestamp": "1798464885",
+          "Value": "10908265"
+        },
+        {
+          "Timestamp": "1798482732",
+          "Value": "11255791"
+        },
+        {
+          "Timestamp": "1798500579",
+          "Value": "11433807"
+        }
+      ],
+      "Title": "Kembang Api Menyala Di Konser BTS"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2flFa4A7PRZDm0IfVBiUhA8DEEMrbUgDByIg~tplv-tiktokx-origin.image?dr=10402&refresh_token=4344e06b&x-expires=1799110800&x-signature=qlxo2%2FkB7goor9vwA8ouz1tojU4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2flFa4A7PRZDm0IfVBiUhA8DEEMrbUgDByIg~tplv-tiktokx-origin.image?dr=10402&refresh_token=d21cbca2&x-expires=1799110800&x-signature=k45ZJVulvNhFfjshHRJTBcGjZq4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oM2flFa4A7PRZDm0IfVBiUhA8DEEMrbUgDByIg~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=54280c29&x-expires=1799110800&x-signature=u6JO%2FKIjzxLkiveS%2Bj1Li90F4JU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "68a25692e987545ba05163cfff6b8132",
+      "Play": "10650329",
+      "Rank": 12,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798482385",
+          "Value": "1767189"
+        },
+        {
+          "Timestamp": "1798484208",
+          "Value": "7665584"
+        },
+        {
+          "Timestamp": "1798486032",
+          "Value": "7752526"
+        },
+        {
+          "Timestamp": "1798487856",
+          "Value": "7801456"
+        },
+        {
+          "Timestamp": "1798489679",
+          "Value": "7844895"
+        },
+        {
+          "Timestamp": "1798491503",
+          "Value": "7865822"
+        },
+        {
+          "Timestamp": "1798493327",
+          "Value": "7912844"
+        },
+        {
+          "Timestamp": "1798495150",
+          "Value": "7980211"
+        },
+        {
+          "Timestamp": "1798496974",
+          "Value": "8956398"
+        },
+        {
+          "Timestamp": "1798498798",
+          "Value": "10541359"
+        },
+        {
+          "Timestamp": "1798500622",
+          "Value": "10650329"
+        }
+      ],
+      "Title": "ARMY Bagi Freebies Di Konser Arirang"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooqmBf3NCi1OIRNnBA1wiBjyEBIRAA1nAAtAGp~tplv-tiktokx-origin.image?dr=10402&refresh_token=9fd4513a&x-expires=1799110800&x-signature=6DNQ4wp0bGjObS3RBaza%2FG3JqDU%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooqmBf3NCi1OIRNnBA1wiBjyEBIRAA1nAAtAGp~tplv-tiktokx-origin.image?dr=10402&refresh_token=4468432c&x-expires=1799110800&x-signature=EdyzO0n5hX%2FBGN039uq2kWlVXfw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooqmBf3NCi1OIRNnBA1wiBjyEBIRAA1nAAtAGp~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=2b2362b8&x-expires=1799110800&x-signature=un0DQmcajoRQuhcr41vrCWRzIEY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "7d61b55182ec5ab784e1b64737bf99c6",
+      "Play": "9628106",
+      "Rank": 13,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798494904",
+          "Value": "7219907"
+        },
+        {
+          "Timestamp": "1798496911",
+          "Value": "9104455"
+        },
+        {
+          "Timestamp": "1798498917",
+          "Value": "9323907"
+        },
+        {
+          "Timestamp": "1798500924",
+          "Value": "9628106"
+        }
+      ],
+      "Title": "Istri Ledi Unggah Video Sebelum Ditangkap"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIfE4eJ53AZrGdAgABpIA3E4KDXLQjfaWvXwAC~tplv-tiktokx-origin.image?dr=10402&refresh_token=a1b66871&x-expires=1799110800&x-signature=P%2Bxh0FHVcM9Wg9LHs82DYcCEFT8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIfE4eJ53AZrGdAgABpIA3E4KDXLQjfaWvXwAC~tplv-tiktokx-origin.image?dr=10402&refresh_token=19a0307c&x-expires=1799110800&x-signature=PZT%2BJLrkG5vKm5%2BSdc2dM3UTyY8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIfE4eJ53AZrGdAgABpIA3E4KDXLQjfaWvXwAC~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=d9c2bf3f&x-expires=1799110800&x-signature=q60VyfVRSrs7vp2v8825mY2cvk4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "62e661d0872251c18743a18495b69104",
+      "Play": "9406956",
+      "Rank": 14,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798452265",
+          "Value": "8528930"
+        },
+        {
+          "Timestamp": "1798456981",
+          "Value": "8720395"
+        },
+        {
+          "Timestamp": "1798461698",
+          "Value": "9213998"
+        },
+        {
+          "Timestamp": "1798466415",
+          "Value": "9215843"
+        },
+        {
+          "Timestamp": "1798471133",
+          "Value": "9216348"
+        },
+        {
+          "Timestamp": "1798475850",
+          "Value": "9340788"
+        },
+        {
+          "Timestamp": "1798480566",
+          "Value": "9341870"
+        },
+        {
+          "Timestamp": "1798485283",
+          "Value": "9341877"
+        },
+        {
+          "Timestamp": "1798490000",
+          "Value": "9341886"
+        },
+        {
+          "Timestamp": "1798494716",
+          "Value": "9406943"
+        },
+        {
+          "Timestamp": "1798499434",
+          "Value": "9406956"
+        }
+      ],
+      "Title": "Terios Diduga Mengantuk Tabrak Motor"
+    }
+  ],
+  "UpdatedAt": "1798507947",
+  "Version": "1798507947",
+  "extra": {
+    "fatal_item_ids": [],
+    "logid": "2026122901322708DC86F4BD25ADFFCD38",
+    "now": 1798507947000
+  },
+  "log_pb": {
+    "impr_id": "2026122901322708DC86F4BD25ADFFCD38"
+  },
+  "status_code": 0,
+  "status_msg": ""
+}
