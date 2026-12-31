@@ -1,0 +1,825 @@
+{
+  "Cursor": 15,
+  "HasMore": true,
+  "Total": 15,
+  "TrendingTopics": [
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0hYIt61AeeGAEe9sAIATDLKRsG1wDeDJtAOGA~tplv-tiktokx-origin.image?dr=10402&refresh_token=0f02200c&x-expires=1799362800&x-signature=JcDM1jbFko5idoRndIJVaVlm9vo%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0hYIt61AeeGAEe9sAIATDLKRsG1wDeDJtAOGA~tplv-tiktokx-origin.image?dr=10402&refresh_token=fbba4eca&x-expires=1799362800&x-signature=9fzx14QJHw7Gy7rEb1c2dW64DPA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o0hYIt61AeeGAEe9sAIATDLKRsG1wDeDJtAOGA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=0230391a&x-expires=1799362800&x-signature=FVFVo4bHtrmCyUOpCYtqZk8K%2FZM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "03b22a08991b52d592611d1b328cb12f",
+      "Play": "292167820",
+      "Rank": 0,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798600101",
+          "Value": "18935831"
+        },
+        {
+          "Timestamp": "1798616813",
+          "Value": "38102924"
+        },
+        {
+          "Timestamp": "1798633526",
+          "Value": "59647194"
+        },
+        {
+          "Timestamp": "1798650252",
+          "Value": "126247346"
+        },
+        {
+          "Timestamp": "1798666985",
+          "Value": "185321514"
+        },
+        {
+          "Timestamp": "1798683717",
+          "Value": "220538131"
+        },
+        {
+          "Timestamp": "1798700451",
+          "Value": "253768430"
+        },
+        {
+          "Timestamp": "1798717187",
+          "Value": "263993904"
+        },
+        {
+          "Timestamp": "1798733927",
+          "Value": "279077186"
+        },
+        {
+          "Timestamp": "1798750672",
+          "Value": "292167820"
+        }
+      ],
+      "Title": "Diógenes do Santos desaparece em Búzios"
+    },
+    {
+      "CoverOrigin": [
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.image?dr=10402&refresh_token=94f008c2&x-expires=1799362800&x-signature=o0xDK2YcqQjx%2FZ6FJWfw7ZdjJng%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.image?dr=10402&refresh_token=468abf50&x-expires=1799362800&x-signature=Vbf4vFCFyRIlDjRLfw1p9r5jRL8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=1d485bbe&x-expires=1799362800&x-signature=9wzLEhckpC5X25ryeD1nAxGtt5Y%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "9a7afe1aa4b45c72b1950f779d4260f1",
+      "Play": "133159262",
+      "Rank": 1,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798583861",
+          "Value": "94573498"
+        },
+        {
+          "Timestamp": "1798602521",
+          "Value": "104009635"
+        },
+        {
+          "Timestamp": "1798621182",
+          "Value": "109647556"
+        },
+        {
+          "Timestamp": "1798639846",
+          "Value": "114697259"
+        },
+        {
+          "Timestamp": "1798658511",
+          "Value": "120130604"
+        },
+        {
+          "Timestamp": "1798677173",
+          "Value": "125546890"
+        },
+        {
+          "Timestamp": "1798695838",
+          "Value": "127619540"
+        },
+        {
+          "Timestamp": "1798714501",
+          "Value": "131315086"
+        },
+        {
+          "Timestamp": "1798733170",
+          "Value": "132426493"
+        },
+        {
+          "Timestamp": "1798751836",
+          "Value": "133159262"
+        }
+      ],
+      "Title": "Ronaldo Recebe Prêmio The Greatest"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.image?dr=10402&refresh_token=468abf50&x-expires=1799362800&x-signature=Vbf4vFCFyRIlDjRLfw1p9r5jRL8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.image?dr=10402&refresh_token=94f008c2&x-expires=1799362800&x-signature=o0xDK2YcqQjx%2FZ6FJWfw7ZdjJng%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQA5kpRmDIAQeyyEAIFAcyRElCfIrABEENgdEM~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=af343df4&x-expires=1799362800&x-signature=vHONmXyzdri60JuDxSSHFuMAx0s%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "8601a592eeb55eb7a3d8ea66a6c88e75",
+      "Play": "60832194",
+      "Rank": 2,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798587624",
+          "Value": "52595188"
+        },
+        {
+          "Timestamp": "1798605657",
+          "Value": "54002682"
+        },
+        {
+          "Timestamp": "1798623688",
+          "Value": "55476987"
+        },
+        {
+          "Timestamp": "1798641722",
+          "Value": "56974566"
+        },
+        {
+          "Timestamp": "1798659755",
+          "Value": "57704729"
+        },
+        {
+          "Timestamp": "1798677787",
+          "Value": "59214043"
+        },
+        {
+          "Timestamp": "1798695819",
+          "Value": "59346585"
+        },
+        {
+          "Timestamp": "1798713852",
+          "Value": "60303627"
+        },
+        {
+          "Timestamp": "1798731885",
+          "Value": "60817120"
+        },
+        {
+          "Timestamp": "1798749917",
+          "Value": "60832194"
+        }
+      ],
+      "Title": "Mbappé e Ronaldo fazem entrevista conjunta"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMA5BECrUEbCKR2IA41fBFANgDSneQIxtVMs0g~tplv-tiktokx-origin.image?dr=10402&refresh_token=509a9d8c&x-expires=1799362800&x-signature=241XshS92pmLFADn2BOQD6jUDmA%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMA5BECrUEbCKR2IA41fBFANgDSneQIxtVMs0g~tplv-tiktokx-origin.image?dr=10402&refresh_token=4beff25b&x-expires=1799362800&x-signature=LY2H0i2PkJQFojnqDP4XYl2a%2Bzw%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMA5BECrUEbCKR2IA41fBFANgDSneQIxtVMs0g~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=43074923&x-expires=1799362800&x-signature=oo5RBwb2uBjfk%2F1Jc6cUxFH8uwg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "f191b35d393558c9a615a574120c2fc4",
+      "Play": "42473663",
+      "Rank": 3,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798616070",
+          "Value": "2222204"
+        },
+        {
+          "Timestamp": "1798632987",
+          "Value": "4488734"
+        },
+        {
+          "Timestamp": "1798649905",
+          "Value": "14772365"
+        },
+        {
+          "Timestamp": "1798666824",
+          "Value": "20968940"
+        },
+        {
+          "Timestamp": "1798683744",
+          "Value": "26027437"
+        },
+        {
+          "Timestamp": "1798700664",
+          "Value": "32095379"
+        },
+        {
+          "Timestamp": "1798717584",
+          "Value": "33998200"
+        },
+        {
+          "Timestamp": "1798734505",
+          "Value": "38981213"
+        },
+        {
+          "Timestamp": "1798751425",
+          "Value": "42473663"
+        }
+      ],
+      "Title": "Esposa De Diógenes É Resgatada"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oUAAcLbzIEE1aviNA4aiByBkKoiggAzdqA6Ao~tplv-tiktokx-origin.image?dr=10402&refresh_token=64f2a136&x-expires=1799362800&x-signature=HB7f2OBd1dpM7KnjpEMALGmGjpc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oUAAcLbzIEE1aviNA4aiByBkKoiggAzdqA6Ao~tplv-tiktokx-origin.image?dr=10402&refresh_token=a42134b5&x-expires=1799362800&x-signature=Q03gGRj%2FkVKRjpb%2BPh5EO7YLtTg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oUAAcLbzIEE1aviNA4aiByBkKoiggAzdqA6Ao~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=1fe0f622&x-expires=1799362800&x-signature=8CT76xBvCeW44FWj7S8OTnpyGeg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "ed2057c3ac445003b925bd751a405c68",
+      "Play": "21430895",
+      "Rank": 4,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798587190",
+          "Value": "13300743"
+        },
+        {
+          "Timestamp": "1798605311",
+          "Value": "14966690"
+        },
+        {
+          "Timestamp": "1798623411",
+          "Value": "15611321"
+        },
+        {
+          "Timestamp": "1798641511",
+          "Value": "18746217"
+        },
+        {
+          "Timestamp": "1798659612",
+          "Value": "19612709"
+        },
+        {
+          "Timestamp": "1798677713",
+          "Value": "20304608"
+        },
+        {
+          "Timestamp": "1798695813",
+          "Value": "20743885"
+        },
+        {
+          "Timestamp": "1798713914",
+          "Value": "21065940"
+        },
+        {
+          "Timestamp": "1798732014",
+          "Value": "21303911"
+        },
+        {
+          "Timestamp": "1798750114",
+          "Value": "21430895"
+        }
+      ],
+      "Title": "Ronaldo Afasta Vitinha Na Foto"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogrHQMUVACMruBDxBAgFqMfFIfakrzECnAXwlA~tplv-tiktokx-origin.image?dr=10402&refresh_token=f44b4e69&x-expires=1799362800&x-signature=GBGtBzggy%2FyFkbWd%2FLxCsyJC8Ow%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogrHQMUVACMruBDxBAgFqMfFIfakrzECnAXwlA~tplv-tiktokx-origin.image?dr=10402&refresh_token=78d20ec9&x-expires=1799362800&x-signature=1HCizhNgZbmwWnWUYfU6SeYU6JE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ogrHQMUVACMruBDxBAgFqMfFIfakrzECnAXwlA~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=58d37819&x-expires=1799362800&x-signature=kAWdFQo5rU%2FWwdyoOnIJ6adZf4o%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "9c511aa7e2b758b99a6b30c1f3d8f1db",
+      "Play": "18303913",
+      "Rank": 5,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798579923",
+          "Value": "12729060"
+        },
+        {
+          "Timestamp": "1798598923",
+          "Value": "14082599"
+        },
+        {
+          "Timestamp": "1798617923",
+          "Value": "14716938"
+        },
+        {
+          "Timestamp": "1798636923",
+          "Value": "15165125"
+        },
+        {
+          "Timestamp": "1798655924",
+          "Value": "16124852"
+        },
+        {
+          "Timestamp": "1798674924",
+          "Value": "17019618"
+        },
+        {
+          "Timestamp": "1798693923",
+          "Value": "17649752"
+        },
+        {
+          "Timestamp": "1798712923",
+          "Value": "17965731"
+        },
+        {
+          "Timestamp": "1798731922",
+          "Value": "18153398"
+        },
+        {
+          "Timestamp": "1798750922",
+          "Value": "18303913"
+        }
+      ],
+      "Title": "Corretor Descola De Toboágua No Beach Park"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oE2MCxAbEirqkLAAMg1BpBRBlI3RKXAfwAqiAK~tplv-tiktokx-origin.image?dr=10402&refresh_token=5ba89e12&x-expires=1799362800&x-signature=Rs%2BkV6hu89cl609a3tBt%2Ft8S1BQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oE2MCxAbEirqkLAAMg1BpBRBlI3RKXAfwAqiAK~tplv-tiktokx-origin.image?dr=10402&refresh_token=d329dc99&x-expires=1799362800&x-signature=28HSHu67ZY29Z0V3MVCfHawzCFY%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oE2MCxAbEirqkLAAMg1BpBRBlI3RKXAfwAqiAK~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=eb8e04ea&x-expires=1799362800&x-signature=KiRxbQPZgoSazG0sYeQoazCOix4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "1de2875b4db85ef8961b1e846733ddd3",
+      "Play": "14157599",
+      "Rank": 6,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798592272",
+          "Value": "13893501"
+        },
+        {
+          "Timestamp": "1798609910",
+          "Value": "13929867"
+        },
+        {
+          "Timestamp": "1798627536",
+          "Value": "13984123"
+        },
+        {
+          "Timestamp": "1798645162",
+          "Value": "14008752"
+        },
+        {
+          "Timestamp": "1798662788",
+          "Value": "14042026"
+        },
+        {
+          "Timestamp": "1798680414",
+          "Value": "14057003"
+        },
+        {
+          "Timestamp": "1798698040",
+          "Value": "14093262"
+        },
+        {
+          "Timestamp": "1798715666",
+          "Value": "14111979"
+        },
+        {
+          "Timestamp": "1798733292",
+          "Value": "14124263"
+        },
+        {
+          "Timestamp": "1798750919",
+          "Value": "14157599"
+        }
+      ],
+      "Title": "Jovem morre ao cair de viaduto em SP"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/og1A4WAqiAHAWA2zBYhJalhiEAUA1DVbPnIAl~tplv-tiktokx-origin.image?dr=10402&refresh_token=28fd9b1a&x-expires=1799362800&x-signature=tcO8jUiGjTTdA82lNvt4VPJxrI4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/og1A4WAqiAHAWA2zBYhJalhiEAUA1DVbPnIAl~tplv-tiktokx-origin.image?dr=10402&refresh_token=2083832d&x-expires=1799362800&x-signature=IMp1BJuKngTVjKZUeHUwmyGgZVI%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/og1A4WAqiAHAWA2zBYhJalhiEAUA1DVbPnIAl~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=4761b9df&x-expires=1799362800&x-signature=8iAO6ZMMP7f0e4xzt5xC28fEIpE%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "f3675eda2cbb503894e4f2e1c8e4c28e",
+      "Play": "13380692",
+      "Rank": 7,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798672204",
+          "Value": "2474758"
+        },
+        {
+          "Timestamp": "1798681077",
+          "Value": "7103281"
+        },
+        {
+          "Timestamp": "1798689950",
+          "Value": "9974155"
+        },
+        {
+          "Timestamp": "1798698823",
+          "Value": "10725577"
+        },
+        {
+          "Timestamp": "1798707696",
+          "Value": "10994407"
+        },
+        {
+          "Timestamp": "1798716569",
+          "Value": "11209506"
+        },
+        {
+          "Timestamp": "1798725442",
+          "Value": "11981967"
+        },
+        {
+          "Timestamp": "1798734316",
+          "Value": "12485780"
+        },
+        {
+          "Timestamp": "1798743189",
+          "Value": "13034080"
+        },
+        {
+          "Timestamp": "1798752062",
+          "Value": "13512609"
+        }
+      ],
+      "Title": "Simulação 3D Reconstitui Acidente De Diógenes"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogEsSRCr1KrwOFyyeuAD7gAESZDfA0TAgIA8E8~tplv-tiktokx-origin.image?dr=10402&refresh_token=d2243a1f&x-expires=1799362800&x-signature=62JFV05jMfmKudVzeZaOHzWP%2F%2Fc%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogEsSRCr1KrwOFyyeuAD7gAESZDfA0TAgIA8E8~tplv-tiktokx-origin.image?dr=10402&refresh_token=8af48398&x-expires=1799362800&x-signature=dxwZxfUMjRaY1vYkiEeLDRpwd8Y%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogEsSRCr1KrwOFyyeuAD7gAESZDfA0TAgIA8E8~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=6a040463&x-expires=1799362800&x-signature=elzWuyAE%2FSVfCmgp5mBh%2FOH7rws%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "0da29904a01b5522a17e7057366e92a3",
+      "Play": "11748677",
+      "Rank": 8,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798604923",
+          "Value": "2505233"
+        },
+        {
+          "Timestamp": "1798621173",
+          "Value": "3158086"
+        },
+        {
+          "Timestamp": "1798637422",
+          "Value": "3250152"
+        },
+        {
+          "Timestamp": "1798653674",
+          "Value": "7101943"
+        },
+        {
+          "Timestamp": "1798669926",
+          "Value": "7382545"
+        },
+        {
+          "Timestamp": "1798686178",
+          "Value": "10310530"
+        },
+        {
+          "Timestamp": "1798702431",
+          "Value": "10666293"
+        },
+        {
+          "Timestamp": "1798718684",
+          "Value": "10783063"
+        },
+        {
+          "Timestamp": "1798734938",
+          "Value": "10977395"
+        },
+        {
+          "Timestamp": "1798751193",
+          "Value": "11748677"
+        }
+      ],
+      "Title": "2027 terá calendário igual ao de 2021"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIsFIIyxkAWAsEtRfLIxCLSIjDyGeAz4UIeAqP~tplv-tiktokx-origin.image?dr=10402&refresh_token=ebee5c41&x-expires=1799362800&x-signature=BJxu5IKb43eRliXHIEWIb1%2F3bp0%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIsFIIyxkAWAsEtRfLIxCLSIjDyGeAz4UIeAqP~tplv-tiktokx-origin.image?dr=10402&refresh_token=46542bcd&x-expires=1799362800&x-signature=rUnPddCG42GOqcxDdVJo8Fkva%2FM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIsFIIyxkAWAsEtRfLIxCLSIjDyGeAz4UIeAqP~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=f7277154&x-expires=1799362800&x-signature=KgkYHAaAj7X%2FZfCUDA5YtStuMOg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "d18ba72676a85733b09958e6a1fb60ce",
+      "Play": "10033771",
+      "Rank": 9,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798596279",
+          "Value": "7579652"
+        },
+        {
+          "Timestamp": "1798613541",
+          "Value": "8051080"
+        },
+        {
+          "Timestamp": "1798630802",
+          "Value": "8110468"
+        },
+        {
+          "Timestamp": "1798648064",
+          "Value": "8278426"
+        },
+        {
+          "Timestamp": "1798665325",
+          "Value": "8339190"
+        },
+        {
+          "Timestamp": "1798682586",
+          "Value": "9106509"
+        },
+        {
+          "Timestamp": "1798699849",
+          "Value": "9488261"
+        },
+        {
+          "Timestamp": "1798717110",
+          "Value": "9563591"
+        },
+        {
+          "Timestamp": "1798734371",
+          "Value": "9731495"
+        },
+        {
+          "Timestamp": "1798751634",
+          "Value": "10033771"
+        }
+      ],
+      "Title": "Buggy Entra No Top 200 Do Spotify"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/o4PfEXVAJ9A6ck8zVvAZIrNlwBiQgaCOzjB0Qi~tplv-tiktokx-origin.image?dr=10402&refresh_token=2e561768&x-expires=1799362800&x-signature=kBf5fnlZw%2FqdjQLQTiBZYzmVeUg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/o4PfEXVAJ9A6ck8zVvAZIrNlwBiQgaCOzjB0Qi~tplv-tiktokx-origin.image?dr=10402&refresh_token=a3b9ab4d&x-expires=1799362800&x-signature=7%2FGIcwhfInXOE8R1MqoE39L7nFQ%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-4863-sg/o4PfEXVAJ9A6ck8zVvAZIrNlwBiQgaCOzjB0Qi~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=22b449a6&x-expires=1799362800&x-signature=tFIL%2B30XNcfeW6CqSnrj9L31sB4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "216c76a62bec5b388cb896bef34b068f",
+      "Play": "10014856",
+      "Rank": 10,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798580465",
+          "Value": "4146567"
+        },
+        {
+          "Timestamp": "1798598135",
+          "Value": "5580211"
+        },
+        {
+          "Timestamp": "1798615804",
+          "Value": "6209197"
+        },
+        {
+          "Timestamp": "1798633474",
+          "Value": "6580945"
+        },
+        {
+          "Timestamp": "1798651144",
+          "Value": "7623517"
+        },
+        {
+          "Timestamp": "1798668814",
+          "Value": "8332647"
+        },
+        {
+          "Timestamp": "1798686485",
+          "Value": "8995952"
+        },
+        {
+          "Timestamp": "1798704155",
+          "Value": "9409455"
+        },
+        {
+          "Timestamp": "1798721825",
+          "Value": "9803190"
+        },
+        {
+          "Timestamp": "1798750966",
+          "Value": "10014856"
+        }
+      ],
+      "Title": "Virgínia Fonseca dança Bate Coxa"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-v-89e0aa-sg/oEAB9fr4AP9qig6viTEAMEIBxgKcMAlCuEfF8x~tplv-tiktokx-origin.image?dr=10402&refresh_token=7cbd914b&x-expires=1799362800&x-signature=lvpEVoT%2BpkDcsBmm%2BVz0sBEWtr8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-v-89e0aa-sg/oEAB9fr4AP9qig6viTEAMEIBxgKcMAlCuEfF8x~tplv-tiktokx-origin.image?dr=10402&refresh_token=3397d5dc&x-expires=1799362800&x-signature=u28fEVvQtKjpP33UzBmyfeJ0ssg%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-v-89e0aa-sg/oEAB9fr4AP9qig6viTEAMEIBxgKcMAlCuEfF8x~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=c13f098b&x-expires=1799362800&x-signature=GssZAGuMVZnnqyhdoIF0M9nU7c8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "0a2c0ab6b3dd5e50831b559ef0792f9f",
+      "Play": "8884162",
+      "Rank": 11,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798590831",
+          "Value": "7395926"
+        },
+        {
+          "Timestamp": "1798608699",
+          "Value": "7584718"
+        },
+        {
+          "Timestamp": "1798626569",
+          "Value": "7703962"
+        },
+        {
+          "Timestamp": "1798644439",
+          "Value": "7782278"
+        },
+        {
+          "Timestamp": "1798662309",
+          "Value": "8251140"
+        },
+        {
+          "Timestamp": "1798680178",
+          "Value": "8460487"
+        },
+        {
+          "Timestamp": "1798698048",
+          "Value": "8510898"
+        },
+        {
+          "Timestamp": "1798715917",
+          "Value": "8775584"
+        },
+        {
+          "Timestamp": "1798733787",
+          "Value": "8831029"
+        },
+        {
+          "Timestamp": "1798751657",
+          "Value": "8884162"
+        }
+      ],
+      "Title": "Criminosos Rendem AgroTaigo Em SC"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYAqI1atlQliC6ZDAAI892Pf17bwCiIBDwqA1X~tplv-tiktokx-origin.image?dr=10402&refresh_token=e8888e4a&x-expires=1799362800&x-signature=J%2BPU1okdwbcTnJLa7KxRpdrSjic%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYAqI1atlQliC6ZDAAI892Pf17bwCiIBDwqA1X~tplv-tiktokx-origin.image?dr=10402&refresh_token=3ea10cab&x-expires=1799362800&x-signature=GYLwU90eSAuPhzcijU30cHKwTD8%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oYAqI1atlQliC6ZDAAI892Pf17bwCiIBDwqA1X~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=0b1e7d37&x-expires=1799362800&x-signature=nPQR7QsDL%2BVbQZZVkqU8IL%2Binr4%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "4c87b23f5f135ffa9ea47b54926f88e6",
+      "Play": "8739045",
+      "Rank": 12,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798590130",
+          "Value": "7240970"
+        },
+        {
+          "Timestamp": "1798607890",
+          "Value": "7662219"
+        },
+        {
+          "Timestamp": "1798625650",
+          "Value": "7772956"
+        },
+        {
+          "Timestamp": "1798643410",
+          "Value": "7993622"
+        },
+        {
+          "Timestamp": "1798661170",
+          "Value": "8208300"
+        },
+        {
+          "Timestamp": "1798678930",
+          "Value": "8479932"
+        },
+        {
+          "Timestamp": "1798696689",
+          "Value": "8591375"
+        },
+        {
+          "Timestamp": "1798714449",
+          "Value": "8662872"
+        },
+        {
+          "Timestamp": "1798732209",
+          "Value": "8697094"
+        },
+        {
+          "Timestamp": "1798749968",
+          "Value": "8739045"
+        }
+      ],
+      "Title": "Caio César agride esposa e filhas"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.image?dr=10402&refresh_token=e4145b0b&x-expires=1799362800&x-signature=QI4r1ndxZHsCxjPKDrkx%2FnpZ5BM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.image?dr=10402&refresh_token=1a3a6016&x-expires=1799362800&x-signature=Y9vwat2kJD7Ms2BVKrq8qlrB%2F8A%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=b15b9899&x-expires=1799362800&x-signature=8vmyRbTUe9JAXauEfpy36K4dSzk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "303021ef663b5ce89b0e8b8dfc36d133",
+      "Play": "8127326",
+      "Rank": 13,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798583855",
+          "Value": "5531112"
+        },
+        {
+          "Timestamp": "1798602298",
+          "Value": "6332203"
+        },
+        {
+          "Timestamp": "1798620740",
+          "Value": "6644149"
+        },
+        {
+          "Timestamp": "1798639183",
+          "Value": "7058849"
+        },
+        {
+          "Timestamp": "1798657625",
+          "Value": "7392424"
+        },
+        {
+          "Timestamp": "1798676068",
+          "Value": "7627339"
+        },
+        {
+          "Timestamp": "1798694512",
+          "Value": "7770234"
+        },
+        {
+          "Timestamp": "1798712955",
+          "Value": "7980039"
+        },
+        {
+          "Timestamp": "1798731399",
+          "Value": "8050864"
+        },
+        {
+          "Timestamp": "1798749842",
+          "Value": "8127326"
+        }
+      ],
+      "Title": "Filipe Catira Morre Após 6 Dias"
+    },
+    {
+      "CoverOrigin": [
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.image?dr=10402&refresh_token=e4145b0b&x-expires=1799362800&x-signature=QI4r1ndxZHsCxjPKDrkx%2FnpZ5BM%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.image?dr=10402&refresh_token=1a3a6016&x-expires=1799362800&x-signature=Y9vwat2kJD7Ms2BVKrq8qlrB%2F8A%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b",
+        "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oErMUePxIGspBOAEIHByCBACQRF26Uft6gHDcE~tplv-tiktokx-origin.jpeg?dr=10402&refresh_token=b15b9899&x-expires=1799362800&x-signature=8vmyRbTUe9JAXauEfpy36K4dSzk%3D&t=4d5b0474&ps=13740610&shp=647c64cf&shcp=ec11b53b&idc=useast2b"
+      ],
+      "Desc": "",
+      "Id": "e0f764cbe33f5cbfa6dd147950e6160d",
+      "Play": "7367428",
+      "Rank": 14,
+      "ScoreSeries": [
+        {
+          "Timestamp": "1798583767",
+          "Value": "5201693"
+        },
+        {
+          "Timestamp": "1798602312",
+          "Value": "5912413"
+        },
+        {
+          "Timestamp": "1798620857",
+          "Value": "6189725"
+        },
+        {
+          "Timestamp": "1798639402",
+          "Value": "6419697"
+        },
+        {
+          "Timestamp": "1798657946",
+          "Value": "6712473"
+        },
+        {
+          "Timestamp": "1798676491",
+          "Value": "6945333"
+        },
+        {
+          "Timestamp": "1798695035",
+          "Value": "7042778"
+        },
+        {
+          "Timestamp": "1798713580",
+          "Value": "7249917"
+        },
+        {
+          "Timestamp": "1798732127",
+          "Value": "7303931"
+        },
+        {
+          "Timestamp": "1798750673",
+          "Value": "7367428"
+        }
+      ],
+      "Title": "Filipe Catira Morre Após Ser Baleado"
+    }
+  ],
+  "UpdatedAt": "1798758830",
+  "Version": "1798758830",
+  "extra": {
+    "fatal_item_ids": [],
+    "logid": "20261231231350D577AEF85A21FC9544C9",
+    "now": 1798758830000
+  },
+  "log_pb": {
+    "impr_id": "20261231231350D577AEF85A21FC9544C9"
+  },
+  "status_code": 0,
+  "status_msg": ""
+}
